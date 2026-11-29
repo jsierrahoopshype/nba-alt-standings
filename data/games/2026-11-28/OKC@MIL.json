@@ -1,0 +1,17 @@
+{
+  "key": "2026-11-28_OKC@MIL",
+  "game_id": "401910049",
+  "id_source": "espn",
+  "date": "2026-11-28",
+  "away": {
+    "abbr": "OKC",
+    "score": 111
+  },
+  "home": {
+    "abbr": "MIL",
+    "score": 119
+  },
+  "periods": 4,
+  "final_at": "2026-11-29T04:38:50.966Z",
+  "correction": false
+}

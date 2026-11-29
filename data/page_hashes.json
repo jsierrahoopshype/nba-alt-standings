@@ -2,7 +2,7 @@
   "_readme": "Hash of the standings numbers and lastmod per sitemap URL: /standings follows every team, a team page only its own team. A lastmod moves only when those numbers change, never for the \"Updated\" time alone. Written by scripts/build.mjs.",
   "pages": {
     "https://hoopsmatic.com/standings": {
-      "hash": "62e19668b8f53c0d",
+      "hash": "9b761faa67ab5bf1",
       "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/hawks": {
@@ -22,8 +22,8 @@
       "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/bulls": {
-      "hash": "4bc603d3abccf1e3",
-      "lastmod": "2026-11-26"
+      "hash": "21e4c968177b0620",
+      "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/cavaliers": {
       "hash": "084ae1e0536e0146",
@@ -34,7 +34,7 @@
       "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/pacers": {
-      "hash": "166263b5e38a4d91",
+      "hash": "8d735132180d877f",
       "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/heat": {
@@ -42,7 +42,7 @@
       "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/bucks": {
-      "hash": "3daf508360b0c6b8",
+      "hash": "02223b2973aa17f1",
       "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/knicks": {
@@ -54,7 +54,7 @@
       "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/76ers": {
-      "hash": "87efd823fc6e9dac",
+      "hash": "0b8b90bb6caf60c0",
       "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/raptors": {
@@ -78,8 +78,8 @@
       "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/rockets": {
-      "hash": "850d3526fe846cb5",
-      "lastmod": "2026-11-26"
+      "hash": "b542c0f65fe48697",
+      "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/clippers": {
       "hash": "e4a099216741b5b5",
@@ -102,8 +102,8 @@
       "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/thunder": {
-      "hash": "1e86225ed2196da2",
-      "lastmod": "2026-11-26"
+      "hash": "34f029494633a774",
+      "lastmod": "2026-11-28"
     },
     "https://hoopsmatic.com/standings/suns": {
       "hash": "17facee5117f2a7a",

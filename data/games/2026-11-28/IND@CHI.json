@@ -1,0 +1,17 @@
+{
+  "key": "2026-11-28_IND@CHI",
+  "game_id": "401910048",
+  "id_source": "espn",
+  "date": "2026-11-28",
+  "away": {
+    "abbr": "IND",
+    "score": 107
+  },
+  "home": {
+    "abbr": "CHI",
+    "score": 108
+  },
+  "periods": 4,
+  "final_at": "2026-11-29T04:38:50.966Z",
+  "correction": false
+}
