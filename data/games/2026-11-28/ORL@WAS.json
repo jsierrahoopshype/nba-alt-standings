@@ -1,0 +1,17 @@
+{
+  "key": "2026-11-28_ORL@WAS",
+  "game_id": "401910046",
+  "id_source": "espn",
+  "date": "2026-11-28",
+  "away": {
+    "abbr": "ORL",
+    "score": 116
+  },
+  "home": {
+    "abbr": "WAS",
+    "score": 91
+  },
+  "periods": 4,
+  "final_at": "2026-11-29T03:09:01.115Z",
+  "correction": false
+}

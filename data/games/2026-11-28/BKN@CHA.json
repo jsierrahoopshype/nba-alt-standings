@@ -1,0 +1,17 @@
+{
+  "key": "2026-11-28_BKN@CHA",
+  "game_id": "401910047",
+  "id_source": "espn",
+  "date": "2026-11-28",
+  "away": {
+    "abbr": "BKN",
+    "score": 118
+  },
+  "home": {
+    "abbr": "CHA",
+    "score": 116
+  },
+  "periods": 4,
+  "final_at": "2026-11-29T03:09:01.115Z",
+  "correction": false
+}
