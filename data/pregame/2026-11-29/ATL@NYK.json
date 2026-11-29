@@ -1,0 +1,20 @@
+{
+  "key": "2026-11-29_ATL@NYK",
+  "game_id": "401910056",
+  "id_source": "espn",
+  "date": "2026-11-29",
+  "tip": "2026-11-29T23:00Z",
+  "saved_at": "2026-11-29T13:54:25.411Z",
+  "away": {
+    "abbr": "ATL",
+    "w": 12,
+    "l": 6,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "NYK",
+    "w": 12,
+    "l": 7,
+    "record_source": "ESPN"
+  }
+}

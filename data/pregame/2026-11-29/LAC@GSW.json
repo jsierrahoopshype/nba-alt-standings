@@ -1,0 +1,20 @@
+{
+  "key": "2026-11-29_LAC@GSW",
+  "game_id": "401910059",
+  "id_source": "espn",
+  "date": "2026-11-29",
+  "tip": "2026-11-30T01:30Z",
+  "saved_at": "2026-11-29T13:54:25.411Z",
+  "away": {
+    "abbr": "LAC",
+    "w": 4,
+    "l": 14,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "GSW",
+    "w": 10,
+    "l": 9,
+    "record_source": "ESPN"
+  }
+}

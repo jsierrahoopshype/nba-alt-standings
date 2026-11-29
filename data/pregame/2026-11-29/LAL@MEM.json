@@ -1,0 +1,20 @@
+{
+  "key": "2026-11-29_LAL@MEM",
+  "game_id": "401910051",
+  "id_source": "espn",
+  "date": "2026-11-29",
+  "tip": "2026-11-29T21:00Z",
+  "saved_at": "2026-11-29T13:54:25.411Z",
+  "away": {
+    "abbr": "LAL",
+    "w": 15,
+    "l": 4,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MEM",
+    "w": 15,
+    "l": 5,
+    "record_source": "ESPN"
+  }
+}

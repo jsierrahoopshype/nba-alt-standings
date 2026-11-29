@@ -1,0 +1,20 @@
+{
+  "key": "2026-11-29_MIA@CLE",
+  "game_id": "401910054",
+  "id_source": "espn",
+  "date": "2026-11-29",
+  "tip": "2026-11-29T20:30Z",
+  "saved_at": "2026-11-29T13:54:25.411Z",
+  "away": {
+    "abbr": "MIA",
+    "w": 11,
+    "l": 7,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CLE",
+    "w": 9,
+    "l": 10,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-11-29_DEN@TOR",
+  "game_id": "401910057",
+  "id_source": "espn",
+  "date": "2026-11-29",
+  "tip": "2026-11-29T23:00Z",
+  "saved_at": "2026-11-29T13:54:25.411Z",
+  "away": {
+    "abbr": "DEN",
+    "w": 11,
+    "l": 6,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "TOR",
+    "w": 7,
+    "l": 11,
+    "record_source": "ESPN"
+  }
+}

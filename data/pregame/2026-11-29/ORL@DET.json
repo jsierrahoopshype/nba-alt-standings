@@ -1,0 +1,20 @@
+{
+  "key": "2026-11-29_ORL@DET",
+  "game_id": "401910055",
+  "id_source": "espn",
+  "date": "2026-11-29",
+  "tip": "2026-11-29T23:00Z",
+  "saved_at": "2026-11-29T13:54:25.411Z",
+  "away": {
+    "abbr": "ORL",
+    "w": 8,
+    "l": 10,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "DET",
+    "w": 12,
+    "l": 6,
+    "record_source": "ESPN"
+  }
+}
