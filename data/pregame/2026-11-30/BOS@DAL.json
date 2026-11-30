@@ -1,0 +1,20 @@
+{
+  "key": "2026-11-30_BOS@DAL",
+  "game_id": "401910065",
+  "id_source": "espn",
+  "date": "2026-11-30",
+  "tip": "2026-12-01T01:00Z",
+  "saved_at": "2026-11-30T05:09:00.674Z",
+  "away": {
+    "abbr": "BOS",
+    "w": 12,
+    "l": 8,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "DAL",
+    "w": 12,
+    "l": 7,
+    "record_source": "ESPN"
+  }
+}

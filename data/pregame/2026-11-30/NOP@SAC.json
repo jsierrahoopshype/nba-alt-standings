@@ -1,0 +1,20 @@
+{
+  "key": "2026-11-30_NOP@SAC",
+  "game_id": "401910067",
+  "id_source": "espn",
+  "date": "2026-11-30",
+  "tip": "2026-12-01T03:00Z",
+  "saved_at": "2026-11-30T05:09:00.674Z",
+  "away": {
+    "abbr": "NOP",
+    "w": 6,
+    "l": 15,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "SAC",
+    "w": 2,
+    "l": 17,
+    "record_source": "ESPN"
+  }
+}
