@@ -78,6 +78,8 @@ table.lb thead th.c-team{text-align:left}
 a.tm:hover{color:var(--accent);text-decoration:none}
 .pos{color:var(--green)}.neg{color:var(--red)}.dash{color:var(--text-secondary)}
 td.pct{font-weight:600;color:var(--text)}
+td a.il{color:inherit;text-decoration:underline dotted;text-underline-offset:2px}
+.il-line a{font-weight:600}
 
 /* column explanations (src/tips.js): one box under the header, on hover or tap */
 .hm-tip{position:fixed;z-index:20;max-width:16rem;background:var(--text);color:#fff;font-family:'DM Sans',sans-serif;

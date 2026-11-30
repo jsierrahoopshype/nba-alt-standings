@@ -2,6 +2,7 @@
 //   standings  ESPN's standings feed, else rebuilt from cdn.nba.com's schedule
 //   scoreboard ESPN's scoreboard for an ET date, else cdn.nba.com's schedule
 //   payroll    Salary Season Finder's data/data.json
+//   injury luck Injury History's assets/injury-luck.json (this season, regular season)
 // stats.nba.com is never used: it blocks cloud servers. Every request goes
 // through lib/http.mjs (browser-like headers, 30s, one retry), the same code
 // scripts/probe.mjs uses. scripts/update.mjs decides when to call these and
@@ -10,6 +11,7 @@
 import { parseEspn, parseNbaSchedule, payrollByTeam } from '../lib/sources.mjs';
 import { parseEspnScoreboard, parseNbaScheduleDay, parseSeasonSchedule } from '../lib/scoreboard.mjs';
 import { getJson } from '../lib/http.mjs';
+import { INJURY_LUCK_URLS, parseInjuryLuck } from '../lib/injuryluck.mjs';
 
 export const SEASON = '2026-27';
 const ESPN_SEASON = 2027;               // ESPN names a season by the year it ends
@@ -103,4 +105,20 @@ export async function payroll(teams) {
     console.log('payroll: kept the committed file: ' + e.message);
     return null;
   }
+}
+
+// Injury luck: Injury History's numbers for this season's regular season,
+// GitHub Pages first, hoopsmatic.com as the fallback. null when neither
+// answers with a complete file (the committed copy is kept).
+export async function injuryLuck(teams) {
+  const errors = [];
+  for (const url of INJURY_LUCK_URLS) {
+    try {
+      return { _readme: 'This season\'s regular-season injury luck per team, copied from Injury History (' + url + '). Written by scripts/update.mjs when it changes; never worked out here.', source: url, ...parseInjuryLuck(await getJson(url), teams) };
+    } catch (e) {
+      errors.push(e.message);
+    }
+  }
+  console.log('injury luck: kept the committed file: ' + errors.join(' | '));
+  return null;
 }

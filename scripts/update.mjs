@@ -23,6 +23,8 @@
 //   Schedule: the full regular-season schedule (cdn.nba.com) is cached in
 //      data/schedule_2026-27.json, refreshed with --schedule (the 10:23 UTC
 //      run) or when there is no cached copy; a failed fetch keeps the cache.
+//   Injury luck: Injury History's numbers, fetched every run and committed as
+//      data/injury_luck_2026-27.json when they change (that alone rebuilds).
 //   6. Payroll, then the pages (/standings, the 30 team pages, the saved
 //      nights file) and the sitemap, only when some file was written. The
 //      "Updated" time (standings.updated_at) moves only when the standings
@@ -36,7 +38,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { etDate, standings, scoreboards, payroll, seasonSchedule, SEASON } from './fetch.mjs';
+import { etDate, standings, scoreboards, payroll, seasonSchedule, injuryLuck, SEASON } from './fetch.mjs';
 import { standingsReflect } from '../lib/scoreboard.mjs';
 import { addDays } from '../lib/timeframe.mjs';
 import { build } from './build.mjs';
@@ -65,14 +67,14 @@ export async function archivePregame(dataDir, entry) {
   }
 }
 
-export async function run({ dataDir = DEFAULT_DATA, outDir = root, now = new Date(), force = false, refreshSchedule = false } = {}) {
+export async function run({ dataDir = DEFAULT_DATA, outDir = root, now = new Date(), force = false, refreshSchedule = false, skipInjuryLuck = false } = {}) {
   const today = etDate(now);
   const dates = [addDays(today, -1), today];
   const { teams } = await readJson(join(dataDir, 'teams.json'));
   const prev = await readJson(join(dataDir, 'standings.json'));
   const finalsPath = join(dataDir, 'finals.json');
   const finals = await readJson(finalsPath, { dates: {} });
-  const result = { pregame: 0, logged: 0, corrections: 0, periods: 0, newFinals: 0, counted: 0, standingsChanged: false, payrollChanged: false, scheduleChanged: false, snapshots: [], built: false };
+  const result = { pregame: 0, logged: 0, corrections: 0, periods: 0, newFinals: 0, counted: 0, standingsChanged: false, payrollChanged: false, scheduleChanged: false, injuryLuckChanged: false, snapshots: [], built: false };
 
   // ── 0. Schedule: once a day, or when there is no cached copy ──
   const schedPath = join(dataDir, 'schedule_' + SEASON + '.json');
@@ -87,6 +89,19 @@ export async function run({ dataDir = DEFAULT_DATA, outDir = root, now = new Dat
       console.log('schedule: ' + sched.games.length + ' games, ' + (result.scheduleChanged ? 'updated' : 'unchanged'));
     } catch (e) {
       console.log('schedule: kept the cached copy: ' + e.message);
+    }
+  }
+
+  // ── 0b. Injury luck (Injury History): every run, since that section
+  //        updates on its own schedule; a change alone means a rebuild ──
+  if (!skipInjuryLuck) {
+    const il = await injuryLuck(teams);
+    const ilPath = join(dataDir, 'injury_luck_' + SEASON + '.json');
+    const oldIl = await readJson(ilPath);
+    if (il && !(oldIl && same(oldIl.teams, il.teams))) {
+      await writeFile(ilPath, stable(il));
+      result.injuryLuckChanged = true;
+      console.log('injury luck: updated');
     }
   }
 
@@ -117,7 +132,7 @@ export async function run({ dataDir = DEFAULT_DATA, outDir = root, now = new Dat
   }
   // Anything written so far (or a forced run, which rebuilds so each team
   // page's next game moves on with the calendar) means a rebuild.
-  const wroteLogs = () => result.pregame + result.logged + result.corrections + result.periods > 0 || result.scheduleChanged || force;
+  const wroteLogs = () => result.pregame + result.logged + result.corrections + result.periods > 0 || result.scheduleChanged || result.injuryLuckChanged || force;
 
   // ── 3. Anything new? ──
   const counted = new Set(Object.values(finals.dates).flat());
