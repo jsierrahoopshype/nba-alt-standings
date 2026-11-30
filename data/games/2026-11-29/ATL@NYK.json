@@ -1,0 +1,17 @@
+{
+  "key": "2026-11-29_ATL@NYK",
+  "game_id": "401910056",
+  "id_source": "espn",
+  "date": "2026-11-29",
+  "away": {
+    "abbr": "ATL",
+    "score": 132
+  },
+  "home": {
+    "abbr": "NYK",
+    "score": 108
+  },
+  "periods": 4,
+  "final_at": "2026-11-30T03:37:47.172Z",
+  "correction": false
+}

@@ -1,0 +1,17 @@
+{
+  "key": "2026-11-29_NOP@POR",
+  "game_id": "401910058",
+  "id_source": "espn",
+  "date": "2026-11-29",
+  "away": {
+    "abbr": "NOP",
+    "score": 109
+  },
+  "home": {
+    "abbr": "POR",
+    "score": 112
+  },
+  "periods": 4,
+  "final_at": "2026-11-30T03:37:47.172Z",
+  "correction": false
+}

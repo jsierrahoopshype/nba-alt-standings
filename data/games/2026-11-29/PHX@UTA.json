@@ -1,0 +1,17 @@
+{
+  "key": "2026-11-29_PHX@UTA",
+  "game_id": "401910053",
+  "id_source": "espn",
+  "date": "2026-11-29",
+  "away": {
+    "abbr": "PHX",
+    "score": 105
+  },
+  "home": {
+    "abbr": "UTA",
+    "score": 112
+  },
+  "periods": 4,
+  "final_at": "2026-11-30T03:37:47.172Z",
+  "correction": false
+}
