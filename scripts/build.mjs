@@ -76,7 +76,7 @@ export async function readSnapshots(dataDir = DATA) {
 // keyword dropped, wrapped in a function, and the names the page script
 // (src/views.js) calls exposed on window.HM. test/phase1.test.mjs runs this
 // bundle and checks it renders exactly what the modules render.
-export const BUNDLE_FILES = ['lib/metrics.mjs', 'lib/timeframe.mjs', 'lib/games.mjs', 'lib/model.mjs', 'lib/render.mjs'];
+export const BUNDLE_FILES = ['lib/metrics.mjs', 'lib/injuryluck.mjs', 'lib/timeframe.mjs', 'lib/games.mjs', 'lib/model.mjs', 'lib/render.mjs'];
 export const BUNDLE_EXPORTS = ['unpackTeams', 'resolveTimeframe', 'standingsFor', 'timeframeLabel', 'timeframeParts', 'fmtDay', 'payrollFor',
   'unpackGames', 'gamesForTimeframe', 'refStandingsFor'];
 export async function bundleLib(srcRoot = root) {
@@ -132,7 +132,9 @@ export async function renderAll({ dataDir = DATA, srcRoot = root, today = etDate
   const payroll = await readJson(join(dataDir, 'payroll_' + SEASON + '.json'), null);
   const log = await readGameLog(dataDir);
   const games = fromLog(log);
-  const rows = buildRows(teams, standings, lines, payroll, games);
+  // Injury luck from Injury History (scripts/update.mjs keeps the copy fresh)
+  const luck = await readJson(join(dataDir, 'injury_luck_' + SEASON + '.json'), null);
+  const rows = buildRows(teams, standings, lines, payroll, games, null, luck);
   const conferences = byConference(rows);
   const snapshots = await readSnapshots(dataDir);
   // Movers: now against the last saved night before the latest night with
@@ -186,15 +188,16 @@ export async function renderAll({ dataDir = DATA, srcRoot = root, today = etDate
   const teamPages = teams.map((t) => ({
     slug: t.ssf_slug,
     url: teamPageUrl(t),
-    key: JSON.stringify(standings.teams[t.abbr]),
+    key: JSON.stringify(standings.teams[t.abbr]) + (luck && luck.teams[t.abbr] ? JSON.stringify(luck.teams[t.abbr]) : ''),
     html: teamPageHtml({
       team: t, row: now[t.abbr], base: base ? base[t.abbr] : null, baseDate: prev ? prev.date : null,
       series: teamSeries(t.abbr, nightRows), games: teamGames(t.abbr, log), next: schedule ? nextScheduled(t.abbr, schedule.games, log, today) : nextGame(t.abbr, pregames, log, gameDate),
       peers: teams.filter((p) => p.conf === t.conf && p.abbr !== t.abbr), byAbbr,
       line: lines.teams[t.abbr].line, last: lines.teams[t.abbr].last_season_wins, styles, fontsCss: fonts, tipsJs,
+      injuryLuck: luck ? luck.teams[t.abbr] || null : null,
     }),
   }));
-  return { index, nights, teamPages, standings };
+  return { index, nights, teamPages, standings, luck };
 }
 
 export async function renderPage(opts = {}) {
@@ -239,7 +242,7 @@ export async function build({ today = etDate(), dataDir = DATA, outDir = root, s
     await put(join(outDir, tp.slug, 'index.html'), tp.html);
   }
   const statePath = join(dataDir, 'page_hashes.json');
-  const pages = [{ url: PAGE_URL, key: standingsKey(all.standings) }, ...all.teamPages.map((tp) => ({ url: tp.url, key: tp.key }))];
+  const pages = [{ url: PAGE_URL, key: standingsKey(all.standings) + (all.luck ? JSON.stringify(all.luck.teams) : '') }, ...all.teamPages.map((tp) => ({ url: tp.url, key: tp.key }))];
   const { state, xml } = updateSitemap(await readJson(statePath, {}), pages, today);
   await put(statePath, JSON.stringify(state, null, 2) + '\n');
   await put(join(outDir, 'sitemap.xml'), xml);

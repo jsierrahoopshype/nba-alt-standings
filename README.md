@@ -21,6 +21,10 @@ Fonts are shared files, `fonts/*.woff2`, served at `/standings/fonts/` and versi
 
 `data/vegas_lines_2026-27.json` is frozen (Boyd's Bets six-book consensus, Oct 17, 2026) and never written by the run.
 
+## Injury Luck
+
+The Injury Luck column (after Luck) and the line on each team page come from the Injury History section: every update run fetches its `assets/injury-luck.json` (GitHub Pages first, hoopsmatic.com as the fallback, `lib/injuryluck.mjs`), keeps this season's regular-season numbers and commits them as `data/injury_luck_2026-27.json` when they change, which alone triggers a rebuild. Nothing is recomputed here. A failed or incomplete fetch keeps the committed copy. The As of and Since views leave the column out, since the file only has season-to-date numbers. Each number links to the team's page at https://hoopsmatic.com/injury-history/injury-luck/<team>/.
+
 ## Team pages
 
 `/standings/<slug>` (Salary Season Finder's slugs: `lakers`, `trail-blazers` ...): record, conference and league rank, the change since the previous game night, the same eight metrics as the table, one chart per metric over the saved nights (from 5 nights on), the game log, the next game when the pregame archive has it, and links to the full standings, the team's Salary Season Finder page and its 14 conference rivals.
@@ -52,4 +56,5 @@ node test/http.test.mjs
 node test/phase1.test.mjs
 node test/phase1b.test.mjs
 node test/phase1c.test.mjs
+node test/injury-luck.test.mjs
 ```

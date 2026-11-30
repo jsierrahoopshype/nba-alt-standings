@@ -13,6 +13,7 @@
 //
 // Run: node test/http.test.mjs
 
+import { INJURY_LUCK_URLS } from '../lib/injuryluck.mjs';
 import { readFile, readdir, mkdtemp, cp, stat } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
@@ -127,10 +128,12 @@ const NOW = new Date('2026-10-21T14:00:00Z');
   console.log = quiet;
   const after = await snapshot(d.out);
   ok('all sources fail: run() rejects (the step exits 1, so the run fails)', e && /no standings source worked/.test(e.message), e && e.message);
-  // 10 = the season schedule (no cached copy yet) + scoreboards and
-  // standings on both sources, each request retried once.
-  ok('all sources fail: schedule, scoreboards and standings each tried (both sources), each request retried once; payroll never fetched',
-     calls.length === 10 && calls.every((c) => c.url !== SSF_DATA_URL), calls.map((c) => c.url));
+  // 14 = the season schedule (no cached copy yet) + injury luck (both
+  // copies) + scoreboards and standings on both sources, each request
+  // retried once.
+  ok('all sources fail: schedule, injury luck, scoreboards and standings each tried (both sources), each request retried once; payroll never fetched',
+     calls.length === 14 && calls.every((c) => c.url !== SSF_DATA_URL)
+     && calls.filter((c) => INJURY_LUCK_URLS.includes(c.url)).length === 4, calls.map((c) => c.url));
   ok('all sources fail: every file byte for byte as before (data, index.html, sitemap.xml)', JSON.stringify(before) === JSON.stringify(after), Object.keys(after).filter((k) => before[k] !== after[k]));
   globalThis.fetch = realFetch;
 }

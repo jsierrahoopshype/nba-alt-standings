@@ -52,6 +52,7 @@ jobs:
           node test/phase1.test.mjs
           node test/phase1b.test.mjs
           node test/phase1c.test.mjs
+          node test/injury-luck.test.mjs
 
       # Fails the run (and so the failure email) when every standings source
       # fails; nothing but pregame entries is written in that case, and the
