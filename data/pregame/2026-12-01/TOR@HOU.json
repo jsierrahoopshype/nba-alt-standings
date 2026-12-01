@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-01_TOR@HOU",
+  "game_id": "401910072",
+  "id_source": "espn",
+  "date": "2026-12-01",
+  "tip": "2026-12-02T01:30Z",
+  "saved_at": "2026-12-01T07:33:42.337Z",
+  "away": {
+    "abbr": "TOR",
+    "w": 8,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "HOU",
+    "w": 16,
+    "l": 5,
+    "record_source": "ESPN"
+  }
+}

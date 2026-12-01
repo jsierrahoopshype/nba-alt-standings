@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-01_MEM@PHI",
+  "game_id": "401910069",
+  "id_source": "espn",
+  "date": "2026-12-01",
+  "tip": "2026-12-02T00:00Z",
+  "saved_at": "2026-12-01T07:33:42.337Z",
+  "away": {
+    "abbr": "MEM",
+    "w": 15,
+    "l": 6,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "PHI",
+    "w": 16,
+    "l": 5,
+    "record_source": "ESPN"
+  }
+}

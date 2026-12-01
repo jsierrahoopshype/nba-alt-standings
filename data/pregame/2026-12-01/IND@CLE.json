@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-01_IND@CLE",
+  "game_id": "401910068",
+  "id_source": "espn",
+  "date": "2026-12-01",
+  "tip": "2026-12-02T00:00Z",
+  "saved_at": "2026-12-01T07:33:42.337Z",
+  "away": {
+    "abbr": "IND",
+    "w": 6,
+    "l": 14,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CLE",
+    "w": 9,
+    "l": 11,
+    "record_source": "ESPN"
+  }
+}
