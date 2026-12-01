@@ -202,9 +202,13 @@ for (const [name, full] of [['committed page', page], ['mid-season sample', samp
   const rowTeams = tables.flatMap((t) => [...t.matchAll(/<td class="c-team" data-v="([^"]+)"/g)].map((m) => m[1]));
   ok(name + ': all 30 teams exactly once across the two tables', rowTeams.length === 30 && new Set(rowTeams).size === 30);
   const heads = [...tables[0].matchAll(/<button type="button"[^>]*>([^<]+)</g)].map((m) => m[1]);
-  ok(name + ': columns in order, the game-log ones at the end', JSON.stringify(heads) === JSON.stringify(['Rank', 'Team', 'W', 'L', 'Pct', 'vs. Vegas', 'vs. Last Year', '$ per Win', 'Pt Diff', 'Exp. W-L', 'Luck', 'Road W − Home L', 'Last 10', 'vs. .500+']), heads);
+  // Injury Luck sits after Luck whenever the page carries it (the committed
+  // data/injury_luck_2026-27.json, copied from Injury History).
+  const hasLuck = html.includes('data-k="injuryLuck"');
+  const wantHeads = ['Rank', 'Team', 'W', 'L', 'Pct', 'vs. Vegas', 'vs. Last Year', '$ per Win', 'Pt Diff', 'Exp. W-L', 'Luck', ...(hasLuck ? ['Injury Luck'] : []), 'Road W − Home L', 'Last 10', 'vs. .500+'];
+  ok(name + ': columns in order, the game-log ones at the end', JSON.stringify(heads) === JSON.stringify(wantHeads), heads);
   ok(name + ': default sort is Pct descending', /data-k="pct"[^>]*aria-sort="descending"/.test(tables[0]) && tables.every((t) => (t.match(/aria-sort="descending"/g) || []).length === 1));
-  ok(name + ': every column header is a button (tap to sort)', tables.every((t) => (t.match(/<th /g) || []).length === 14 && (t.match(/<button type="button"/g) || []).length === 14));
+  ok(name + ': every column header is a button (tap to sort)', tables.every((t) => (t.match(/<th /g) || []).length === wantHeads.length && (t.match(/<button type="button"/g) || []).length === wantHeads.length));
   ok(name + ': two scatter charts with .500 and league-average lines', (html.match(/<figure class="chart">/g) || []).length === 2 && (html.match(/>\.500</g) || []).length === 2 && (html.match(/>avg \$/g) || []).length === 2);
   ok(name + ': methodology names the frozen Oct. 17 lines and 1,237 vs 1,230', html.includes('Oct. 17, 2026') && html.includes('1,237') && html.includes('1,230'));
 }
@@ -234,7 +238,10 @@ const hashes = await J('data/page_hashes.json');
 ok('sitemap.xml: /standings and the 30 team pages, each with its lastmod from page_hashes.json', (sm.match(/<loc>/g) || []).length === 31
   && Object.entries(hashes.pages).every(([u, p]) => sm.includes('<loc>' + u + '</loc><lastmod>' + p.lastmod + '</lastmod>'))
   && teams.every((t) => sm.includes('<loc>https://hoopsmatic.com/standings/' + t.ssf_slug + '</loc>')));
-ok('page_hashes.json: hash matches the committed standings numbers', updateSitemap(hashes, [{ url: PAGE_URL, key: standingsKey(await J('data/standings.json')) }], '2099-01-01').state.pages[PAGE_URL].lastmod === hashes.pages[PAGE_URL].lastmod);
+// the key is the standings numbers plus, once committed, the injury luck numbers (scripts/build.mjs)
+let luckFile = null;
+try { luckFile = await J('data/injury_luck_2026-27.json'); } catch { luckFile = null; }
+ok('page_hashes.json: hash matches the committed standings numbers', updateSitemap(hashes, [{ url: PAGE_URL, key: standingsKey(await J('data/standings.json')) + (luckFile ? JSON.stringify(luckFile.teams) : '') }], '2099-01-01').state.pages[PAGE_URL].lastmod === hashes.pages[PAGE_URL].lastmod);
 ok('description is unique to this page and names the section', DESCRIPTION.includes('Vegas') && DESCRIPTION.length < 170);
 
 console.log(failed ? `\n${failed} test(s) FAILED` : '\nall tests passed');
