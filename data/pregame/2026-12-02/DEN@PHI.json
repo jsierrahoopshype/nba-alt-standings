@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-02_DEN@PHI",
+  "game_id": "401910077",
+  "id_source": "espn",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "saved_at": "2026-12-02T05:06:22.377Z",
+  "away": {
+    "abbr": "DEN",
+    "w": 11,
+    "l": 8,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "PHI",
+    "w": 17,
+    "l": 5,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-02_ORL@DAL",
+  "game_id": "401910079",
+  "id_source": "espn",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T01:00Z",
+  "saved_at": "2026-12-02T05:06:22.377Z",
+  "away": {
+    "abbr": "ORL",
+    "w": 9,
+    "l": 10,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "DAL",
+    "w": 12,
+    "l": 8,
+    "record_source": "ESPN"
+  }
+}

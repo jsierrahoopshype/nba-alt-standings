@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-01_ATL@MIA",
+  "game_id": "401910070",
+  "id_source": "espn",
+  "date": "2026-12-01",
+  "away": {
+    "abbr": "ATL",
+    "score": 100
+  },
+  "home": {
+    "abbr": "MIA",
+    "score": 105
+  },
+  "periods": 4,
+  "final_at": "2026-12-02T05:06:22.377Z",
+  "correction": false
+}

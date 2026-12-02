@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-02_MIN@LAC",
+  "game_id": "401910084",
+  "id_source": "espn",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T03:30Z",
+  "saved_at": "2026-12-02T05:06:22.377Z",
+  "away": {
+    "abbr": "MIN",
+    "w": 15,
+    "l": 6,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "LAC",
+    "w": 5,
+    "l": 15,
+    "record_source": "ESPN"
+  }
+}

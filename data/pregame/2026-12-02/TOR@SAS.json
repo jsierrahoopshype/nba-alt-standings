@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-02_TOR@SAS",
+  "game_id": "401910088",
+  "id_source": "espn",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T01:00Z",
+  "saved_at": "2026-12-02T05:06:22.377Z",
+  "away": {
+    "abbr": "TOR",
+    "w": 8,
+    "l": 12,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "SAS",
+    "w": 17,
+    "l": 5,
+    "record_source": "ESPN"
+  }
+}

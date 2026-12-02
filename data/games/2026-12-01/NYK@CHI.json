@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-01_NYK@CHI",
+  "game_id": "401910071",
+  "id_source": "espn",
+  "date": "2026-12-01",
+  "away": {
+    "abbr": "NYK",
+    "score": 117
+  },
+  "home": {
+    "abbr": "CHI",
+    "score": 123
+  },
+  "periods": 4,
+  "final_at": "2026-12-02T05:06:22.377Z",
+  "correction": false
+}

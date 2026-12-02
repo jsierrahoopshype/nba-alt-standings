@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-01_LAC@PHX",
+  "game_id": "401910073",
+  "id_source": "espn",
+  "date": "2026-12-01",
+  "away": {
+    "abbr": "LAC",
+    "score": 104
+  },
+  "home": {
+    "abbr": "PHX",
+    "score": 94
+  },
+  "periods": 4,
+  "final_at": "2026-12-02T05:06:22.377Z",
+  "correction": false
+}

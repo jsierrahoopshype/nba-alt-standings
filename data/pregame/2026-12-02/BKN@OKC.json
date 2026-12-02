@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-02_BKN@OKC",
+  "game_id": "401910082",
+  "id_source": "espn",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T01:00Z",
+  "saved_at": "2026-12-02T05:06:22.377Z",
+  "away": {
+    "abbr": "BKN",
+    "w": 5,
+    "l": 15,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "OKC",
+    "w": 11,
+    "l": 10,
+    "record_source": "ESPN"
+  }
+}
