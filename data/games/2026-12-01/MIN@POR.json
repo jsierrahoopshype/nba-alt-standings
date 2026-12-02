@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-01_MIN@POR",
+  "game_id": "401910074",
+  "id_source": "espn",
+  "date": "2026-12-01",
+  "away": {
+    "abbr": "MIN",
+    "score": 113
+  },
+  "home": {
+    "abbr": "POR",
+    "score": 104
+  },
+  "periods": 4,
+  "final_at": "2026-12-02T08:09:37.811Z",
+  "correction": false
+}

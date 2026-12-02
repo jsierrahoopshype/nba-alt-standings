@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-01_UTA@GSW",
+  "game_id": "401910075",
+  "id_source": "espn",
+  "date": "2026-12-01",
+  "away": {
+    "abbr": "UTA",
+    "score": 114
+  },
+  "home": {
+    "abbr": "GSW",
+    "score": 110
+  },
+  "periods": 4,
+  "final_at": "2026-12-02T08:09:37.811Z",
+  "correction": false
+}
