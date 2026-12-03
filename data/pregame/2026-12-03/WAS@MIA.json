@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-03_WAS@MIA",
+  "game_id": "401910086",
+  "id_source": "espn",
+  "date": "2026-12-03",
+  "tip": "2026-12-04T00:30Z",
+  "saved_at": "2026-12-03T09:33:24.445Z",
+  "away": {
+    "abbr": "WAS",
+    "w": 7,
+    "l": 14,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MIA",
+    "w": 13,
+    "l": 7,
+    "record_source": "ESPN"
+  }
+}

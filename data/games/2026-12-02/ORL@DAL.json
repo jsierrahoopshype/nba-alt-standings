@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-02_ORL@DAL",
+  "game_id": "401910079",
+  "id_source": "espn",
+  "date": "2026-12-02",
+  "away": {
+    "abbr": "ORL",
+    "score": 104
+  },
+  "home": {
+    "abbr": "DAL",
+    "score": 96
+  },
+  "periods": 4,
+  "final_at": "2026-12-03T09:33:24.445Z",
+  "correction": false
+}

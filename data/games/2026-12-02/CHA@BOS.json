@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-02_CHA@BOS",
+  "game_id": "401910078",
+  "id_source": "espn",
+  "date": "2026-12-02",
+  "away": {
+    "abbr": "CHA",
+    "score": 99
+  },
+  "home": {
+    "abbr": "BOS",
+    "score": 105
+  },
+  "periods": 4,
+  "final_at": "2026-12-03T09:33:24.445Z",
+  "correction": false
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-03_UTA@POR",
+  "game_id": "401910089",
+  "id_source": "espn",
+  "date": "2026-12-03",
+  "tip": "2026-12-04T03:00Z",
+  "saved_at": "2026-12-03T09:33:24.445Z",
+  "away": {
+    "abbr": "UTA",
+    "w": 5,
+    "l": 17,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "POR",
+    "w": 14,
+    "l": 7,
+    "record_source": "ESPN"
+  }
+}

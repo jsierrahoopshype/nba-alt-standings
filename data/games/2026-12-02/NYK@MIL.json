@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-02_NYK@MIL",
+  "game_id": "401910080",
+  "id_source": "espn",
+  "date": "2026-12-02",
+  "away": {
+    "abbr": "NYK",
+    "score": 103
+  },
+  "home": {
+    "abbr": "MIL",
+    "score": 114
+  },
+  "periods": 4,
+  "final_at": "2026-12-03T09:33:24.445Z",
+  "correction": false
+}

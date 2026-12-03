@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-02_BKN@OKC",
+  "game_id": "401910082",
+  "id_source": "espn",
+  "date": "2026-12-02",
+  "away": {
+    "abbr": "BKN",
+    "score": 119
+  },
+  "home": {
+    "abbr": "OKC",
+    "score": 111
+  },
+  "periods": 4,
+  "final_at": "2026-12-03T09:33:24.445Z",
+  "correction": false
+}
