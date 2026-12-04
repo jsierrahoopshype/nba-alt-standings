@@ -41,21 +41,21 @@
       "rank": 14
     },
     "CHI": {
-      "net": -0.15,
-      "games": 20,
-      "opp_out": 4,
-      "opp_sg": 40,
-      "own_out": 7,
-      "own_sg": 20,
+      "net": -0.14285714285714285,
+      "games": 21,
+      "opp_out": 5,
+      "opp_sg": 43,
+      "own_out": 8,
+      "own_sg": 21,
       "rank": 19
     },
     "CLE": {
-      "net": -0.2857142857142857,
-      "games": 21,
-      "opp_out": 6,
-      "opp_sg": 37,
-      "own_out": 12,
-      "own_sg": 63,
+      "net": -0.2727272727272727,
+      "games": 22,
+      "opp_out": 7,
+      "opp_sg": 38,
+      "own_out": 13,
+      "own_sg": 66,
       "rank": 20
     },
     "DET": {
@@ -77,12 +77,12 @@
       "rank": 23
     },
     "MIA": {
-      "net": 0.5,
-      "games": 20,
+      "net": 0.47619047619047616,
+      "games": 21,
       "opp_out": 11,
-      "opp_sg": 34,
+      "opp_sg": 36,
       "own_out": 1,
-      "own_sg": 40,
+      "own_sg": 42,
       "rank": 3
     },
     "MIL": {
@@ -131,12 +131,12 @@
       "rank": 29
     },
     "WAS": {
-      "net": 0.42857142857142855,
-      "games": 21,
+      "net": 0.4090909090909091,
+      "games": 22,
       "opp_out": 12,
-      "opp_sg": 28,
+      "opp_sg": 30,
       "own_out": 3,
-      "own_sg": 42,
+      "own_sg": 44,
       "rank": 7
     },
     "DAL": {
@@ -239,12 +239,12 @@
       "rank": 11
     },
     "POR": {
-      "net": 0.3333333333333333,
-      "games": 21,
-      "opp_out": 12,
-      "opp_sg": 30,
-      "own_out": 5,
-      "own_sg": 42,
+      "net": 0.3181818181818182,
+      "games": 22,
+      "opp_out": 13,
+      "opp_sg": 31,
+      "own_out": 6,
+      "own_sg": 44,
       "rank": 12
     },
     "SAC": {
@@ -266,12 +266,12 @@
       "rank": 15
     },
     "UTA": {
-      "net": -0.5909090909090909,
-      "games": 22,
-      "opp_out": 5,
-      "opp_sg": 26,
-      "own_out": 18,
-      "own_sg": 22,
+      "net": -0.5652173913043478,
+      "games": 23,
+      "opp_out": 6,
+      "opp_sg": 28,
+      "own_out": 19,
+      "own_sg": 23,
       "rank": 27
     }
   }
