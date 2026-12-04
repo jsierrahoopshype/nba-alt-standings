@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-03_WAS@MIA",
+  "game_id": "401910086",
+  "id_source": "espn",
+  "date": "2026-12-03",
+  "away": {
+    "abbr": "WAS",
+    "score": 121
+  },
+  "home": {
+    "abbr": "MIA",
+    "score": 125
+  },
+  "periods": 4,
+  "final_at": "2026-12-04T09:29:01.242Z",
+  "correction": false
+}

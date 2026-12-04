@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-04_SAS@DAL",
+  "game_id": "401909451",
+  "id_source": "espn",
+  "date": "2026-12-04",
+  "tip": "2026-12-05T02:30Z",
+  "saved_at": "2026-12-04T09:29:01.242Z",
+  "away": {
+    "abbr": "SAS",
+    "w": 18,
+    "l": 5,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "DAL",
+    "w": 12,
+    "l": 9,
+    "record_source": "ESPN"
+  }
+}

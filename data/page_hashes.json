@@ -2,8 +2,8 @@
   "_readme": "Hash of the standings numbers and lastmod per sitemap URL: /standings follows every team, a team page only its own team. A lastmod moves only when those numbers change, never for the \"Updated\" time alone. Written by scripts/build.mjs.",
   "pages": {
     "https://hoopsmatic.com/standings": {
-      "hash": "7025bbca87058f23",
-      "lastmod": "2026-12-03"
+      "hash": "8a3ed68305460558",
+      "lastmod": "2026-12-04"
     },
     "https://hoopsmatic.com/standings/hawks": {
       "hash": "fd015a334bfb3f30",
@@ -22,12 +22,12 @@
       "lastmod": "2026-12-03"
     },
     "https://hoopsmatic.com/standings/bulls": {
-      "hash": "4b96f4839beddc66",
-      "lastmod": "2026-12-02"
+      "hash": "44003ce72adbb93e",
+      "lastmod": "2026-12-04"
     },
     "https://hoopsmatic.com/standings/cavaliers": {
-      "hash": "5ca3552fe4b27799",
-      "lastmod": "2026-12-02"
+      "hash": "2576bf60ea06ef11",
+      "lastmod": "2026-12-04"
     },
     "https://hoopsmatic.com/standings/pistons": {
       "hash": "b7b02f6df44533ea",
@@ -38,8 +38,8 @@
       "lastmod": "2026-12-03"
     },
     "https://hoopsmatic.com/standings/heat": {
-      "hash": "f406f8a832856822",
-      "lastmod": "2026-12-03"
+      "hash": "053a7ffeaac3cdda",
+      "lastmod": "2026-12-04"
     },
     "https://hoopsmatic.com/standings/bucks": {
       "hash": "cf4442d34f882a9a",
@@ -62,8 +62,8 @@
       "lastmod": "2026-12-03"
     },
     "https://hoopsmatic.com/standings/wizards": {
-      "hash": "2bae8a85b0899a5a",
-      "lastmod": "2026-12-03"
+      "hash": "65a51de69123b148",
+      "lastmod": "2026-12-04"
     },
     "https://hoopsmatic.com/standings/mavericks": {
       "hash": "4a23c0cc674433ff",
@@ -110,8 +110,8 @@
       "lastmod": "2026-12-03"
     },
     "https://hoopsmatic.com/standings/trail-blazers": {
-      "hash": "a42ccc64e0fd99e0",
-      "lastmod": "2026-12-03"
+      "hash": "00d407ed08527bc8",
+      "lastmod": "2026-12-04"
     },
     "https://hoopsmatic.com/standings/kings": {
       "hash": "ce924f79026bd56a",
@@ -122,8 +122,8 @@
       "lastmod": "2026-12-03"
     },
     "https://hoopsmatic.com/standings/jazz": {
-      "hash": "ebcca003b4fbf682",
-      "lastmod": "2026-12-03"
+      "hash": "0e26826b926bc5ca",
+      "lastmod": "2026-12-04"
     }
   }
 }
