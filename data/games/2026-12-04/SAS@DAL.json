@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-04_SAS@DAL",
+  "game_id": "401909451",
+  "id_source": "espn",
+  "date": "2026-12-04",
+  "away": {
+    "abbr": "SAS",
+    "score": 129
+  },
+  "home": {
+    "abbr": "DAL",
+    "score": 122
+  },
+  "periods": 4,
+  "final_at": "2026-12-05T14:38:01.116Z",
+  "correction": false
+}
