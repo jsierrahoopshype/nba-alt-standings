@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-05_MEM@POR",
+  "game_id": "401909453",
+  "id_source": "espn",
+  "date": "2026-12-05",
+  "tip": "2026-12-06T03:00Z",
+  "saved_at": "2026-12-05T05:15:15.957Z",
+  "away": {
+    "abbr": "MEM",
+    "w": 15,
+    "l": 8,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "POR",
+    "w": 15,
+    "l": 7,
+    "record_source": "ESPN"
+  }
+}
