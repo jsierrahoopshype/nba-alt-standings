@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-04_PHI@ATL",
+  "game_id": "401909450",
+  "id_source": "espn",
+  "date": "2026-12-04",
+  "away": {
+    "abbr": "PHI",
+    "score": 98
+  },
+  "home": {
+    "abbr": "ATL",
+    "score": 107
+  },
+  "periods": 4,
+  "final_at": "2026-12-05T04:04:17.706Z",
+  "correction": false
+}
