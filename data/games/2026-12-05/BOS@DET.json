@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-05_BOS@DET",
+  "game_id": "401909452",
+  "id_source": "espn",
+  "date": "2026-12-05",
+  "away": {
+    "abbr": "BOS",
+    "score": 117
+  },
+  "home": {
+    "abbr": "DET",
+    "score": 103
+  },
+  "periods": 4,
+  "final_at": "2026-12-06T03:40:58.399Z",
+  "correction": false
+}
