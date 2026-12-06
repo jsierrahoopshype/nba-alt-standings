@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-06_SAC@DEN",
+  "game_id": "401937102",
+  "id_source": "espn",
+  "date": "2026-12-06",
+  "tip": "2026-12-07T02:00Z",
+  "saved_at": "2026-12-06T14:06:54.788Z",
+  "away": {
+    "abbr": "SAC",
+    "w": 2,
+    "l": 19,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "DEN",
+    "w": 11,
+    "l": 9,
+    "record_source": "ESPN"
+  }
+}

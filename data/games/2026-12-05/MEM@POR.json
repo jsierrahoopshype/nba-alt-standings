@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-05_MEM@POR",
+  "game_id": "401909453",
+  "id_source": "espn",
+  "date": "2026-12-05",
+  "away": {
+    "abbr": "MEM",
+    "score": 102
+  },
+  "home": {
+    "abbr": "POR",
+    "score": 88
+  },
+  "periods": 4,
+  "final_at": "2026-12-06T14:06:54.788Z",
+  "correction": false
+}

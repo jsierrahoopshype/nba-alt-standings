@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-06_ORL@CLE",
+  "game_id": "401937098",
+  "id_source": "espn",
+  "date": "2026-12-06",
+  "tip": "2026-12-06T23:00Z",
+  "saved_at": "2026-12-06T14:06:54.788Z",
+  "away": {
+    "abbr": "ORL",
+    "w": 10,
+    "l": 10,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CLE",
+    "w": 10,
+    "l": 12,
+    "record_source": "ESPN"
+  }
+}
