@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-06_LAL@OKC",
+  "game_id": "401937101",
+  "id_source": "espn",
+  "date": "2026-12-06",
+  "away": {
+    "abbr": "LAL",
+    "score": 117
+  },
+  "home": {
+    "abbr": "OKC",
+    "score": 113
+  },
+  "periods": 4,
+  "final_at": "2026-12-07T03:58:34.000Z",
+  "correction": false
+}

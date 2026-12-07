@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-06_MIL@UTA",
+  "game_id": "401937097",
+  "id_source": "espn",
+  "date": "2026-12-06",
+  "away": {
+    "abbr": "MIL",
+    "score": 109
+  },
+  "home": {
+    "abbr": "UTA",
+    "score": 136
+  },
+  "periods": 4,
+  "final_at": "2026-12-07T03:58:34.000Z",
+  "correction": false
+}

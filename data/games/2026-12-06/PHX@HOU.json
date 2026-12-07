@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-06_PHX@HOU",
+  "game_id": "401937096",
+  "id_source": "espn",
+  "date": "2026-12-06",
+  "away": {
+    "abbr": "PHX",
+    "score": 110
+  },
+  "home": {
+    "abbr": "HOU",
+    "score": 121
+  },
+  "periods": 4,
+  "final_at": "2026-12-07T03:58:34.000Z",
+  "correction": false
+}
