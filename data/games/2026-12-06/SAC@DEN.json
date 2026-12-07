@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-06_SAC@DEN",
+  "game_id": "401937102",
+  "id_source": "espn",
+  "date": "2026-12-06",
+  "away": {
+    "abbr": "SAC",
+    "score": 102
+  },
+  "home": {
+    "abbr": "DEN",
+    "score": 115
+  },
+  "periods": 4,
+  "final_at": "2026-12-07T05:15:21.479Z",
+  "correction": false
+}

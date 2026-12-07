@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-07_CHA@TOR",
+  "game_id": "401937104",
+  "id_source": "espn",
+  "date": "2026-12-07",
+  "tip": "2026-12-08T00:30Z",
+  "saved_at": "2026-12-07T05:15:21.479Z",
+  "away": {
+    "abbr": "CHA",
+    "w": 5,
+    "l": 15,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "TOR",
+    "w": 8,
+    "l": 13,
+    "record_source": "ESPN"
+  }
+}
