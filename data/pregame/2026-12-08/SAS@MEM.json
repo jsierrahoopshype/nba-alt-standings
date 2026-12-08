@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-08_SAS@MEM",
+  "game_id": "401937080",
+  "id_source": "espn",
+  "date": "2026-12-08",
+  "tip": "2026-12-09T02:30Z",
+  "saved_at": "2026-12-08T09:03:28.784Z",
+  "away": {
+    "abbr": "SAS",
+    "w": 19,
+    "l": 5,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MEM",
+    "w": 16,
+    "l": 8,
+    "record_source": "ESPN"
+  }
+}
