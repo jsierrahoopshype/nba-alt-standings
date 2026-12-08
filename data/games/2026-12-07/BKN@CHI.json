@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-07_BKN@CHI",
+  "game_id": "401937105",
+  "id_source": "espn",
+  "date": "2026-12-07",
+  "away": {
+    "abbr": "BKN",
+    "score": 118
+  },
+  "home": {
+    "abbr": "CHI",
+    "score": 91
+  },
+  "periods": 4,
+  "final_at": "2026-12-08T04:47:02.596Z",
+  "correction": false
+}

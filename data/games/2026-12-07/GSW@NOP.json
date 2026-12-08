@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-07_GSW@NOP",
+  "game_id": "401937106",
+  "id_source": "espn",
+  "date": "2026-12-07",
+  "away": {
+    "abbr": "GSW",
+    "score": 120
+  },
+  "home": {
+    "abbr": "NOP",
+    "score": 119
+  },
+  "periods": 4,
+  "final_at": "2026-12-08T04:47:02.596Z",
+  "correction": false
+}
