@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-08_SAS@MEM",
+  "game_id": "401937080",
+  "id_source": "espn",
+  "date": "2026-12-08",
+  "away": {
+    "abbr": "SAS",
+    "score": 109
+  },
+  "home": {
+    "abbr": "MEM",
+    "score": 91
+  },
+  "periods": 4,
+  "final_at": "2026-12-09T08:37:25.340Z",
+  "correction": false
+}

@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-08_BOS@ATL",
+  "game_id": "401937079",
+  "id_source": "espn",
+  "date": "2026-12-08",
+  "away": {
+    "abbr": "BOS",
+    "score": 111
+  },
+  "home": {
+    "abbr": "ATL",
+    "score": 97
+  },
+  "periods": 4,
+  "final_at": "2026-12-09T08:37:25.340Z",
+  "correction": false
+}
