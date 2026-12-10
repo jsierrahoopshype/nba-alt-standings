@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-10_OKC@PHX",
+  "game_id": "401937113",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "tip": "2026-12-11T02:00Z",
+  "saved_at": "2026-12-10T06:03:52.142Z",
+  "away": {
+    "abbr": "OKC",
+    "w": 11,
+    "l": 12,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "PHX",
+    "w": 10,
+    "l": 12,
+    "record_source": "ESPN"
+  }
+}

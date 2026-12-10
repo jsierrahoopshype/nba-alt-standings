@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-10_DET@PHI",
+  "game_id": "401938680",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "tip": "2026-12-11T00:00Z",
+  "saved_at": "2026-12-10T06:03:52.142Z",
+  "away": {
+    "abbr": "DET",
+    "w": 14,
+    "l": 8,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "PHI",
+    "w": 18,
+    "l": 6,
+    "record_source": "ESPN"
+  }
+}

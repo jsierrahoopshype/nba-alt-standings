@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-10_NOP@BKN",
+  "game_id": "401937110",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "tip": "2026-12-11T00:30Z",
+  "saved_at": "2026-12-10T06:03:52.142Z",
+  "away": {
+    "abbr": "NOP",
+    "w": 7,
+    "l": 17,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "BKN",
+    "w": 7,
+    "l": 15,
+    "record_source": "ESPN"
+  }
+}

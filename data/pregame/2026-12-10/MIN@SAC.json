@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-10_MIN@SAC",
+  "game_id": "401937116",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "tip": "2026-12-11T03:00Z",
+  "saved_at": "2026-12-10T06:03:52.142Z",
+  "away": {
+    "abbr": "MIN",
+    "w": 18,
+    "l": 6,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "SAC",
+    "w": 2,
+    "l": 20,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-10_DEN@GSW",
+  "game_id": "401937114",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "tip": "2026-12-11T03:00Z",
+  "saved_at": "2026-12-10T06:03:52.142Z",
+  "away": {
+    "abbr": "DEN",
+    "w": 12,
+    "l": 9,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "GSW",
+    "w": 12,
+    "l": 10,
+    "record_source": "ESPN"
+  }
+}
