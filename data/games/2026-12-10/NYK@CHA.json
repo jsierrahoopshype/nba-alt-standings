@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-10_NYK@CHA",
+  "game_id": "401937107",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "away": {
+    "abbr": "NYK",
+    "score": 114
+  },
+  "home": {
+    "abbr": "CHA",
+    "score": 103
+  },
+  "periods": 4,
+  "final_at": "2026-12-11T03:42:16.298Z",
+  "correction": false
+}

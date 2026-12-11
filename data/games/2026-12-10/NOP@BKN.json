@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-10_NOP@BKN",
+  "game_id": "401937110",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "away": {
+    "abbr": "NOP",
+    "score": 116
+  },
+  "home": {
+    "abbr": "BKN",
+    "score": 121
+  },
+  "periods": 5,
+  "final_at": "2026-12-11T03:42:16.298Z",
+  "correction": false
+}

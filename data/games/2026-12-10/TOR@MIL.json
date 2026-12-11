@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-10_TOR@MIL",
+  "game_id": "401937112",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "away": {
+    "abbr": "TOR",
+    "score": 130
+  },
+  "home": {
+    "abbr": "MIL",
+    "score": 119
+  },
+  "periods": 4,
+  "final_at": "2026-12-11T03:42:16.298Z",
+  "correction": false
+}

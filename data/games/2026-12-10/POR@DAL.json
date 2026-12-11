@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-10_POR@DAL",
+  "game_id": "401938765",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "away": {
+    "abbr": "POR",
+    "score": 95
+  },
+  "home": {
+    "abbr": "DAL",
+    "score": 129
+  },
+  "periods": 4,
+  "final_at": "2026-12-11T03:42:16.298Z",
+  "correction": false
+}

@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-10_CLE@MIA",
+  "game_id": "401937111",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "away": {
+    "abbr": "CLE",
+    "score": 89
+  },
+  "home": {
+    "abbr": "MIA",
+    "score": 139
+  },
+  "periods": 4,
+  "final_at": "2026-12-11T03:42:16.298Z",
+  "correction": false
+}

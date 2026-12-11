@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-10_IND@WAS",
+  "game_id": "401937109",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "away": {
+    "abbr": "IND",
+    "score": 105
+  },
+  "home": {
+    "abbr": "WAS",
+    "score": 106
+  },
+  "periods": 4,
+  "final_at": "2026-12-11T03:42:16.298Z",
+  "correction": false
+}
