@@ -2,8 +2,8 @@
   "_readme": "Hash of the standings numbers and lastmod per sitemap URL: /standings follows every team, a team page only its own team. A lastmod moves only when those numbers change, never for the \"Updated\" time alone. Written by scripts/build.mjs.",
   "pages": {
     "https://hoopsmatic.com/standings": {
-      "hash": "0f0a61a9931cdae4",
-      "lastmod": "2026-12-10"
+      "hash": "7a4214cadd282341",
+      "lastmod": "2026-12-11"
     },
     "https://hoopsmatic.com/standings/hawks": {
       "hash": "fa1f8d583f254ea9",
@@ -70,60 +70,60 @@
       "lastmod": "2026-12-10"
     },
     "https://hoopsmatic.com/standings/nuggets": {
-      "hash": "5f31e395feb5c896",
-      "lastmod": "2026-12-10"
+      "hash": "2dea2c341b4e3132",
+      "lastmod": "2026-12-11"
     },
     "https://hoopsmatic.com/standings/warriors": {
-      "hash": "77b267a7e833ebcc",
-      "lastmod": "2026-12-10"
+      "hash": "e5f1f89a884e3c6c",
+      "lastmod": "2026-12-11"
     },
     "https://hoopsmatic.com/standings/rockets": {
-      "hash": "51e1e60570941029",
-      "lastmod": "2026-12-10"
+      "hash": "ec5ada00cdddf546",
+      "lastmod": "2026-12-11"
     },
     "https://hoopsmatic.com/standings/clippers": {
-      "hash": "2ebec27aa519479a",
-      "lastmod": "2026-12-10"
+      "hash": "af676d9df5c151b4",
+      "lastmod": "2026-12-11"
     },
     "https://hoopsmatic.com/standings/lakers": {
-      "hash": "97a99b9adc8198f9",
-      "lastmod": "2026-12-10"
+      "hash": "ed5f612651c8b47f",
+      "lastmod": "2026-12-11"
     },
     "https://hoopsmatic.com/standings/grizzlies": {
       "hash": "47a98f70c59e6b5a",
       "lastmod": "2026-12-10"
     },
     "https://hoopsmatic.com/standings/timberwolves": {
-      "hash": "eb4717f60ad7a729",
-      "lastmod": "2026-12-10"
+      "hash": "7601d98fd18119cf",
+      "lastmod": "2026-12-11"
     },
     "https://hoopsmatic.com/standings/pelicans": {
       "hash": "000ad16f9cbd87f1",
       "lastmod": "2026-12-10"
     },
     "https://hoopsmatic.com/standings/thunder": {
-      "hash": "bd2a9a3e1b8951e2",
-      "lastmod": "2026-12-10"
+      "hash": "91dc160b523b3f0a",
+      "lastmod": "2026-12-11"
     },
     "https://hoopsmatic.com/standings/suns": {
-      "hash": "07ba7c8f840b055f",
-      "lastmod": "2026-12-10"
+      "hash": "026efc1b75476981",
+      "lastmod": "2026-12-11"
     },
     "https://hoopsmatic.com/standings/trail-blazers": {
       "hash": "923335efa409144c",
       "lastmod": "2026-12-10"
     },
     "https://hoopsmatic.com/standings/kings": {
-      "hash": "3b2904a912573014",
-      "lastmod": "2026-12-10"
+      "hash": "8edae03024324760",
+      "lastmod": "2026-12-11"
     },
     "https://hoopsmatic.com/standings/spurs": {
       "hash": "5db5a5d581668801",
       "lastmod": "2026-12-10"
     },
     "https://hoopsmatic.com/standings/jazz": {
-      "hash": "cd23650ffb920430",
-      "lastmod": "2026-12-10"
+      "hash": "233b19eb7637b5e3",
+      "lastmod": "2026-12-11"
     }
   }
 }

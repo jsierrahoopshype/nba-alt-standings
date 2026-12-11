@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-10_HOU@LAC",
+  "game_id": "401937117",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "away": {
+    "abbr": "HOU",
+    "score": 127
+  },
+  "home": {
+    "abbr": "LAC",
+    "score": 113
+  },
+  "periods": 4,
+  "final_at": "2026-12-11T07:55:11.089Z",
+  "correction": false
+}

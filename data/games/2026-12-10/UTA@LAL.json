@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-10_UTA@LAL",
+  "game_id": "401937115",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "away": {
+    "abbr": "UTA",
+    "score": 120
+  },
+  "home": {
+    "abbr": "LAL",
+    "score": 119
+  },
+  "periods": 4,
+  "final_at": "2026-12-11T07:55:11.089Z",
+  "correction": false
+}

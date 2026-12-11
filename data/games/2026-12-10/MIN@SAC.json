@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-10_MIN@SAC",
+  "game_id": "401937116",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "away": {
+    "abbr": "MIN",
+    "score": 106
+  },
+  "home": {
+    "abbr": "SAC",
+    "score": 109
+  },
+  "periods": 4,
+  "final_at": "2026-12-11T07:55:11.089Z",
+  "correction": false
+}

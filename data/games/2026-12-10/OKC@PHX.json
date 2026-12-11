@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-10_OKC@PHX",
+  "game_id": "401937113",
+  "id_source": "espn",
+  "date": "2026-12-10",
+  "away": {
+    "abbr": "OKC",
+    "score": 123
+  },
+  "home": {
+    "abbr": "PHX",
+    "score": 104
+  },
+  "periods": 4,
+  "final_at": "2026-12-11T07:55:11.089Z",
+  "correction": false
+}
