@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-12_MIN@PHX",
+  "game_id": "401910095",
+  "id_source": "espn",
+  "date": "2026-12-12",
+  "tip": "2026-12-13T02:00Z",
+  "saved_at": "2026-12-12T08:00:11.855Z",
+  "away": {
+    "abbr": "MIN",
+    "w": 18,
+    "l": 7,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "PHX",
+    "w": 10,
+    "l": 13,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-11_SAS@BOS",
+  "game_id": "401909456",
+  "id_source": "espn",
+  "date": "2026-12-11",
+  "away": {
+    "abbr": "SAS",
+    "score": 84
+  },
+  "home": {
+    "abbr": "BOS",
+    "score": 94
+  },
+  "periods": 4,
+  "final_at": "2026-12-12T08:00:11.855Z",
+  "correction": false
+}

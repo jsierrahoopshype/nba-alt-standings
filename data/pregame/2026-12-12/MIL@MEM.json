@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-12_MIL@MEM",
+  "game_id": "401910090",
+  "id_source": "espn",
+  "date": "2026-12-12",
+  "tip": "2026-12-12T22:00Z",
+  "saved_at": "2026-12-12T08:00:11.855Z",
+  "away": {
+    "abbr": "MIL",
+    "w": 5,
+    "l": 20,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MEM",
+    "w": 16,
+    "l": 9,
+    "record_source": "ESPN"
+  }
+}

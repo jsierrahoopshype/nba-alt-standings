@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-12_CHA@WAS",
+  "game_id": "401910091",
+  "id_source": "espn",
+  "date": "2026-12-12",
+  "tip": "2026-12-13T00:00Z",
+  "saved_at": "2026-12-12T08:00:11.855Z",
+  "away": {
+    "abbr": "CHA",
+    "w": 5,
+    "l": 17,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "WAS",
+    "w": 9,
+    "l": 15,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-12_ATL@POR",
+  "game_id": "401910097",
+  "id_source": "espn",
+  "date": "2026-12-12",
+  "tip": "2026-12-13T03:00Z",
+  "saved_at": "2026-12-12T08:00:11.855Z",
+  "away": {
+    "abbr": "ATL",
+    "w": 14,
+    "l": 9,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "POR",
+    "w": 15,
+    "l": 9,
+    "record_source": "ESPN"
+  }
+}

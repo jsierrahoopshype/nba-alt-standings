@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-12_GSW@CLE",
+  "game_id": "401910093",
+  "id_source": "espn",
+  "date": "2026-12-12",
+  "tip": "2026-12-13T01:00Z",
+  "saved_at": "2026-12-12T08:00:11.855Z",
+  "away": {
+    "abbr": "GSW",
+    "w": 13,
+    "l": 10,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CLE",
+    "w": 10,
+    "l": 14,
+    "record_source": "ESPN"
+  }
+}
