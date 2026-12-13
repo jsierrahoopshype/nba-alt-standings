@@ -1,14 +1,14 @@
 {
   "season": "2026-27",
   "source": "https://jsierrahoopshype.github.io/salary-season-finder/data/data.json",
-  "ssf_built": "2026-12-11T22:43:19.384825",
-  "records": 569,
+  "ssf_built": "2026-12-13T20:42:26.455543",
+  "records": 570,
   "payroll": {
     "ATL": 200210059,
     "BOS": 202186160,
     "BKN": 166831496,
     "CHA": 172768756,
-    "CHI": 168017986,
+    "CHI": 169768004,
     "CLE": 212503388,
     "DET": 196534824,
     "IND": 209838686,

@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-13_TOR@OKC",
+  "game_id": "401910099",
+  "id_source": "espn",
+  "date": "2026-12-13",
+  "away": {
+    "abbr": "TOR",
+    "score": 110
+  },
+  "home": {
+    "abbr": "OKC",
+    "score": 116
+  },
+  "periods": 4,
+  "final_at": "2026-12-13T23:17:52.432Z",
+  "correction": false
+}
