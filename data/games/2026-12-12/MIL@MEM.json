@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-12_MIL@MEM",
+  "game_id": "401910090",
+  "id_source": "espn",
+  "date": "2026-12-12",
+  "away": {
+    "abbr": "MIL",
+    "score": 103
+  },
+  "home": {
+    "abbr": "MEM",
+    "score": 136
+  },
+  "periods": 4,
+  "final_at": "2026-12-13T02:09:14.871Z",
+  "correction": false
+}
