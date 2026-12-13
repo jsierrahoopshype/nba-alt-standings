@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-12_NYK@MIA",
+  "game_id": "401910094",
+  "id_source": "espn",
+  "date": "2026-12-12",
+  "away": {
+    "abbr": "NYK",
+    "score": 98
+  },
+  "home": {
+    "abbr": "MIA",
+    "score": 104
+  },
+  "periods": 4,
+  "final_at": "2026-12-13T06:13:04.630Z",
+  "correction": false
+}

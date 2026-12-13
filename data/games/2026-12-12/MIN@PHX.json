@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-12_MIN@PHX",
+  "game_id": "401910095",
+  "id_source": "espn",
+  "date": "2026-12-12",
+  "away": {
+    "abbr": "MIN",
+    "score": 131
+  },
+  "home": {
+    "abbr": "PHX",
+    "score": 119
+  },
+  "periods": 4,
+  "final_at": "2026-12-13T06:13:04.630Z",
+  "correction": false
+}

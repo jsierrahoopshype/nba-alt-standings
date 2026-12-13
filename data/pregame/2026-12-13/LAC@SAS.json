@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-13_LAC@SAS",
+  "game_id": "401910102",
+  "id_source": "espn",
+  "date": "2026-12-13",
+  "tip": "2026-12-14T00:00Z",
+  "saved_at": "2026-12-13T06:13:04.630Z",
+  "away": {
+    "abbr": "LAC",
+    "w": 5,
+    "l": 18,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "SAS",
+    "w": 20,
+    "l": 5,
+    "record_source": "ESPN"
+  }
+}

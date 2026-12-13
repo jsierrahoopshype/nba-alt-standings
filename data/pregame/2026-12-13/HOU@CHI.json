@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-13_HOU@CHI",
+  "game_id": "401910101",
+  "id_source": "espn",
+  "date": "2026-12-13",
+  "tip": "2026-12-13T23:00Z",
+  "saved_at": "2026-12-13T06:13:04.630Z",
+  "away": {
+    "abbr": "HOU",
+    "w": 19,
+    "l": 5,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CHI",
+    "w": 9,
+    "l": 14,
+    "record_source": "ESPN"
+  }
+}

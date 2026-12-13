@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-13_TOR@OKC",
+  "game_id": "401910099",
+  "id_source": "espn",
+  "date": "2026-12-13",
+  "tip": "2026-12-13T20:30Z",
+  "saved_at": "2026-12-13T06:13:04.630Z",
+  "away": {
+    "abbr": "TOR",
+    "w": 10,
+    "l": 13,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "OKC",
+    "w": 12,
+    "l": 12,
+    "record_source": "ESPN"
+  }
+}

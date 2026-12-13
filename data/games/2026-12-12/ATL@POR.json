@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-12_ATL@POR",
+  "game_id": "401910097",
+  "id_source": "espn",
+  "date": "2026-12-12",
+  "away": {
+    "abbr": "ATL",
+    "score": 121
+  },
+  "home": {
+    "abbr": "POR",
+    "score": 114
+  },
+  "periods": 4,
+  "final_at": "2026-12-13T06:13:04.630Z",
+  "correction": false
+}

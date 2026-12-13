@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-13_DET@IND",
+  "game_id": "401910100",
+  "id_source": "espn",
+  "date": "2026-12-13",
+  "tip": "2026-12-13T22:00Z",
+  "saved_at": "2026-12-13T06:13:04.630Z",
+  "away": {
+    "abbr": "DET",
+    "w": 15,
+    "l": 8,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "IND",
+    "w": 9,
+    "l": 15,
+    "record_source": "ESPN"
+  }
+}

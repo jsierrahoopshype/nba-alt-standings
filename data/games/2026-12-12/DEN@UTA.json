@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-12_DEN@UTA",
+  "game_id": "401910096",
+  "id_source": "espn",
+  "date": "2026-12-12",
+  "away": {
+    "abbr": "DEN",
+    "score": 137
+  },
+  "home": {
+    "abbr": "UTA",
+    "score": 123
+  },
+  "periods": 4,
+  "final_at": "2026-12-13T06:13:04.630Z",
+  "correction": false
+}

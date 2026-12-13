@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-12_GSW@CLE",
+  "game_id": "401910093",
+  "id_source": "espn",
+  "date": "2026-12-12",
+  "away": {
+    "abbr": "GSW",
+    "score": 116
+  },
+  "home": {
+    "abbr": "CLE",
+    "score": 106
+  },
+  "periods": 4,
+  "final_at": "2026-12-13T06:13:04.630Z",
+  "correction": false
+}
