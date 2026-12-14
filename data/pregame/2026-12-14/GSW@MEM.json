@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-14_GSW@MEM",
+  "game_id": "401910110",
+  "id_source": "espn",
+  "date": "2026-12-14",
+  "tip": "2026-12-15T01:00Z",
+  "saved_at": "2026-12-14T06:01:53.722Z",
+  "away": {
+    "abbr": "GSW",
+    "w": 14,
+    "l": 10,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MEM",
+    "w": 17,
+    "l": 9,
+    "record_source": "ESPN"
+  }
+}

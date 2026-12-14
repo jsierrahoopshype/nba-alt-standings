@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-13_NOP@SAC",
+  "game_id": "401910103",
+  "id_source": "espn",
+  "date": "2026-12-13",
+  "away": {
+    "abbr": "NOP",
+    "score": 122
+  },
+  "home": {
+    "abbr": "SAC",
+    "score": 110
+  },
+  "periods": 4,
+  "final_at": "2026-12-14T06:01:53.722Z",
+  "correction": false
+}

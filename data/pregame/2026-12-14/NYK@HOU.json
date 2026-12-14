@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-14_NYK@HOU",
+  "game_id": "401910111",
+  "id_source": "espn",
+  "date": "2026-12-14",
+  "tip": "2026-12-15T01:30Z",
+  "saved_at": "2026-12-14T06:01:53.722Z",
+  "away": {
+    "abbr": "NYK",
+    "w": 13,
+    "l": 12,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "HOU",
+    "w": 19,
+    "l": 6,
+    "record_source": "ESPN"
+  }
+}

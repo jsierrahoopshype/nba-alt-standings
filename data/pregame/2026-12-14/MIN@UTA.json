@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-14_MIN@UTA",
+  "game_id": "401910113",
+  "id_source": "espn",
+  "date": "2026-12-14",
+  "tip": "2026-12-15T02:00Z",
+  "saved_at": "2026-12-14T06:01:53.722Z",
+  "away": {
+    "abbr": "MIN",
+    "w": 19,
+    "l": 7,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "UTA",
+    "w": 7,
+    "l": 19,
+    "record_source": "ESPN"
+  }
+}

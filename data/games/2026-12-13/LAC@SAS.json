@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-13_LAC@SAS",
+  "game_id": "401910102",
+  "id_source": "espn",
+  "date": "2026-12-13",
+  "away": {
+    "abbr": "LAC",
+    "score": 106
+  },
+  "home": {
+    "abbr": "SAS",
+    "score": 111
+  },
+  "periods": 5,
+  "final_at": "2026-12-14T06:01:53.722Z",
+  "correction": false
+}
