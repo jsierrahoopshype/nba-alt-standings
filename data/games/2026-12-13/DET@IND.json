@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-13_DET@IND",
+  "game_id": "401910100",
+  "id_source": "espn",
+  "date": "2026-12-13",
+  "away": {
+    "abbr": "DET",
+    "score": 108
+  },
+  "home": {
+    "abbr": "IND",
+    "score": 122
+  },
+  "periods": 4,
+  "final_at": "2026-12-14T02:04:30.828Z",
+  "correction": false
+}

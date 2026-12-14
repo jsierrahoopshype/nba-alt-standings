@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-13_HOU@CHI",
+  "game_id": "401910101",
+  "id_source": "espn",
+  "date": "2026-12-13",
+  "away": {
+    "abbr": "HOU",
+    "score": 107
+  },
+  "home": {
+    "abbr": "CHI",
+    "score": 115
+  },
+  "periods": 4,
+  "final_at": "2026-12-14T02:04:30.828Z",
+  "correction": false
+}
