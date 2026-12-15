@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-14_NOP@LAL",
+  "game_id": "401910114",
+  "id_source": "espn",
+  "date": "2026-12-14",
+  "away": {
+    "abbr": "NOP",
+    "score": 103
+  },
+  "home": {
+    "abbr": "LAL",
+    "score": 111
+  },
+  "periods": 4,
+  "final_at": "2026-12-15T07:51:01.571Z",
+  "correction": false
+}

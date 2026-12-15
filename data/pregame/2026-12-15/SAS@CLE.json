@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-15_SAS@CLE",
+  "game_id": "401910115",
+  "id_source": "espn",
+  "date": "2026-12-15",
+  "tip": "2026-12-16T01:00Z",
+  "saved_at": "2026-12-15T07:51:01.571Z",
+  "away": {
+    "abbr": "SAS",
+    "w": 21,
+    "l": 5,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CLE",
+    "w": 10,
+    "l": 15,
+    "record_source": "ESPN"
+  }
+}

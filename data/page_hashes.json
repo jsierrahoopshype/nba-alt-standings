@@ -2,12 +2,12 @@
   "_readme": "Hash of the standings numbers and lastmod per sitemap URL: /standings follows every team, a team page only its own team. A lastmod moves only when those numbers change, never for the \"Updated\" time alone. Written by scripts/build.mjs.",
   "pages": {
     "https://hoopsmatic.com/standings": {
-      "hash": "5ca588a3beb1c94c",
-      "lastmod": "2026-12-14"
+      "hash": "01a79431923762b9",
+      "lastmod": "2026-12-15"
     },
     "https://hoopsmatic.com/standings/hawks": {
-      "hash": "bd4ea919dd36957c",
-      "lastmod": "2026-12-14"
+      "hash": "d855b93dcb1e23af",
+      "lastmod": "2026-12-15"
     },
     "https://hoopsmatic.com/standings/celtics": {
       "hash": "1b8a31a69a404607",
@@ -86,28 +86,28 @@
       "lastmod": "2026-12-14"
     },
     "https://hoopsmatic.com/standings/lakers": {
-      "hash": "a4994cd7e59addf7",
-      "lastmod": "2026-12-11"
+      "hash": "bf71659b7be22349",
+      "lastmod": "2026-12-15"
     },
     "https://hoopsmatic.com/standings/grizzlies": {
       "hash": "00027b153857e99b",
       "lastmod": "2026-12-14"
     },
     "https://hoopsmatic.com/standings/timberwolves": {
-      "hash": "811da23879bcbbf8",
-      "lastmod": "2026-12-13"
+      "hash": "7835fef11feb04d7",
+      "lastmod": "2026-12-15"
     },
     "https://hoopsmatic.com/standings/pelicans": {
-      "hash": "2b8ceef0b4f0196b",
-      "lastmod": "2026-12-14"
+      "hash": "07eb084fa4e25e73",
+      "lastmod": "2026-12-15"
     },
     "https://hoopsmatic.com/standings/thunder": {
       "hash": "1f3292957589240a",
       "lastmod": "2026-12-14"
     },
     "https://hoopsmatic.com/standings/suns": {
-      "hash": "d5ab72c2eb549475",
-      "lastmod": "2026-12-13"
+      "hash": "c96dd6ff216e1ed8",
+      "lastmod": "2026-12-15"
     },
     "https://hoopsmatic.com/standings/trail-blazers": {
       "hash": "a6e96444d1e68153",
@@ -122,8 +122,8 @@
       "lastmod": "2026-12-14"
     },
     "https://hoopsmatic.com/standings/jazz": {
-      "hash": "66336171ed2513e2",
-      "lastmod": "2026-12-13"
+      "hash": "d5d2b8170f07dafc",
+      "lastmod": "2026-12-15"
     }
   }
 }

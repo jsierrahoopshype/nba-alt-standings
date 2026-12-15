@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-14_ATL@PHX",
+  "game_id": "401910112",
+  "id_source": "espn",
+  "date": "2026-12-14",
+  "away": {
+    "abbr": "ATL",
+    "score": 106
+  },
+  "home": {
+    "abbr": "PHX",
+    "score": 124
+  },
+  "periods": 4,
+  "final_at": "2026-12-15T07:51:01.571Z",
+  "correction": false
+}
