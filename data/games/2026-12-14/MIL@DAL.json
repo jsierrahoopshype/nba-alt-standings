@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-14_MIL@DAL",
+  "game_id": "401910109",
+  "id_source": "espn",
+  "date": "2026-12-14",
+  "away": {
+    "abbr": "MIL",
+    "score": 104
+  },
+  "home": {
+    "abbr": "DAL",
+    "score": 119
+  },
+  "periods": 4,
+  "final_at": "2026-12-15T04:10:35.156Z",
+  "correction": false
+}

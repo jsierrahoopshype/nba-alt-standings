@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-14_TOR@CHA",
+  "game_id": "401910104",
+  "id_source": "espn",
+  "date": "2026-12-14",
+  "away": {
+    "abbr": "TOR",
+    "score": 99
+  },
+  "home": {
+    "abbr": "CHA",
+    "score": 110
+  },
+  "periods": 4,
+  "final_at": "2026-12-15T04:10:35.156Z",
+  "correction": false
+}
