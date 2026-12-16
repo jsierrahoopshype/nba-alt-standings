@@ -24,11 +24,26 @@
 //
 // The update run calls updateFormData() every run (game pages, cheap: only
 // games not cached yet) and with shots: true on the daily 10:23 UTC run,
-// after Shot Charts' own nightly build. Any failure keeps the cached copy.
+// after Shot Charts' own nightly build.
+//
+// When a source fails (missing, late, non-200, timeout or unreadable JSON),
+// nothing here throws and nothing half-written is saved:
+//   Rotations page  that game is not cached and is tried again next run; the
+//                   build holds the teams in it at their last good numbers
+//                   (lib/form.mjs formHolds).
+//   Impact lb.json  the slugs already saved are kept; players never looked
+//                   up stay null, which the page shows as plain text.
+//   Shot file       that player's shot data is dropped (no shooting line for
+//                   him) unless most files failed at once, which is Shot
+//                   Charts being down: then everything saved is kept.
+//   Our own files   an unreadable games or players file is left as it is and
+//                   this run changes nothing (the build shows the last saved
+//                   table); an unreadable shots file is rebuilt on the daily run.
 
 import { readFile, writeFile, mkdir, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 import { getCached } from '../lib/http.mjs';
+import { validGameEntry } from '../lib/form.mjs';
 
 export const FORM_SEASON = '2026-27';
 export const SHOT_SEASON = 2026;           // Shot Charts' season key: the start year
@@ -44,7 +59,9 @@ export const SHOT_ZONES = [
   ['c3', ['Left Corner 3', 'Right Corner 3']],
   ['atb3', ['Above the Break 3']],
 ];
-const MAX_GAMES_PER_RUN = 60;              // a first run backfills over a few runs
+const MAX_GAMES_PER_RUN = 60;
+const MIN_IMPACT_PLAYERS = 100;            // fewer in lb.json means a broken file, not a real list
+const SHOT_OUTAGE_SHARE = 0.25;            // more shot files failing than this: Shot Charts is down              // a first run backfills over a few runs
 const SAFE_ID = /^\d{1,10}$/;
 const SAFE_FILE = /^\d{1,10}-[a-z0-9-]{1,80}$/;
 const SAFE_PATH = /^p\/\d{1,10}-[a-z0-9-]{1,80}\/$/;
@@ -110,10 +127,11 @@ export const gameSlug = (key) => {
 };
 
 // The Impact file: id -> slug for its player pages.
-export function parseImpact(lb) {
+export function parseImpact(lb, min = MIN_IMPACT_PLAYERS) {
   if (!lb || typeof lb.players !== 'object') throw new Error('Impact: no players');
   const out = {};
   for (const [id, p] of Object.entries(lb.players)) if (SAFE_ID.test(id) && Array.isArray(p) && SAFE_SLUG.test(p[1])) out[id] = p[1];
+  if (Object.keys(out).length < min) throw new Error('Impact: only ' + Object.keys(out).length + ' players');
   return out;
 }
 
@@ -153,15 +171,25 @@ export async function updateFormData({ dataDir, log, shots = false, maxGames = M
   const gPath = join(dir, 'games_' + FORM_SEASON + '.json');
   const pPath = join(dir, 'players_' + FORM_SEASON + '.json');
   const sPath = join(dir, 'shots_' + FORM_SEASON + '.json');
-  const games = await readJson(gPath, { games: {} });
-  const players = await readJson(pPath, { players: {} });
+  // Our own files: missing is a fresh start, unreadable is left alone.
+  const own = async (p, key) => {
+    if (!(await exists(p))) return { [key]: {} };
+    const d = await readJson(p, null);
+    return d && typeof d[key] === 'object' && d[key] && !Array.isArray(d[key]) ? d : null;
+  };
+  const games = await own(gPath, 'games');
+  const players = await own(pPath, 'players');
+  if (!games || !players) {
+    say('form: ' + (!games ? 'games' : 'players') + ' file unreadable, left as it is; nothing updated this run');
+    return { games: 0, players: false, shots: 0, failed: 0, unreadable: true };
+  }
   const res = { games: 0, players: false, shots: 0, failed: 0 };
 
   // Game pages for logged games not cached yet (or cached with a score
   // that no longer matches the log, after a score correction), newest first.
   const want = log.filter((e) => {
     const g = games.games[e.key];
-    return gameSlug(e.key) && (!g || g.f[0] !== e.away.score || g.f[1] !== e.home.score);
+    return gameSlug(e.key) && (!validGameEntry(g) || g.f[0] !== e.away.score || g.f[1] !== e.home.score);
   }).sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, maxGames);
   const queue = want.slice();
   const worker = async () => {
@@ -207,11 +235,16 @@ export async function updateFormData({ dataDir, log, shots = false, maxGames = M
   // Shot files: once a day, for every player who has played this season,
   // skipped when the file has not changed since the last fetch (ETag).
   if (shots) {
-    const sh = await readJson(sPath, { etag: {}, players: {} });
+    let sh = await readJson(sPath, null);
+    if (!sh || typeof sh.players !== 'object' || !sh.players || typeof sh.etag !== 'object' || !sh.etag) {
+      if (await exists(sPath)) say('form: shots file unreadable, fetching every shot file again');
+      sh = { etag: {}, players: {} };
+    }
     const played = new Set();
     for (const g of Object.values(games.games)) for (const s of [g.a, g.h]) for (const p of s[2]) if (p[1] === 'p') played.add(String(p[0]));
     const q = [...played].sort();
     let changed = 0, notModified = 0, same = 0, errors = 0;
+    const failedIds = [];
     const w = async () => {
       while (q.length) {
         const id = q.shift();
@@ -224,11 +257,25 @@ export async function updateFormData({ dataDir, log, shots = false, maxGames = M
           if (r.etag) sh.etag[id] = r.etag;
         } catch (e) {
           errors++;
+          failedIds.push(id);
           if (errors <= 3) say('form: shots ' + id + ': ' + e.message.slice(0, 160));
         }
       }
     };
     await Promise.all([1, 2, 3, 4, 5, 6].map(w));
+    // A missing or unreadable file drops that player's shot data, so no
+    // shooting line is built from numbers that can no longer be checked.
+    let dropped = 0;
+    if (failedIds.length && failedIds.length > SHOT_OUTAGE_SHARE * played.size) {
+      say('form: ' + failedIds.length + ' of ' + played.size + ' shot files failed, Shot Charts looks down: every saved shot file kept');
+    } else {
+      for (const id of failedIds) {
+        if (sh.players[id]) { delete sh.players[id]; dropped++; }
+        delete sh.etag[id];
+      }
+      if (dropped) say('form: shot data dropped for ' + dropped + ' player(s) whose file failed: ' + failedIds.slice(0, 5).join(', '));
+      changed += dropped;
+    }
     say('form: shot files ' + changed + ' changed, ' + (notModified + same) + ' unchanged (' + notModified + ' not downloaded), ' + errors + ' failed');
     res.shots = changed;
     // The ETags alone never cause a commit; they are saved with real changes.

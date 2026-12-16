@@ -22,7 +22,7 @@ import { PAGE_URL } from '../lib/render.mjs';
 import { pageHtml } from '../lib/page.mjs';
 import { rankedRows, nightRowsFor, teamSeries, teamGames, nextGame, nextScheduled, teamPageHtml, teamPageUrl } from '../lib/team.mjs';
 import { readGameLog } from './gamelog.mjs';
-import { formModel, teamGameRows, rollingNet } from '../lib/form.mjs';
+import { formModel, formHolds, teamGameRows, rollingNet, validGameEntry, validPlayerEntry, validShotEntry } from '../lib/form.mjs';
 import { formHtml } from '../lib/formview.mjs';
 import { etDate } from './fetch.mjs';
 
@@ -118,15 +118,53 @@ export function nightsJson(snapshots, order, games = []) {
 // ── Form (lib/form.mjs) ──
 // The cached Rotations, Impact and Shot Charts data in data/form/, or null
 // when the folder is not there (the section works without it).
-export async function readFormData(dataDir) {
+// The Form data files, checked. Returns null when the section is off (no
+// games file), { unreadable } when the games or players file cannot be read
+// (the page then keeps the last saved Form table, see lastFormTable), else
+// the data with every entry that fails its check left out: a bad game counts
+// as a missing Rotations page, a bad player drops that player's lines, a bad
+// shot entry (or an unreadable shots file) drops only shooting lines.
+const isObj = (x) => x && typeof x === 'object' && !Array.isArray(x);
+export async function readFormData(dataDir, say = () => {}) {
   const dir = join(dataDir, 'form');
-  const g = await readJson(join(dir, 'games_' + SEASON + '.json'), null);
-  if (!g) return null;
-  return {
-    cache: g.games || {},
-    players: (await readJson(join(dir, 'players_' + SEASON + '.json'), { players: {} })).players || {},
-    shots: (await readJson(join(dir, 'shots_' + SEASON + '.json'), { players: {} })).players || {},
+  const gPath = join(dir, 'games_' + SEASON + '.json');
+  let g;
+  try { g = JSON.parse(await readFile(gPath, 'utf8')); } catch (e) {
+    if (e.code === 'ENOENT') return null;
+    return { unreadable: 'games file: ' + e.message.slice(0, 120) };
+  }
+  if (!isObj(g) || !isObj(g.games)) return { unreadable: 'games file: no games' };
+  const p = await readJson(join(dir, 'players_' + SEASON + '.json'), null);
+  if (!isObj(p) || !isObj(p.players)) return { unreadable: 'players file unreadable' };
+  const sh = await readJson(join(dir, 'shots_' + SEASON + '.json'), null);
+  if (sh !== null && (!isObj(sh) || !isObj(sh.players))) say('form: shots file unreadable, shooting lines left out');
+  const keep = (o, ok, what) => {
+    const out = {};
+    let bad = 0;
+    for (const [k, v] of Object.entries(o)) if (ok(v)) out[k] = v; else bad++;
+    if (bad) say('form: ' + bad + ' ' + what + ' entr' + (bad === 1 ? 'y' : 'ies') + ' failed the check, left out');
+    return out;
   };
+  return {
+    cache: keep(g.games, validGameEntry, 'game'),
+    players: keep(p.players, validPlayerEntry, 'player'),
+    shots: isObj(sh) && isObj(sh.players) ? keep(sh.players, validShotEntry, 'shot') : {},
+  };
+}
+
+// The last saved Form table (data/form/history/), for a night the data files
+// cannot be read: the page shows it as it was rather than no table.
+export async function lastFormTable(dataDir) {
+  const dir = join(dataDir, 'form', 'history');
+  let files = [];
+  try { files = (await readdir(dir)).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort(); } catch { return null; }
+  for (let i = files.length - 1; i >= 0; i--) {
+    const text = await readFile(join(dir, files[i]), 'utf8').catch(() => '');
+    let d = null;
+    try { d = JSON.parse(text); } catch { continue; }
+    if (d && Array.isArray(d.rows) && d.rows.length === 30) return { rows: d.rows, dates: files.map((f) => f.slice(0, 10)), version: hash(text + files.join()) };
+  }
+  return null;
 }
 
 // A saved night's Form table, as data/form/history/<date>.json stores it.
@@ -164,9 +202,25 @@ export async function renderAll({ dataDir = DATA, srcRoot = root, today = etDate
   const order = teams.map((t) => t.abbr);
   const nights = nightsJson(snapshots, order, games);
   // Form: the current table (every logged game) and one per saved night.
-  const fd = await readFormData(dataDir);
-  const formRows = fd ? formModel({ teams, games, ...fd, through: null }) : null;
-  const formHistory = fd ? snapshots.map((s) => ({ date: s.date, text: formSnapshot(s.date, formModel({ teams, games, ...fd, through: s.date })) })) : [];
+  // A source that failed upstream never empties the table: unreadable data
+  // files (or a model that throws on them) fall back to the last saved table.
+  const say = (m) => console.log(m);
+  let fd = await readFormData(dataDir, say);
+  let formRows = null, formHistory = [], formSaved = null;
+  if (fd && !fd.unreadable) {
+    try {
+      const holds = formHolds(teams, games, fd.cache, null);
+      for (const [abbr, h] of Object.entries(holds)) say('form: ' + abbr + ' kept its numbers from before ' + h.key + ' (no Rotations data for that game yet)');
+      formRows = formModel({ teams, games, ...fd, through: null });
+      formHistory = snapshots.map((s) => ({ date: s.date, text: formSnapshot(s.date, formModel({ teams, games, ...fd, through: s.date })) }));
+    } catch (e) { fd = { unreadable: 'model: ' + e.message.slice(0, 120) }; formRows = null; formHistory = []; }
+  }
+  if (fd && fd.unreadable) {
+    formSaved = await lastFormTable(dataDir);
+    say('form: ' + fd.unreadable + '; ' + (formSaved ? 'showing the last saved table' : 'no saved table to show'));
+    if (formSaved) formRows = formSaved.rows;
+    fd = null;
+  }
   const teamMeta = teams.map(({ abbr, nba_id, conf, short, name, ssf_slug }) => ({ abbr, nba_id, conf, short, name, ssf_slug }));
   const styles = await readFile(join(srcRoot, 'src/styles.css'), 'utf8');
   const tipsJs = await readFile(join(srcRoot, 'src/tips.js'), 'utf8');
@@ -180,7 +234,8 @@ export async function renderAll({ dataDir = DATA, srcRoot = root, today = etDate
     current: packTeams(standings.teams, order),
     nightsPath: 'data/nights.json',
     nightsVersion: hash(nights),
-    form: formRows ? { path: 'data/form/history/', dates: formHistory.map((h) => h.date), version: hash(formHistory.map((h) => h.text).join('')) } : null,
+    form: formSaved ? { path: 'data/form/history/', dates: formSaved.dates, version: formSaved.version }
+      : formRows ? { path: 'data/form/history/', dates: formHistory.map((h) => h.date), version: hash(formHistory.map((h) => h.text).join('')) } : null,
   };
   const index = pageHtml({
     rows, conferences, lines,
@@ -212,7 +267,7 @@ export async function renderAll({ dataDir = DATA, srcRoot = root, today = etDate
   const schedule = await readJson(join(dataDir, 'schedule_' + SEASON + '.json'), null);
   const byAbbr = Object.fromEntries(teams.map((t) => [t.abbr, t]));
   const teamPages = teams.map((t) => {
-    const fr = formRows ? formRows.find((r) => r.abbr === t.abbr) : null;
+    const fr = formRows && fd ? formRows.find((r) => r.abbr === t.abbr) : null;
     const form = fr ? { row: fr, rolling: rollingNet(teamGameRows(t.abbr, games, fd.cache, null)), teamMeta } : null;
     return {
     slug: t.ssf_slug,
@@ -251,8 +306,10 @@ export const indexKey = (standings, luck, formRows) => standingsKey(standings) +
 export async function currentFormRows(dataDir = DATA) {
   const fd = await readFormData(dataDir);
   if (!fd) return null;
+  const saved = async () => { const t = await lastFormTable(dataDir); return t ? t.rows : null; };
+  if (fd.unreadable) return saved();
   const { teams } = await readJson(join(dataDir, 'teams.json'));
-  return formModel({ teams, games: fromLog(await readGameLog(dataDir)), ...fd, through: null });
+  try { return formModel({ teams, games: fromLog(await readGameLog(dataDir)), ...fd, through: null }); } catch { return saved(); }
 }
 
 // pages: [{ url, key }]. Returns the new state and the sitemap text.

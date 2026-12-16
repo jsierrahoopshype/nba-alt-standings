@@ -43,7 +43,7 @@ ok('game page: unsafe headshot file and path dropped', g.players[4][1] === null 
 let threw = false; try { parseGamePage('<html>nothing</html>'); } catch { threw = true; }
 ok('game page without data is refused', threw);
 ok('slug from a log key', gameSlug('2026-12-14_NOP@LAL') === '2026-12-14-nop-lal');
-ok('Impact slugs', JSON.stringify(parseImpact({ players: { 2544: ['LeBron James', 'lebron-james', 1, 'PHI'], x: ['bad', 'b', 0, ''] } })) === '{"2544":"lebron-james"}');
+ok('Impact slugs', JSON.stringify(parseImpact({ players: { 2544: ['LeBron James', 'lebron-james', 1, 'PHI'], x: ['bad', 'b', 0, ''] } }, 1)) === '{"2544":"lebron-james"}');
 const sh = parseShots({ zone_codes: ['Restricted Area', 'Left Corner 3', 'Right Corner 3', 'Backcourt'],
   shots: { dt: ['2026-11-01', '2026-11-01', '2026-11-01', '2026-11-01', '2025-11-01'], z: [0, 1, 2, 3, 0], m: [1, 0, 1, 0, 1], s: [2026, 2026, 2026, 2026, 2025], po: [0, 0, 0, 0, 0] } });
 ok('shots: this season only, both corners in one zone, backcourt dropped', JSON.stringify(sh) === JSON.stringify({ '2026-11-01': [1, 1, 0, 0, 0, 0, 1, 2, 0, 0] }));
@@ -120,7 +120,14 @@ if (rows) {
 
   // Built pages.
   const index = await readFile(join(root, 'index.html'), 'utf8');
-  ok('/standings: Form block near the top (before the movers and the tables)', index.indexOf('id="tf-form"') > 0 && index.indexOf('id="tf-form"') < index.indexOf('id="tf-tables"') && index.indexOf('id="tf-form"') < index.indexOf('Biggest movers since'));
+  {
+    // Order of the page's sections: Form sits right after Payroll vs. win percentage.
+    const body = index.slice(0, index.indexOf('<script type="application/json" id="hm-data"'));
+    const heads = [...body.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].map(m => m[1].replace(/<[^>]+>/g, '').trim());
+    const pay = heads.indexOf('Payroll vs. win percentage');
+    ok('/standings: Form block sits directly after Payroll vs. win percentage', pay >= 0 && /^Form: the last 10 games/.test(heads[pay + 1] || '') && index.indexOf('id="tf-form"') > index.indexOf('id="tf-charts"'));
+    ok('/standings: other sections keep their order (movers, tables, Payroll, Form, How it works)', heads.findIndex(h => /^Biggest movers since/.test(h)) < heads.indexOf('Eastern Conference') && heads.indexOf('Eastern Conference') < heads.indexOf('Western Conference') && heads.indexOf('Western Conference') < pay && heads.indexOf('How it works') === pay + 2);
+  }
   const block = (/<section class="block fm-block" id="tf-form">([\s\S]*?)<\/section>/.exec(index) || [])[1] || '';
   ok('/standings: 30 teams in the Form table', (block.match(/<tbody class="fm-t"/g) || []).length === 30);
   ok('/standings: 3 sort buttons, 44px targets in CSS', (block.match(/data-fs="/g) || []).length === 3 && /\.fm-sort button\{[^}]*min-height:44px/.test(index));
