@@ -22,6 +22,8 @@ import { PAGE_URL } from '../lib/render.mjs';
 import { pageHtml } from '../lib/page.mjs';
 import { rankedRows, nightRowsFor, teamSeries, teamGames, nextGame, nextScheduled, teamPageHtml, teamPageUrl } from '../lib/team.mjs';
 import { readGameLog } from './gamelog.mjs';
+import { formModel, teamGameRows, rollingNet } from '../lib/form.mjs';
+import { formHtml } from '../lib/formview.mjs';
 import { etDate } from './fetch.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -76,9 +78,9 @@ export async function readSnapshots(dataDir = DATA) {
 // keyword dropped, wrapped in a function, and the names the page script
 // (src/views.js) calls exposed on window.HM. test/phase1.test.mjs runs this
 // bundle and checks it renders exactly what the modules render.
-export const BUNDLE_FILES = ['lib/metrics.mjs', 'lib/injuryluck.mjs', 'lib/timeframe.mjs', 'lib/games.mjs', 'lib/model.mjs', 'lib/render.mjs'];
+export const BUNDLE_FILES = ['lib/metrics.mjs', 'lib/injuryluck.mjs', 'lib/timeframe.mjs', 'lib/games.mjs', 'lib/model.mjs', 'lib/render.mjs', 'lib/formview.mjs'];
 export const BUNDLE_EXPORTS = ['unpackTeams', 'resolveTimeframe', 'standingsFor', 'timeframeLabel', 'timeframeParts', 'fmtDay', 'payrollFor',
-  'unpackGames', 'gamesForTimeframe', 'refStandingsFor'];
+  'unpackGames', 'gamesForTimeframe', 'refStandingsFor', 'formHtml'];
 export async function bundleLib(srcRoot = root) {
   const parts = [];
   for (const f of BUNDLE_FILES) {
@@ -113,6 +115,23 @@ export function nightsJson(snapshots, order, games = []) {
     games: packGames(games, order) });
 }
 
+// ── Form (lib/form.mjs) ──
+// The cached Rotations, Impact and Shot Charts data in data/form/, or null
+// when the folder is not there (the section works without it).
+export async function readFormData(dataDir) {
+  const dir = join(dataDir, 'form');
+  const g = await readJson(join(dir, 'games_' + SEASON + '.json'), null);
+  if (!g) return null;
+  return {
+    cache: g.games || {},
+    players: (await readJson(join(dir, 'players_' + SEASON + '.json'), { players: {} })).players || {},
+    shots: (await readJson(join(dir, 'shots_' + SEASON + '.json'), { players: {} })).players || {},
+  };
+}
+
+// A saved night's Form table, as data/form/history/<date>.json stores it.
+export const formSnapshot = (date, rows) => JSON.stringify({ date, rows }) + '\n';
+
 async function readPregames(dataDir) {
   const root = join(dataDir, 'pregame');
   const out = [];
@@ -144,18 +163,24 @@ export async function renderAll({ dataDir = DATA, srcRoot = root, today = etDate
   const prev = before.length ? before[before.length - 1] : null;
   const order = teams.map((t) => t.abbr);
   const nights = nightsJson(snapshots, order, games);
+  // Form: the current table (every logged game) and one per saved night.
+  const fd = await readFormData(dataDir);
+  const formRows = fd ? formModel({ teams, games, ...fd, through: null }) : null;
+  const formHistory = fd ? snapshots.map((s) => ({ date: s.date, text: formSnapshot(s.date, formModel({ teams, games, ...fd, through: s.date })) })) : [];
+  const teamMeta = teams.map(({ abbr, nba_id, conf, short, name, ssf_slug }) => ({ abbr, nba_id, conf, short, name, ssf_slug }));
   const styles = await readFile(join(srcRoot, 'src/styles.css'), 'utf8');
   const tipsJs = await readFile(join(srcRoot, 'src/tips.js'), 'utf8');
   const fonts = await fontsCss();
   const data = {
     pageUrl: PAGE_URL,
     gameDate,
-    teams: teams.map(({ abbr, nba_id, conf, short, name, ssf_slug }) => ({ abbr, nba_id, conf, short, name, ssf_slug })),
+    teams: teamMeta,
     lines: { teams: lines.teams },
     payroll: payroll ? { payroll: payroll.payroll } : null,
     current: packTeams(standings.teams, order),
     nightsPath: 'data/nights.json',
     nightsVersion: hash(nights),
+    form: formRows ? { path: 'data/form/history/', dates: formHistory.map((h) => h.date), version: hash(formHistory.map((h) => h.text).join('')) } : null,
   };
   const index = pageHtml({
     rows, conferences, lines,
@@ -170,7 +195,8 @@ export async function renderAll({ dataDir = DATA, srcRoot = root, today = etDate
     bundleJs: await bundleLib(srcRoot),
     viewsJs: await readFile(join(srcRoot, 'src/views.js'), 'utf8'),
     styles, fontsCss: fonts,
-    sortJs: await readFile(join(srcRoot, 'src/sort.js'), 'utf8'),
+    sortJs: await readFile(join(srcRoot, 'src/sort.js'), 'utf8') + (formRows ? '\n' + await readFile(join(srcRoot, 'src/formsort.js'), 'utf8') : ''),
+    formBlock: formRows ? formHtml(formRows, teamMeta) : '',
     tipsJs,
   });
 
@@ -185,19 +211,25 @@ export async function renderAll({ dataDir = DATA, srcRoot = root, today = etDate
   const pregames = await readPregames(dataDir);
   const schedule = await readJson(join(dataDir, 'schedule_' + SEASON + '.json'), null);
   const byAbbr = Object.fromEntries(teams.map((t) => [t.abbr, t]));
-  const teamPages = teams.map((t) => ({
+  const teamPages = teams.map((t) => {
+    const fr = formRows ? formRows.find((r) => r.abbr === t.abbr) : null;
+    const form = fr ? { row: fr, rolling: rollingNet(teamGameRows(t.abbr, games, fd.cache, null)), teamMeta } : null;
+    return {
     slug: t.ssf_slug,
     url: teamPageUrl(t),
-    key: JSON.stringify(standings.teams[t.abbr]) + (luck && luck.teams[t.abbr] ? JSON.stringify(luck.teams[t.abbr]) : ''),
+    key: JSON.stringify(standings.teams[t.abbr]) + (luck && luck.teams[t.abbr] ? JSON.stringify(luck.teams[t.abbr]) : '')
+      + (form ? JSON.stringify(form.row) + JSON.stringify(form.rolling) : ''),
     html: teamPageHtml({
       team: t, row: now[t.abbr], base: base ? base[t.abbr] : null, baseDate: prev ? prev.date : null,
       series: teamSeries(t.abbr, nightRows), games: teamGames(t.abbr, log), next: schedule ? nextScheduled(t.abbr, schedule.games, log, today) : nextGame(t.abbr, pregames, log, gameDate),
       peers: teams.filter((p) => p.conf === t.conf && p.abbr !== t.abbr), byAbbr,
       line: lines.teams[t.abbr].line, last: lines.teams[t.abbr].last_season_wins, styles, fontsCss: fonts, tipsJs,
       injuryLuck: luck ? luck.teams[t.abbr] || null : null,
+      form,
     }),
-  }));
-  return { index, nights, teamPages, standings, luck };
+  };
+  });
+  return { index, nights, teamPages, standings, luck, formRows, formHistory };
 }
 
 export async function renderPage(opts = {}) {
@@ -210,6 +242,18 @@ export const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0,
 // a rebuild that only moves the "Updated" time (or the template) never
 // moves it. /standings follows every team's numbers, a team page its own.
 export const standingsKey = (standings) => JSON.stringify(standings.teams);
+
+// /standings' key: every team's numbers, the injury luck numbers once
+// committed, and the Form table once data/form/ exists.
+export const indexKey = (standings, luck, formRows) => standingsKey(standings) + (luck ? JSON.stringify(luck.teams) : '') + (formRows ? JSON.stringify(formRows) : '');
+
+// The current Form table from the committed data, or null (no data/form/).
+export async function currentFormRows(dataDir = DATA) {
+  const fd = await readFormData(dataDir);
+  if (!fd) return null;
+  const { teams } = await readJson(join(dataDir, 'teams.json'));
+  return formModel({ teams, games: fromLog(await readGameLog(dataDir)), ...fd, through: null });
+}
 
 // pages: [{ url, key }]. Returns the new state and the sitemap text.
 export function updateSitemap(state, pages, today) {
@@ -241,8 +285,22 @@ export async function build({ today = etDate(), dataDir = DATA, outDir = root, s
     await mkdir(join(outDir, tp.slug), { recursive: true });
     await put(join(outDir, tp.slug, 'index.html'), tp.html);
   }
+  // Form history: a saved night's table is written once; the latest saved
+  // night is rewritten while it changes (late Rotations pages, a score
+  // correction), and never again once a later night is saved.
+  if (all.formHistory.length) {
+    const fdir = join(dataDir, 'form', 'history');
+    await mkdir(fdir, { recursive: true });
+    const latest = all.formHistory[all.formHistory.length - 1].date;
+    for (const h of all.formHistory) {
+      const path = join(fdir, h.date + '.json');
+      let old = null;
+      try { old = await readFile(path, 'utf8'); } catch { /* new */ }
+      if (old === null || (h.date === latest && old !== h.text)) await writeFile(path, h.text);
+    }
+  }
   const statePath = join(dataDir, 'page_hashes.json');
-  const pages = [{ url: PAGE_URL, key: standingsKey(all.standings) + (all.luck ? JSON.stringify(all.luck.teams) : '') }, ...all.teamPages.map((tp) => ({ url: tp.url, key: tp.key }))];
+  const pages = [{ url: PAGE_URL, key: indexKey(all.standings, all.luck, all.formRows) }, ...all.teamPages.map((tp) => ({ url: tp.url, key: tp.key }))];
   const { state, xml } = updateSitemap(await readJson(statePath, {}), pages, today);
   await put(statePath, JSON.stringify(state, null, 2) + '\n');
   await put(join(outDir, 'sitemap.xml'), xml);

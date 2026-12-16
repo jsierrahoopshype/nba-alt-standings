@@ -61,11 +61,13 @@ jobs:
         run: node scripts/update.mjs $FORCE $SCHEDULE
 
       - name: Page tests
-        run: node test/data-and-page.test.mjs
+        run: |
+          node test/data-and-page.test.mjs
+          node test/form.test.mjs
 
       - name: Commit if anything changed
         run: |
-          # data/, index.html, sitemap.xml and the 30 <slug>/index.html team pages
+          # data/ (data/form/ included), index.html, sitemap.xml and the 30 <slug>/index.html team pages
           git add -A
           if git diff --cached --quiet; then
             echo "No changes."

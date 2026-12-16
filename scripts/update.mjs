@@ -25,6 +25,11 @@
 //      run) or when there is no cached copy; a failed fetch keeps the cache.
 //   Injury luck: Injury History's numbers, fetched every run and committed as
 //      data/injury_luck_2026-27.json when they change (that alone rebuilds).
+//   Form: Rotations game pages for logged games not cached yet (every run),
+//      Impact's player slugs, and on forced runs (the 10:23 UTC safety net,
+//      after Shot Charts' nightly build) the Shot Charts files, cached in
+//      data/form/ (scripts/formdata.mjs). New data alone means a rebuild; a
+//      failed fetch keeps the cache. Only when data/form/ exists.
 //   6. Payroll, then the pages (/standings, the 30 team pages, the saved
 //      nights file) and the sitemap, only when some file was written. The
 //      "Updated" time (standings.updated_at) moves only when the standings
@@ -43,6 +48,7 @@ import { standingsReflect } from '../lib/scoreboard.mjs';
 import { addDays } from '../lib/timeframe.mjs';
 import { build } from './build.mjs';
 import { logFinal, readGameLog, missingLogDates, datesMissingPeriods } from './gamelog.mjs';
+import { updateFormData } from './formdata.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DEFAULT_DATA = join(root, 'data');
@@ -67,14 +73,14 @@ export async function archivePregame(dataDir, entry) {
   }
 }
 
-export async function run({ dataDir = DEFAULT_DATA, outDir = root, now = new Date(), force = false, refreshSchedule = false, skipInjuryLuck = false } = {}) {
+export async function run({ dataDir = DEFAULT_DATA, outDir = root, now = new Date(), force = false, refreshSchedule = false, skipInjuryLuck = false, skipForm = false } = {}) {
   const today = etDate(now);
   const dates = [addDays(today, -1), today];
   const { teams } = await readJson(join(dataDir, 'teams.json'));
   const prev = await readJson(join(dataDir, 'standings.json'));
   const finalsPath = join(dataDir, 'finals.json');
   const finals = await readJson(finalsPath, { dates: {} });
-  const result = { pregame: 0, logged: 0, corrections: 0, periods: 0, newFinals: 0, counted: 0, standingsChanged: false, payrollChanged: false, scheduleChanged: false, injuryLuckChanged: false, snapshots: [], built: false };
+  const result = { pregame: 0, logged: 0, corrections: 0, periods: 0, newFinals: 0, counted: 0, standingsChanged: false, payrollChanged: false, scheduleChanged: false, injuryLuckChanged: false, formChanged: false, snapshots: [], built: false };
 
   // ── 0. Schedule: once a day, or when there is no cached copy ──
   const schedPath = join(dataDir, 'schedule_' + SEASON + '.json');
@@ -130,9 +136,17 @@ export async function run({ dataDir = DEFAULT_DATA, outDir = root, now = new Dat
   if (missing.length) {
     try { await logGames((await scoreboards(teams, missing)).games); } catch (e) { console.log('game log backfill: ' + e.message); }
   }
+  // Form data (Rotations, Impact, Shot Charts), after the game log so a game
+  // logged this run is fetched this run when its page is up.
+  if (!skipForm) {
+    try {
+      const f = await updateFormData({ dataDir, log: await readGameLog(dataDir), shots: force });
+      result.formChanged = !f.skipped && (f.games > 0 || f.players || f.shots > 0);
+    } catch (e) { console.log('form: kept the cached data: ' + e.message); }
+  }
   // Anything written so far (or a forced run, which rebuilds so each team
   // page's next game moves on with the calendar) means a rebuild.
-  const wroteLogs = () => result.pregame + result.logged + result.corrections + result.periods > 0 || result.scheduleChanged || result.injuryLuckChanged || force;
+  const wroteLogs = () => result.pregame + result.logged + result.corrections + result.periods > 0 || result.scheduleChanged || result.injuryLuckChanged || result.formChanged || force;
 
   // ── 3. Anything new? ──
   const counted = new Set(Object.values(finals.dates).flat());

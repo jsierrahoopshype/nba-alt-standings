@@ -76,8 +76,33 @@
       lab.textContent = text.label; lab.hidden = !text.label;
       note.textContent = text.note; note.hidden = !text.note;
       if (window.hmBindSort) window.hmBindSort();
+      loadForm(t2);
     })
     .catch(function () {
       lab.textContent = 'The saved nights could not be loaded. Showing the whole season.';
     });
+
+  // The Form block: As of draws the table saved with that night
+  // (data/form/history/<date>.json, the nearest saved night on or before
+  // it); Since keeps the latest 10 games and says so.
+  function loadForm(t2) {
+    var box = document.getElementById('tf-form');
+    if (!box || !D.form) return;
+    var say = function (text) {
+      var p = document.createElement('p');
+      p.className = 'note fm-tfnote';
+      p.textContent = text;
+      var old = box.querySelector('.fm-tfnote');
+      if (old) old.remove();
+      box.insertBefore(p, box.querySelector('.fm-sort'));
+    };
+    if (t2.kind !== 'asof') { say('Form always covers each team\u2019s latest 10 games, whatever the timeframe above.'); return; }
+    var day = null;
+    D.form.dates.forEach(function (d) { if (t2.used && d <= t2.used && (!day || d > day)) day = d; });
+    if (!day) { say('No Form table was saved on or before that night. This is the latest one.'); return; }
+    fetch(base + D.form.path + day + '.json?v=' + D.form.version)
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (j) { box.innerHTML = HM.formHtml(j.rows, D.teams, { asof: day, asofLabel: HM.fmtDay(day) }); if (window.hmFormInit) window.hmFormInit(); })
+      .catch(function () { say('That night\u2019s Form table could not be loaded. This is the latest one.'); });
+  }
 })();

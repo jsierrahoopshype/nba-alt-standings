@@ -20,7 +20,7 @@ import { parseEspn, parseNbaSchedule, payrollByTeam, parseWL } from '../lib/sour
 import { buildRows, byConference, leaders, movers, moverText, joinAnd } from '../lib/model.mjs';
 import { PAGE_URL, LOGO_BASE, SSF_TEAM_BASE, TITLE, DESCRIPTION, moversHtml } from '../lib/render.mjs';
 import { pageHtml } from '../lib/page.mjs';
-import { checkLines, updateSitemap, fontsCss, renderPage, POSSIBLE_WINS, standingsKey } from '../scripts/build.mjs';
+import { checkLines, updateSitemap, fontsCss, renderPage, POSSIBLE_WINS, standingsKey, indexKey, currentFormRows } from '../scripts/build.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const J = async (p) => JSON.parse(await readFile(join(root, p), 'utf8'));
@@ -192,10 +192,16 @@ for (const [name, full] of [['committed page', page], ['mid-season sample', samp
   ok(name + ': fonts only from /standings/fonts/ (same origin, versioned)', fontUrls.length === 2 && fontUrls.every((u) => /^\/standings\/fonts\/[a-z-]+\.woff2\?v=[0-9a-f]{10}$/.test(u)), fontUrls);
   const srcs = [...html.matchAll(/\b(?:src|href)="(https?:[^"]+)"/g)].map((m) => m[1]);
   const fetched = [...html.matchAll(/<(?:img|image)\b[^>]*\b(?:src|href)="([^"]+)"/g)].map((m) => m[1]);
-  ok(name + ': every image is an nba-headshots logo', fetched.length > 0 && fetched.every((u) => u.startsWith(LOGO_BASE) && /\/16106127\d\d\.svg$/.test(u)), fetched.filter((u) => !u.startsWith(LOGO_BASE)));
-  ok(name + ': every link is hoopsmatic.com or mailto', srcs.filter((u) => !u.startsWith(LOGO_BASE)).every((u) => u.startsWith('https://hoopsmatic.com/')), srcs.filter((u) => !u.startsWith(LOGO_BASE) && !u.startsWith('https://hoopsmatic.com/')));
+  // Images: team logos, and (in the Form block) player headshots from the
+  // same nba-headshots library.
+  const HS = 'https://jsierrahoopshype.github.io/nba-headshots/players/headshots/face-fill/';
+  const okImg = (u) => (u.startsWith(LOGO_BASE) && /\/16106127\d\d\.svg$/.test(u)) || (u.startsWith(HS) && /\/\d+-[a-z0-9-]+\.webp$/.test(u));
+  ok(name + ': every image is an nba-headshots logo or headshot', fetched.length > 0 && fetched.every(okImg), fetched.filter((u) => !okImg(u)));
+  ok(name + ': every link is hoopsmatic.com or mailto', srcs.filter((u) => !u.startsWith(LOGO_BASE) && !u.startsWith(HS)).every((u) => u.startsWith('https://hoopsmatic.com/')), srcs.filter((u) => !u.startsWith(LOGO_BASE) && !u.startsWith(HS) && !u.startsWith('https://hoopsmatic.com/')));
   const teamLinks = [...html.matchAll(/<a class="tm" href="([^"]+)"/g)].map((m) => m[1]);
-  ok(name + ': 30 team links, each the team\'s standings page', teamLinks.length === 30 && new Set(teamLinks).size === 30 && teamLinks.every((u) => /^https:\/\/hoopsmatic\.com\/standings\/[a-z0-9-]+$/.test(u)));
+  // 30 in the standings tables, 30 more in the Form table when it is there.
+  const formOn = html.includes('id="tf-form"');
+  ok(name + ': 30 team links (60 with the Form table), each the team\'s standings page', teamLinks.length === (formOn ? 60 : 30) && new Set(teamLinks).size === 30 && teamLinks.every((u) => /^https:\/\/hoopsmatic\.com\/standings\/[a-z0-9-]+$/.test(u)));
   ok(name + ': Lakers link -> /standings/lakers, Blazers -> /standings/trail-blazers (Salary Season Finder slugs)', teamLinks.includes('https://hoopsmatic.com/standings/lakers') && teamLinks.includes('https://hoopsmatic.com/standings/trail-blazers'));
   const tables = [...html.matchAll(/<table class="lb"[\s\S]*?<\/table>/g)].map((m) => m[0]);
   ok(name + ': two tables, East then West', tables.length === 2 && tables[0].includes('Eastern Conference') && tables[1].includes('Western Conference') && html.indexOf('Eastern Conference</h2>') < html.indexOf('Western Conference</h2>'));
@@ -241,7 +247,8 @@ ok('sitemap.xml: /standings and the 30 team pages, each with its lastmod from pa
 // the key is the standings numbers plus, once committed, the injury luck numbers (scripts/build.mjs)
 let luckFile = null;
 try { luckFile = await J('data/injury_luck_2026-27.json'); } catch { luckFile = null; }
-ok('page_hashes.json: hash matches the committed standings numbers', updateSitemap(hashes, [{ url: PAGE_URL, key: standingsKey(await J('data/standings.json')) + (luckFile ? JSON.stringify(luckFile.teams) : '') }], '2099-01-01').state.pages[PAGE_URL].lastmod === hashes.pages[PAGE_URL].lastmod);
+// ... and the Form table once data/form/ is committed
+ok('page_hashes.json: hash matches the committed standings numbers', updateSitemap(hashes, [{ url: PAGE_URL, key: indexKey(await J('data/standings.json'), luckFile, await currentFormRows(join(root, 'data'))) }], '2099-01-01').state.pages[PAGE_URL].lastmod === hashes.pages[PAGE_URL].lastmod);
 ok('description is unique to this page and names the section', DESCRIPTION.includes('Vegas') && DESCRIPTION.length < 170);
 
 console.log(failed ? `\n${failed} test(s) FAILED` : '\nall tests passed');
