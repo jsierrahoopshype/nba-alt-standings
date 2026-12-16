@@ -25,6 +25,20 @@ Fonts are shared files, `fonts/*.woff2`, served at `/standings/fonts/` and versi
 
 The Injury Luck column (after Luck) and the line on each team page come from the Injury History section: every update run fetches its `assets/injury-luck.json` (GitHub Pages first, hoopsmatic.com as the fallback, `lib/injuryluck.mjs`), keeps this season's regular-season numbers and commits them as `data/injury_luck_2026-27.json` when they change, which alone triggers a rebuild. Nothing is recomputed here. A failed or incomplete fetch keeps the committed copy. The As of and Since views leave the column out, since the file only has season-to-date numbers. Each number links to the team's page at https://hoopsmatic.com/injury-history/injury-luck/<team>/.
 
+## Form
+
+A Form table near the top of `/standings`: each team's last 10 games against all of its games before them (from 5 of those on), as net rating per 100 possessions, with its league rank on offense and defense in each stretch and up to three "who's driving it" lines per team. Sorted by the biggest change either way; buttons re-sort by biggest climb or biggest drop. Each team page gets a Form section: its rolling last-10 net rating after every game against its season net rating, and the same lines.
+
+Nothing new is collected and no new pipeline runs: `scripts/formdata.mjs` (called by every update run) copies what three HoopsMatic sections already publish into `data/form/`:
+
+- Rotations, `g/<date>-<away>-<home>/` (github.io first, hoopsmatic.com as the fallback): each game's possessions per side and each player's status (played, did not play, out with the reason), seconds, on-court possessions and plus-minus. Only games not cached yet are fetched, so most runs fetch nothing. Points come from this repo's game log; a game whose page is not up yet counts with the team's average possessions until it is.
+- Impact, `lb.json`: player id to Impact page slug, for the links. Its RAPM is season-only, so it is not a signal here.
+- Shot Charts, `data/players/<id/100>/<id>.json`: this season's regular-season shots per zone per game date, on forced runs (the 10:23 UTC safety net, after Shot Charts' own nightly build), with ETags so an unchanged file is not downloaded again.
+
+Players link to their Impact page, else their Rotations page. Headshots come from the nba-headshots library (the same host as the logos) and appear only where a sentence opens with the player.
+
+`lib/form.mjs` works out the table and the lines (thresholds in `T` and `ZONES`), `lib/formview.mjs` draws them (bundled into the page for As of). Every saved night gets `data/form/history/<date>.json`, written once, the latest rewritten while it changes; As of draws that night's table, Since keeps the latest 10 games and says so. Tests: `node test/form.test.mjs` (after a build).
+
 ## Team pages
 
 `/standings/<slug>` (Salary Season Finder's slugs: `lakers`, `trail-blazers` ...): record, conference and league rank, the change since the previous game night, the same eight metrics as the table, one chart per metric over the saved nights (from 5 nights on), the game log, the next game when the pregame archive has it, and links to the full standings, the team's Salary Season Finder page and its 14 conference rivals.
@@ -57,4 +71,5 @@ node test/phase1.test.mjs
 node test/phase1b.test.mjs
 node test/phase1c.test.mjs
 node test/injury-luck.test.mjs
+node test/form.test.mjs
 ```

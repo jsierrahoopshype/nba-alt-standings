@@ -194,3 +194,65 @@ table.glog tbody tr{cursor:default}
   .mcharts{grid-template-columns:1fr 1fr}
   .stat-card .num{font-size:1.05rem}
 }
+
+/* Form table (lib/formview.mjs). Each team is a <tbody>: its numbers and
+   its driver lines. Phones: one card per team, no sideways scrolling, the
+   column name shown above each number. From 700px: a plain table. Tinted
+   backgrounds, never coloured numbers: green better, red worse. */
+.fm-lede{font-size:.8rem;color:var(--text-secondary);margin-bottom:.5rem;max-width:60rem}
+.fm-sort{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.6rem}
+.fm-sort button{font:inherit;font-family:'JetBrains Mono',monospace;font-size:.68rem;font-weight:600;text-transform:uppercase;
+  letter-spacing:.04em;min-height:44px;padding:0 .8rem;border:1px solid var(--border);border-radius:8px;
+  background:var(--surface);color:var(--text-secondary);cursor:pointer}
+.fm-sort button:hover{border-color:var(--accent);color:var(--accent)}
+.fm-sort button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.fm-sort button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+table.fm{width:100%;border-collapse:separate;border-spacing:0;font-size:.8rem}
+table.fm thead{display:none}
+table.fm tbody.fm-t{display:block;background:var(--surface);border:1px solid var(--border);border-radius:12px;
+  margin-bottom:.55rem;overflow:hidden}
+table.fm tr.fm-r{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--border);
+  border-bottom:1px solid var(--border)}
+table.fm tr.fm-r>*{background:var(--surface);padding:.4rem .55rem;text-align:left}
+table.fm .fm-team{grid-column:1/-1;font-weight:600}
+table.fm .fm-team .tm{min-height:32px}
+table.fm .fm-team img{width:24px;height:24px}
+table.fm tr.fm-r td{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:.82rem}
+table.fm tr.fm-r td::before{content:attr(data-l);display:block;font-family:'DM Sans',sans-serif;font-size:.58rem;
+  font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--text-secondary)}
+table.fm td small{display:block;font-size:.64rem;font-weight:500;color:var(--text-secondary)}
+table.fm tr.fm-d{display:block}
+table.fm tr.fm-d td{display:block;padding:.5rem .6rem .55rem}
+.fm-ar{font-size:.62rem;margin-right:.2rem}
+/* tints: t1 lightest to t4 strongest */
+.fm-up.t1{background:#ecf7ef!important}.fm-up.t2{background:#d6efdd!important}.fm-up.t3{background:#bce5c8!important}.fm-up.t4{background:#9fd9b0!important}
+.fm-dn.t1{background:#fcefef!important}.fm-dn.t2{background:#f8dcdc!important}.fm-dn.t3{background:#f3c4c4!important}.fm-dn.t4{background:#eda9a9!important}
+.fm-why{list-style:none;display:grid;gap:.4rem}
+.fm-why li{font-size:.8rem;line-height:1.4;display:flex;gap:.45rem;align-items:flex-start}
+.fm-why li a{font-weight:600}
+.fm-hs{width:28px;height:28px;border-radius:50%;flex-shrink:0;background:#f0f0f2;object-fit:cover;object-position:top}
+.fm-none{font-size:.78rem;color:var(--text-secondary)}
+.fm-few table.fm tbody.fm-t:nth-of-type(n+11){display:none}
+.fm-all{font:inherit;font-size:.8rem;font-weight:600;min-height:44px;width:100%;margin-top:.55rem;border:1px solid var(--border);
+  border-radius:12px;background:var(--surface);color:var(--accent);cursor:pointer}
+.fm-all:hover{border-color:var(--accent)}
+.fm-all:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.fm-h3{font-size:.84rem;font-weight:700;margin:.7rem 0 .4rem}
+.fm-more{font-size:.8rem;margin-top:.5rem}
+.fm-charts{margin-bottom:.2rem}
+#form .fm-why,#form .fm-none{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:.6rem .7rem}
+@media(min-width:700px){
+  .fm-wrap{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+  table.fm thead{display:table-header-group}
+  table.fm thead th{background:var(--surface-hover);color:var(--text-secondary);text-transform:uppercase;letter-spacing:.04em;
+    font-size:.6rem;font-weight:600;padding:.6rem .5rem;text-align:center;border-bottom:1px solid var(--border);white-space:nowrap}
+  table.fm thead th.fm-team{text-align:left}
+  table.fm tbody.fm-t{display:table-row-group;border:0;border-radius:0;margin:0;background:none}
+  table.fm tr.fm-r{display:table-row;background:none}
+  table.fm tr.fm-r>*{padding:.5rem .5rem;text-align:center;border-top:1px solid var(--border)}
+  table.fm tbody.fm-t:first-of-type tr.fm-r>*{border-top:0}
+  table.fm .fm-team{text-align:left!important;white-space:nowrap}
+  table.fm tr.fm-r td::before{content:none}
+  table.fm tr.fm-d{display:table-row}
+  table.fm tr.fm-d td{display:table-cell;padding:0 .7rem .6rem 2.6rem;text-align:left}
+}
