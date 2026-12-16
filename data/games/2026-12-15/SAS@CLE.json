@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-15_SAS@CLE",
+  "game_id": "401910115",
+  "id_source": "espn",
+  "date": "2026-12-15",
+  "away": {
+    "abbr": "SAS",
+    "score": 117
+  },
+  "home": {
+    "abbr": "CLE",
+    "score": 113
+  },
+  "periods": 4,
+  "final_at": "2026-12-16T04:49:56.566Z",
+  "correction": false
+}
