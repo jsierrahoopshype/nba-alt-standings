@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-16_UTA@CHI",
+  "game_id": "401910124",
+  "id_source": "espn",
+  "date": "2026-12-16",
+  "tip": "2026-12-17T01:00Z",
+  "saved_at": "2026-12-16T07:37:42.918Z",
+  "away": {
+    "abbr": "UTA",
+    "w": 7,
+    "l": 20,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CHI",
+    "w": 10,
+    "l": 15,
+    "record_source": "ESPN"
+  }
+}

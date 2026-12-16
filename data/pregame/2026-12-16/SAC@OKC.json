@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-16_SAC@OKC",
+  "game_id": "401910127",
+  "id_source": "espn",
+  "date": "2026-12-16",
+  "tip": "2026-12-17T01:00Z",
+  "saved_at": "2026-12-16T07:37:42.918Z",
+  "away": {
+    "abbr": "SAC",
+    "w": 3,
+    "l": 21,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "OKC",
+    "w": 13,
+    "l": 12,
+    "record_source": "ESPN"
+  }
+}

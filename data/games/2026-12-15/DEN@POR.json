@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-15_DEN@POR",
+  "game_id": "401910116",
+  "id_source": "espn",
+  "date": "2026-12-15",
+  "away": {
+    "abbr": "DEN",
+    "score": 120
+  },
+  "home": {
+    "abbr": "POR",
+    "score": 111
+  },
+  "periods": 4,
+  "final_at": "2026-12-16T07:37:42.918Z",
+  "correction": false
+}

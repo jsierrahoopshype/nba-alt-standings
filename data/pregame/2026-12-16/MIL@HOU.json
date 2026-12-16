@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-16_MIL@HOU",
+  "game_id": "401910128",
+  "id_source": "espn",
+  "date": "2026-12-16",
+  "tip": "2026-12-17T01:30Z",
+  "saved_at": "2026-12-16T07:37:42.918Z",
+  "away": {
+    "abbr": "MIL",
+    "w": 5,
+    "l": 22,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "HOU",
+    "w": 19,
+    "l": 7,
+    "record_source": "ESPN"
+  }
+}
