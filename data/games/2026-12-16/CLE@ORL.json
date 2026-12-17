@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-16_CLE@ORL",
+  "game_id": "401910121",
+  "id_source": "espn",
+  "date": "2026-12-16",
+  "away": {
+    "abbr": "CLE",
+    "score": 130
+  },
+  "home": {
+    "abbr": "ORL",
+    "score": 112
+  },
+  "periods": 4,
+  "final_at": "2026-12-17T02:58:51.215Z",
+  "correction": false
+}

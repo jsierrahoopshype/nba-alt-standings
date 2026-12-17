@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-16_LAC@CHA",
+  "game_id": "401910118",
+  "id_source": "espn",
+  "date": "2026-12-16",
+  "away": {
+    "abbr": "LAC",
+    "score": 86
+  },
+  "home": {
+    "abbr": "CHA",
+    "score": 109
+  },
+  "periods": 4,
+  "final_at": "2026-12-17T02:58:51.215Z",
+  "correction": false
+}
