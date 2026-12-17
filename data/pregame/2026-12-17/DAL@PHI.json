@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-17_DAL@PHI",
+  "game_id": "401910131",
+  "id_source": "espn",
+  "date": "2026-12-17",
+  "tip": "2026-12-18T00:00Z",
+  "saved_at": "2026-12-17T10:43:57.772Z",
+  "away": {
+    "abbr": "DAL",
+    "w": 15,
+    "l": 10,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "PHI",
+    "w": 18,
+    "l": 9,
+    "record_source": "ESPN"
+  }
+}

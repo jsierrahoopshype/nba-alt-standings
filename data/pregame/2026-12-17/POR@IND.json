@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-17_POR@IND",
+  "game_id": "401910130",
+  "id_source": "espn",
+  "date": "2026-12-17",
+  "tip": "2026-12-18T00:00Z",
+  "saved_at": "2026-12-17T10:43:57.772Z",
+  "away": {
+    "abbr": "POR",
+    "w": 15,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "IND",
+    "w": 11,
+    "l": 15,
+    "record_source": "ESPN"
+  }
+}

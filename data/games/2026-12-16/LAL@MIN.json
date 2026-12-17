@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-16_LAL@MIN",
+  "game_id": "401910129",
+  "id_source": "espn",
+  "date": "2026-12-16",
+  "away": {
+    "abbr": "LAL",
+    "score": 121
+  },
+  "home": {
+    "abbr": "MIN",
+    "score": 118
+  },
+  "periods": 4,
+  "final_at": "2026-12-17T10:43:57.772Z",
+  "correction": false
+}

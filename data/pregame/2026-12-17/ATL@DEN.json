@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-17_ATL@DEN",
+  "game_id": "401910132",
+  "id_source": "espn",
+  "date": "2026-12-17",
+  "tip": "2026-12-18T02:00Z",
+  "saved_at": "2026-12-17T10:43:57.772Z",
+  "away": {
+    "abbr": "ATL",
+    "w": 15,
+    "l": 10,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "DEN",
+    "w": 14,
+    "l": 10,
+    "record_source": "ESPN"
+  }
+}

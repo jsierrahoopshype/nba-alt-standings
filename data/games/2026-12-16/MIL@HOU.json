@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-16_MIL@HOU",
+  "game_id": "401910128",
+  "id_source": "espn",
+  "date": "2026-12-16",
+  "away": {
+    "abbr": "MIL",
+    "score": 111
+  },
+  "home": {
+    "abbr": "HOU",
+    "score": 122
+  },
+  "periods": 4,
+  "final_at": "2026-12-17T10:43:57.772Z",
+  "correction": false
+}
