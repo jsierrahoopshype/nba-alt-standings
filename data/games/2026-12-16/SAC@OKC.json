@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-16_SAC@OKC",
+  "game_id": "401910127",
+  "id_source": "espn",
+  "date": "2026-12-16",
+  "away": {
+    "abbr": "SAC",
+    "score": 102
+  },
+  "home": {
+    "abbr": "OKC",
+    "score": 113
+  },
+  "periods": 4,
+  "final_at": "2026-12-17T03:56:54.438Z",
+  "correction": false
+}

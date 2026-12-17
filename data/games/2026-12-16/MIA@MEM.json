@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-16_MIA@MEM",
+  "game_id": "401910125",
+  "id_source": "espn",
+  "date": "2026-12-16",
+  "away": {
+    "abbr": "MIA",
+    "score": 106
+  },
+  "home": {
+    "abbr": "MEM",
+    "score": 113
+  },
+  "periods": 4,
+  "final_at": "2026-12-17T03:56:54.438Z",
+  "correction": false
+}

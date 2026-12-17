@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-16_DAL@BKN",
+  "game_id": "401910122",
+  "id_source": "espn",
+  "date": "2026-12-16",
+  "away": {
+    "abbr": "DAL",
+    "score": 124
+  },
+  "home": {
+    "abbr": "BKN",
+    "score": 118
+  },
+  "periods": 4,
+  "final_at": "2026-12-17T03:56:54.438Z",
+  "correction": false
+}
