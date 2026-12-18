@@ -5,13 +5,13 @@
   "phase": "regular",
   "teams": {
     "ATL": {
-      "net": 0.16,
-      "games": 25,
+      "net": 0.11538461538461539,
+      "games": 26,
       "opp_out": 8,
-      "opp_sg": 42,
-      "own_out": 4,
-      "own_sg": 25,
-      "rank": 16
+      "opp_sg": 44,
+      "own_out": 5,
+      "own_sg": 26,
+      "rank": 17
     },
     "BOS": {
       "net": 0.2222222222222222,
@@ -68,12 +68,12 @@
       "rank": 29
     },
     "IND": {
-      "net": -0.19230769230769232,
-      "games": 26,
-      "opp_out": 13,
-      "opp_sg": 48,
-      "own_out": 18,
-      "own_sg": 52,
+      "net": -0.18518518518518517,
+      "games": 27,
+      "opp_out": 14,
+      "opp_sg": 50,
+      "own_out": 19,
+      "own_sg": 54,
       "rank": 21
     },
     "MIA": {
@@ -83,7 +83,7 @@
       "opp_sg": 44,
       "own_out": 2,
       "own_sg": 52,
-      "rank": 11
+      "rank": 10
     },
     "MIL": {
       "net": 0.5357142857142857,
@@ -110,16 +110,16 @@
       "opp_sg": 48,
       "own_out": 23,
       "own_sg": 25,
-      "rank": 24
+      "rank": 25
     },
     "PHI": {
-      "net": -0.4444444444444444,
-      "games": 27,
-      "opp_out": 13,
-      "opp_sg": 43,
+      "net": -0.39285714285714285,
+      "games": 28,
+      "opp_out": 14,
+      "opp_sg": 44,
       "own_out": 25,
-      "own_sg": 108,
-      "rank": 25
+      "own_sg": 112,
+      "rank": 24
     },
     "TOR": {
       "net": -0.7307692307692307,
@@ -140,22 +140,22 @@
       "rank": 7
     },
     "DAL": {
-      "net": 0.36,
-      "games": 25,
+      "net": 0.3076923076923077,
+      "games": 26,
       "opp_out": 14,
-      "opp_sg": 42,
-      "own_out": 5,
-      "own_sg": 25,
-      "rank": 9
+      "opp_sg": 46,
+      "own_out": 6,
+      "own_sg": 26,
+      "rank": 11
     },
     "DEN": {
-      "net": 0.4583333333333333,
-      "games": 24,
-      "opp_out": 12,
-      "opp_sg": 34,
+      "net": 0.48,
+      "games": 25,
+      "opp_out": 13,
+      "opp_sg": 35,
       "own_out": 1,
-      "own_sg": 48,
-      "rank": 5
+      "own_sg": 50,
+      "rank": 4
     },
     "GSW": {
       "net": -0.2692307692307692,
@@ -200,7 +200,7 @@
       "opp_sg": 42,
       "own_out": 0,
       "own_sg": 0,
-      "rank": 4
+      "rank": 5
     },
     "MIN": {
       "net": -0.5714285714285714,
@@ -218,7 +218,7 @@
       "opp_sg": 38,
       "own_out": 0,
       "own_sg": 0,
-      "rank": 10
+      "rank": 9
     },
     "OKC": {
       "net": -1.5,
@@ -239,12 +239,12 @@
       "rank": 3
     },
     "POR": {
-      "net": 0.11538461538461539,
-      "games": 26,
-      "opp_out": 13,
-      "opp_sg": 35,
-      "own_out": 10,
-      "own_sg": 52,
+      "net": 0.1111111111111111,
+      "games": 27,
+      "opp_out": 14,
+      "opp_sg": 37,
+      "own_out": 11,
+      "own_sg": 54,
       "rank": 18
     },
     "SAC": {
@@ -263,7 +263,7 @@
       "opp_sg": 39,
       "own_out": 8,
       "own_sg": 56,
-      "rank": 17
+      "rank": 16
     },
     "UTA": {
       "net": -0.5,
