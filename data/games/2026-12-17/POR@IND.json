@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-17_POR@IND",
+  "game_id": "401910130",
+  "id_source": "espn",
+  "date": "2026-12-17",
+  "away": {
+    "abbr": "POR",
+    "score": 108
+  },
+  "home": {
+    "abbr": "IND",
+    "score": 100
+  },
+  "periods": 4,
+  "final_at": "2026-12-18T03:15:11.892Z",
+  "correction": false
+}
