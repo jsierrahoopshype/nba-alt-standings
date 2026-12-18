@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-17_ATL@DEN",
+  "game_id": "401910132",
+  "id_source": "espn",
+  "date": "2026-12-17",
+  "away": {
+    "abbr": "ATL",
+    "score": 122
+  },
+  "home": {
+    "abbr": "DEN",
+    "score": 115
+  },
+  "periods": 4,
+  "final_at": "2026-12-18T09:56:55.485Z",
+  "correction": false
+}

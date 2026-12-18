@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-18_NYK@WAS",
+  "game_id": "401910135",
+  "id_source": "espn",
+  "date": "2026-12-18",
+  "tip": "2026-12-19T00:00Z",
+  "saved_at": "2026-12-18T09:56:55.485Z",
+  "away": {
+    "abbr": "NYK",
+    "w": 15,
+    "l": 12,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "WAS",
+    "w": 9,
+    "l": 18,
+    "record_source": "ESPN"
+  }
+}

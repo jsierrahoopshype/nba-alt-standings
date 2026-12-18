@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-18_LAL@MIN",
+  "game_id": "401910142",
+  "id_source": "espn",
+  "date": "2026-12-18",
+  "tip": "2026-12-19T01:00Z",
+  "saved_at": "2026-12-18T09:56:55.485Z",
+  "away": {
+    "abbr": "LAL",
+    "w": 20,
+    "l": 6,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MIN",
+    "w": 20,
+    "l": 8,
+    "record_source": "ESPN"
+  }
+}

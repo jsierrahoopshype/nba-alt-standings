@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-18_HOU@MEM",
+  "game_id": "401910140",
+  "id_source": "espn",
+  "date": "2026-12-18",
+  "tip": "2026-12-19T01:00Z",
+  "saved_at": "2026-12-18T09:56:55.485Z",
+  "away": {
+    "abbr": "HOU",
+    "w": 20,
+    "l": 7,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MEM",
+    "w": 19,
+    "l": 9,
+    "record_source": "ESPN"
+  }
+}

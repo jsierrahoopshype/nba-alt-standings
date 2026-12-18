@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-18_LAC@MIA",
+  "game_id": "401910134",
+  "id_source": "espn",
+  "date": "2026-12-18",
+  "tip": "2026-12-19T01:00Z",
+  "saved_at": "2026-12-18T09:56:55.485Z",
+  "away": {
+    "abbr": "LAC",
+    "w": 5,
+    "l": 20,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MIA",
+    "w": 17,
+    "l": 9,
+    "record_source": "ESPN"
+  }
+}

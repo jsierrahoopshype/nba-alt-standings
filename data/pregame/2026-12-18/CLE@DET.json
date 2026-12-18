@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-18_CLE@DET",
+  "game_id": "401910138",
+  "id_source": "espn",
+  "date": "2026-12-18",
+  "tip": "2026-12-19T00:30Z",
+  "saved_at": "2026-12-18T09:56:55.485Z",
+  "away": {
+    "abbr": "CLE",
+    "w": 11,
+    "l": 16,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "DET",
+    "w": 15,
+    "l": 11,
+    "record_source": "ESPN"
+  }
+}
