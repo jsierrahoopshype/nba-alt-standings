@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-19_POR@CHA",
+  "game_id": "401910145",
+  "id_source": "espn",
+  "date": "2026-12-19",
+  "tip": "2026-12-19T23:00Z",
+  "saved_at": "2026-12-19T09:31:54.149Z",
+  "away": {
+    "abbr": "POR",
+    "w": 16,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CHA",
+    "w": 9,
+    "l": 17,
+    "record_source": "ESPN"
+  }
+}

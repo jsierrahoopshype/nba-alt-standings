@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-18_PHX@MIL",
+  "game_id": "401910141",
+  "id_source": "espn",
+  "date": "2026-12-18",
+  "away": {
+    "abbr": "PHX",
+    "score": 119
+  },
+  "home": {
+    "abbr": "MIL",
+    "score": 113
+  },
+  "periods": 4,
+  "final_at": "2026-12-19T09:31:54.149Z",
+  "correction": false
+}

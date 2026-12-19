@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-18_CHI@SAS",
+  "game_id": "401910144",
+  "id_source": "espn",
+  "date": "2026-12-18",
+  "away": {
+    "abbr": "CHI",
+    "score": 111
+  },
+  "home": {
+    "abbr": "SAS",
+    "score": 107
+  },
+  "periods": 4,
+  "final_at": "2026-12-19T09:31:54.149Z",
+  "correction": false
+}

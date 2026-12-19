@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-18_LAC@MIA",
+  "game_id": "401910134",
+  "id_source": "espn",
+  "date": "2026-12-18",
+  "away": {
+    "abbr": "LAC",
+    "score": 106
+  },
+  "home": {
+    "abbr": "MIA",
+    "score": 117
+  },
+  "periods": 4,
+  "final_at": "2026-12-19T09:31:54.149Z",
+  "correction": false
+}
