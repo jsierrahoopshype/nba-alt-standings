@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-18_CLE@DET",
+  "game_id": "401910138",
+  "id_source": "espn",
+  "date": "2026-12-18",
+  "away": {
+    "abbr": "CLE",
+    "score": 109
+  },
+  "home": {
+    "abbr": "DET",
+    "score": 118
+  },
+  "periods": 4,
+  "final_at": "2026-12-19T03:08:16.857Z",
+  "correction": false
+}

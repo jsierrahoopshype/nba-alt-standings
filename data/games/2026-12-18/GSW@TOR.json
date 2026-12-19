@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-18_GSW@TOR",
+  "game_id": "401910139",
+  "id_source": "espn",
+  "date": "2026-12-18",
+  "away": {
+    "abbr": "GSW",
+    "score": 112
+  },
+  "home": {
+    "abbr": "TOR",
+    "score": 115
+  },
+  "periods": 4,
+  "final_at": "2026-12-19T03:08:16.857Z",
+  "correction": false
+}

@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-18_NYK@WAS",
+  "game_id": "401910135",
+  "id_source": "espn",
+  "date": "2026-12-18",
+  "away": {
+    "abbr": "NYK",
+    "score": 105
+  },
+  "home": {
+    "abbr": "WAS",
+    "score": 108
+  },
+  "periods": 4,
+  "final_at": "2026-12-19T03:08:16.857Z",
+  "correction": false
+}
