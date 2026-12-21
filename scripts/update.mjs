@@ -47,7 +47,7 @@ import { etDate, standings, scoreboards, payroll, seasonSchedule, injuryLuck, SE
 import { standingsReflect } from '../lib/scoreboard.mjs';
 import { addDays } from '../lib/timeframe.mjs';
 import { build } from './build.mjs';
-import { logFinal, readGameLog, missingLogDates, datesMissingPeriods } from './gamelog.mjs';
+import { logFinal, readGameLog, missingLogDates, datesMissingPeriods, unloggedScheduleDates } from './gamelog.mjs';
 import { updateFormData } from './formdata.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -129,9 +129,11 @@ export async function run({ dataDir = DEFAULT_DATA, outDir = root, now = new Dat
     await logGames(sb.games);
   }
   // Dates already counted but missing from the game log, and dates with a
-  // logged game that has no period count (at most 10 a run).
+  // logged game that has no period count, and scheduled dates of the last 10
+  // days this job never saw because it was down (at most 10 a run).
   const logNow = await readGameLog(dataDir);
-  const missing = [...new Set([...missingLogDates(finals, logNow), ...datesMissingPeriods(logNow)])].sort()
+  const missing = [...new Set([...missingLogDates(finals, logNow), ...datesMissingPeriods(logNow),
+    ...unloggedScheduleDates(await readJson(schedPath), logNow, dates[0])])].sort()
     .filter((d) => !dates.includes(d)).slice(0, 10);
   if (missing.length) {
     try { await logGames((await scoreboards(teams, missing)).games); } catch (e) { console.log('game log backfill: ' + e.message); }
