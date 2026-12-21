@@ -1,0 +1,35 @@
+# Emails the owner (through a GitHub issue) when the standings are more than
+# a day behind. See scripts/watchdog.mjs.
+name: STANDINGS FROZEN check
+
+on:
+  schedule:
+    - cron: '17 7,15 * * *'   # 07:17 and 15:17 UTC, after the night's games
+  workflow_dispatch:
+    inputs:
+      test:
+        description: Send a test alert
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: standings-watchdog
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TEST: ${{ inputs.test && '--test' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/watchdog.mjs $TEST
