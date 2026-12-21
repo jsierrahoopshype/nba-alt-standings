@@ -17,8 +17,9 @@ import { readFile, readdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseGamePage, parseImpact, parseShots, gameSlug } from '../scripts/formdata.mjs';
+import { unloggedScheduleDates } from '../scripts/gamelog.mjs';
 import { currentFormRows } from '../scripts/build.mjs';
-import { T, ZONES, fmtReason, TEMPLATES } from '../lib/form.mjs';
+import { T, ZONES, fmtReason, TEMPLATES, pickDrivers } from '../lib/form.mjs';
 import { formHtml, sortForm, driverHtml } from '../lib/formview.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -54,6 +55,20 @@ const structures = Object.entries(TEMPLATES).flatMap(([k, list]) => list.map((f,
 ok('every driver type has at least 6 sentence structures', Object.values(TEMPLATES).every((l) => l.length >= 6));
 const allText = Object.values(TEMPLATES).flatMap((l) => l.map((f) => f.toString())).join('\n');
 ok('no em dashes, no "not just" constructions in the templates', !/—/.test(allText) && !/not just|it's not|it’s not/i.test(allText));
+
+// With one sentence left for a type, a team gets one line of that type, not
+// three (Dec. 19, 2026: 25 absence lines for 24 slots stopped the updates).
+{
+  const three = [1, 2, 3].map((id) => ({ type: 'ab', pid: String(id), score: 9 - id, v: {} }));
+  const picked = (left) => pickDrivers(three, false, 3, (type, taken = 0) => left > taken).length;
+  ok('the sentence limit counts lines already picked for the same team', picked(1) === 1 && picked(2) === 2 && picked(3) === 3 && picked(0) === 0);
+}
+
+{
+  const sched = { games: [['2026-12-01', 'a'], ['2026-12-18', 'b'], ['2026-12-19', 'c'], ['2026-12-20', 'd']].map(([date, key]) => ({ date, key })) };
+  ok('nights missed during an outage are found (last 10 days, before yesterday)', unloggedScheduleDates(sched, [{ key: 'b' }], '2026-12-20').join() === '2026-12-19'
+    && unloggedScheduleDates(null, [], '2026-12-20').length === 0);
+}
 
 // ── The committed data ──
 let rows = null;

@@ -103,3 +103,13 @@ export function missingLogDates(finals, log) {
   const logged = new Set(log.map((e) => e.key));
   return Object.entries(finals.dates || {}).filter(([, keys]) => keys.some((k) => !logged.has(k))).map(([d]) => d).sort();
 }
+
+// Scheduled dates before `before` (at most `days` back) with a game that is
+// not in the log. The update itself only looks at yesterday and today, so
+// after an outage of more than a day these are the nights it never saw.
+export function unloggedScheduleDates(schedule, log, before, days = 10) {
+  const day = (d) => Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10)) / 864e5;
+  const have = new Set(log.map((e) => e.key));
+  return [...new Set((schedule && Array.isArray(schedule.games) ? schedule.games : [])
+    .filter((g) => g.date < before && day(before) - day(g.date) <= days && !have.has(g.key)).map((g) => g.date))].sort();
+}
