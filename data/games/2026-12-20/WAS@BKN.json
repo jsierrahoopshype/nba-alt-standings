@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-20_WAS@BKN",
+  "game_id": "401910149",
+  "id_source": "espn",
+  "date": "2026-12-20",
+  "away": {
+    "abbr": "WAS",
+    "score": 102
+  },
+  "home": {
+    "abbr": "BKN",
+    "score": 105
+  },
+  "periods": 4,
+  "final_at": "2026-12-21T22:53:22.341Z",
+  "correction": false
+}

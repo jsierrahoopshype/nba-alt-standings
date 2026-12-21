@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-21_MEM@NOP",
+  "game_id": "401910165",
+  "id_source": "espn",
+  "date": "2026-12-21",
+  "tip": "2026-12-22T01:00Z",
+  "saved_at": "2026-12-21T22:53:22.341Z",
+  "away": {
+    "abbr": "MEM",
+    "w": 19,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "NOP",
+    "w": 8,
+    "l": 22,
+    "record_source": "ESPN"
+  }
+}

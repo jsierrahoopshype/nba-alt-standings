@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-20_UTA@CLE",
+  "game_id": "401910152",
+  "id_source": "espn",
+  "date": "2026-12-20",
+  "away": {
+    "abbr": "UTA",
+    "score": 115
+  },
+  "home": {
+    "abbr": "CLE",
+    "score": 119
+  },
+  "periods": 4,
+  "final_at": "2026-12-21T22:53:22.341Z",
+  "correction": false
+}

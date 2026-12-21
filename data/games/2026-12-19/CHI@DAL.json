@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-19_CHI@DAL",
+  "game_id": "401910147",
+  "id_source": "espn",
+  "date": "2026-12-19",
+  "away": {
+    "abbr": "CHI",
+    "score": 107
+  },
+  "home": {
+    "abbr": "DAL",
+    "score": 128
+  },
+  "periods": 4,
+  "final_at": "2026-12-21T22:53:22.341Z",
+  "correction": false
+}

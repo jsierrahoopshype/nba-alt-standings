@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-20_GSW@MIL",
+  "game_id": "401910157",
+  "id_source": "espn",
+  "date": "2026-12-20",
+  "away": {
+    "abbr": "GSW",
+    "score": 116
+  },
+  "home": {
+    "abbr": "MIL",
+    "score": 101
+  },
+  "periods": 4,
+  "final_at": "2026-12-21T22:53:22.341Z",
+  "correction": false
+}

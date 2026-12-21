@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-19_POR@CHA",
+  "game_id": "401910145",
+  "id_source": "espn",
+  "date": "2026-12-19",
+  "away": {
+    "abbr": "POR",
+    "score": 119
+  },
+  "home": {
+    "abbr": "CHA",
+    "score": 108
+  },
+  "periods": 5,
+  "final_at": "2026-12-21T22:53:22.341Z",
+  "correction": false
+}

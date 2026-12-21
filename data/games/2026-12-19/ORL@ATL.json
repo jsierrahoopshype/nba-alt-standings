@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-19_ORL@ATL",
+  "game_id": "401910146",
+  "id_source": "espn",
+  "date": "2026-12-19",
+  "away": {
+    "abbr": "ORL",
+    "score": 91
+  },
+  "home": {
+    "abbr": "ATL",
+    "score": 99
+  },
+  "periods": 4,
+  "final_at": "2026-12-21T22:53:22.341Z",
+  "correction": false
+}
