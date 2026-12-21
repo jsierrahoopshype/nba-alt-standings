@@ -111,8 +111,10 @@ const cached = (pts) => ({ a: [100, pts[0], [[1, 'p', 2880, 100, 2]]], h: [100, 
   // The page: teams in the game without Rotations data keep the numbers
   // they had before it; every other team is computed as usual.
   const { teams } = await J(join(root, 'data', 'teams.json'));
-  const games = fromLog(await readGameLog(join(root, 'data')));
   const fd = await readFormData(join(root, 'data'));
+  // Only games whose Rotations page is in: on a night when real pages are
+  // late, those teams are rightly held too, and this block tests one gap.
+  const games = fromLog(await readGameLog(join(root, 'data'))).filter((x) => fd.cache[x.date + '_' + x.away + '@' + x.home]);
   const last = games[games.length - 1];
   const key = last.date + '_' + last.away + '@' + last.home;
   const cache = { ...fd.cache };

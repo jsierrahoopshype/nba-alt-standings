@@ -18,7 +18,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseGamePage, parseImpact, parseShots, gameSlug } from '../scripts/formdata.mjs';
 import { currentFormRows } from '../scripts/build.mjs';
-import { T, ZONES, fmtReason, TEMPLATES } from '../lib/form.mjs';
+import { T, ZONES, fmtReason, TEMPLATES, pickDrivers } from '../lib/form.mjs';
 import { formHtml, sortForm, driverHtml } from '../lib/formview.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -138,6 +138,14 @@ if (rows) {
     if (!/<svg[^>]*aria-label="Net rating, rolling last 10 games"/.test(sec) || !/Season: /.test(sec)) noChart.push(t.abbr);
   }
   ok('all 30 team pages show the Form chart with the season line', !noChart.length, noChart);
+  {
+    // One absence slot left that night, a team with three absences: only one
+    // is written (Dec. 19-21: three were, and the failed check froze the site).
+    const cand = (pid, type, score) => ({ pid, type, score });
+    const left = { ab: 1, ru: 5 };
+    const got = pickDrivers([cand(1, 'ab', 9), cand(2, 'ab', 8), cand(3, 'ab', 7), cand(4, 'ru', 6)], true, 3, (type, picked = 0) => left[type] > picked);
+    ok('a team with several absences stays inside the night\'s sentence limit', got.map((c) => c.pid).join() === '1,4', got);
+  }
   ok('driver html escapes text', driverHtml({ parts: [{ p: '<b>', href: 'https://hoopsmatic.com/impact/player/x/' }, ' a<b'], hs: null }).indexOf('<b>') === -1);
 }
 

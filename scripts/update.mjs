@@ -1,7 +1,9 @@
 // One update run. The workflow calls it every 30 minutes through the game
 // window, once a day as a safety net (--force) and on "Run workflow" (--force).
 //
-//   1. Scoreboards for yesterday and today (ET).
+//   1. Scoreboards for yesterday and today (ET), plus earlier dates with a
+//      scheduled game that was never counted (runs that failed for a day or
+//      more), at most 10 a run.
 //   2. Pregame archive: every game not yet started gets data/pregame/<date>/
 //      <AWAY>@<HOME>.json, written once and never edited (flag 'wx').
 //      Game log: every final gets data/games/<date>/<AWAY>@<HOME>.json, a
@@ -73,6 +75,14 @@ export async function archivePregame(dataDir, entry) {
   }
 }
 
+// ET dates before yesterday with a scheduled game that is not in
+// data/finals.json: the finals an outage missed. Latest 10. Empty in normal
+// operation, so a normal run fetches yesterday and today only.
+export function missedDates(schedule, finals, yesterday) {
+  const counted = new Set(Object.values(finals.dates || {}).flat());
+  return [...new Set((schedule?.games || []).filter((g) => g.date < yesterday && !counted.has(g.key)).map((g) => g.date))].sort().slice(-10);
+}
+
 export async function run({ dataDir = DEFAULT_DATA, outDir = root, now = new Date(), force = false, refreshSchedule = false, skipInjuryLuck = false, skipForm = false } = {}) {
   const today = etDate(now);
   const dates = [addDays(today, -1), today];
@@ -112,6 +122,11 @@ export async function run({ dataDir = DEFAULT_DATA, outDir = root, now = new Dat
   }
 
   // ── 1. Scoreboards ──
+  const missed = missedDates(await readJson(schedPath), finals, dates[0]);
+  if (missed.length) {
+    console.log('catching up on dates with uncounted games: ' + missed.join(', '));
+    dates.unshift(...missed);
+  }
   let sb = null;
   try { sb = await scoreboards(teams, dates); } catch (e) { console.log(e.message + '\n(falling back to comparing the standings)'); }
 

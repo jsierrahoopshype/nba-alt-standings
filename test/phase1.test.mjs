@@ -23,7 +23,7 @@ import { subtractStandings, nearestOnOrBefore, resolveTimeframe, standingsFor, u
 import { timeframeLabel, timeframeParts, fmtUpdated } from '../lib/render.mjs';
 import { teamMetrics, DASH } from '../lib/metrics.mjs';
 import { parseEspnScoreboard, standingsReflect } from '../lib/scoreboard.mjs';
-import { run, archivePregame } from '../scripts/update.mjs';
+import { run, archivePregame, missedDates } from '../scripts/update.mjs';
 import { bundleLib, build } from '../scripts/build.mjs';
 import { ESPN_URL, ESPN_SCOREBOARD_URL, SSF_DATA_URL } from '../scripts/fetch.mjs';
 
@@ -173,6 +173,14 @@ globalThis.fetch = async (url) => {
   return new Response('not stubbed', { status: 404 });
 };
 const quiet = console.log;
+{
+  const g = (date, key) => ({ date, key: date + '_' + key });
+  const sched = { games: [g('2026-12-18', 'CHI@SAS'), g('2026-12-19', 'LAL@DEN'), g('2026-12-19', 'ORL@ATL'), g('2026-12-20', 'OKC@ATL'), g('2026-12-21', 'BOS@MIA')] };
+  const fin = { dates: { '2026-12-18': ['2026-12-18_CHI@SAS'], '2026-12-19': ['2026-12-19_LAL@DEN'] } };
+  ok('catch-up: a past date with an uncounted game is fetched again, yesterday and later are not', missedDates(sched, fin, '2026-12-20').join() === '2026-12-19');
+  fin.dates['2026-12-19'].push('2026-12-19_ORL@ATL');
+  ok('catch-up: nothing extra when every past game is counted, or with no schedule', !missedDates(sched, fin, '2026-12-20').length && !missedDates(null, fin, '2026-12-20').length);
+}
 async function go(d, now, opts = {}) {
   calls = [];
   console.log = () => {};
