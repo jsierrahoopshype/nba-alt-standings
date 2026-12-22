@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-22_DAL@GSW",
+  "game_id": "401910171",
+  "id_source": "espn",
+  "date": "2026-12-22",
+  "tip": "2026-12-23T03:30Z",
+  "saved_at": "2026-12-22T05:05:13.925Z",
+  "away": {
+    "abbr": "DAL",
+    "w": 16,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "GSW",
+    "w": 15,
+    "l": 13,
+    "record_source": "ESPN"
+  }
+}
