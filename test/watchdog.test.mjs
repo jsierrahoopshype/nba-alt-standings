@@ -18,7 +18,7 @@ ok('late, last message 8 hours ago: no second email', decide(late, { last: '2026
 ok('late, last message a day ago: one reminder', decide(late, { last: '2026-12-21T07:18:00Z' }, now) === 'remind');
 ok('caught up: close', decide([], { last: '2026-12-21T07:18:00Z' }, now) === 'close');
 ok('healthy: nothing', decide([], null, now) === 'none');
-ok('subject says what and since when', issueTitle(late) === 'STANDINGS FROZEN: 2 games missing since 2026-12-19');
+ok('subject says what and since when', issueTitle(late) === 'DOWN: Real Standings are frozen: 2 games missing since 2026-12-19');
 ok('message names the owner, the page and the games', /^@owner /.test(message(late, 'owner/repo')) && /ORL at ATL/.test(message(late, 'owner/repo')));
 if (failed) { console.log('\n' + failed + ' test(s) FAILED'); process.exit(1); }
 console.log('\nall tests passed');
