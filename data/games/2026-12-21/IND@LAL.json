@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-21_IND@LAL",
+  "game_id": "401910167",
+  "id_source": "espn",
+  "date": "2026-12-21",
+  "away": {
+    "abbr": "IND",
+    "score": 108
+  },
+  "home": {
+    "abbr": "LAL",
+    "score": 109
+  },
+  "periods": 4,
+  "final_at": "2026-12-22T05:34:26.041Z",
+  "correction": false
+}
