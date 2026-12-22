@@ -19,7 +19,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const HOUR = 36e5;
 export const GAME_HOURS = 3;       // tip to final, generously
 export const LATE_HOURS = 24;
-export const TITLE = 'STANDINGS FROZEN';
+// The title is for the owner (his mail filter catches "DOWN"); the label is how
+// the open issue is found again, so the title can change without duplicates.
+export const TITLE = 'DOWN: Real Standings are frozen';
+export const LABEL = 'hm-down';
 const PAGE = 'https://hoopsmatic.com/standings';
 
 // Scheduled games that ended more than LATE_HOURS ago and are not logged,
@@ -64,7 +67,7 @@ async function main() {
   const now = Date.now();
   const missing = missingGames(games, (g) => have.has(g.key), now);
   // Only issues this job opened: the repo is public, anyone can file one.
-  const open = (await api('GET', 'issues?state=open&creator=github-actions%5Bbot%5D&per_page=100')).find((i) => !i.pull_request && i.title.startsWith(TITLE + ':'));
+  const open = (await api('GET', `issues?state=open&labels=${LABEL}&creator=github-actions%5Bbot%5D&per_page=100`)).find((i) => !i.pull_request);
   const issue = open ? { number: open.number, last: open.created_at } : null;
   if (issue && open.comments) {
     const c = await api('GET', `issues/${issue.number}/comments?per_page=100`);
@@ -72,7 +75,7 @@ async function main() {
     if (mine.length) issue.last = mine[mine.length - 1].created_at;
   }
   const what = decide(missing, issue, now);
-  if (what === 'open') await api('POST', 'issues', { title: issueTitle(missing), assignees: [owner], body: message(missing, repo) });
+  if (what === 'open') await api('POST', 'issues', { title: issueTitle(missing), labels: [LABEL], assignees: [owner], body: message(missing, repo) });
   if (what === 'remind') await api('POST', `issues/${issue.number}/comments`, { body: 'Still frozen.\n\n' + message(missing, repo) });
   if (what === 'close') await close(issue.number, `The standings have caught up: ${PAGE}`);
   console.log(`${missing.length} game(s) more than a day late; action: ${what}`);
