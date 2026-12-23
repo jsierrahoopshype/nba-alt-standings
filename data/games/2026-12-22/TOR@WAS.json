@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-22_TOR@WAS",
+  "game_id": "401910169",
+  "id_source": "espn",
+  "date": "2026-12-22",
+  "away": {
+    "abbr": "TOR",
+    "score": 102
+  },
+  "home": {
+    "abbr": "WAS",
+    "score": 109
+  },
+  "periods": 4,
+  "final_at": "2026-12-23T03:05:12.100Z",
+  "correction": false
+}
