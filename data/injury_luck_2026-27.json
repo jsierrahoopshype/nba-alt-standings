@@ -59,12 +59,12 @@
       "rank": 19
     },
     "DET": {
-      "net": -1.0714285714285714,
-      "games": 28,
-      "opp_out": 8,
-      "opp_sg": 47,
-      "own_out": 38,
-      "own_sg": 56,
+      "net": -1.0344827586206897,
+      "games": 29,
+      "opp_out": 10,
+      "opp_sg": 50,
+      "own_out": 40,
+      "own_sg": 58,
       "rank": 29
     },
     "IND": {
@@ -101,7 +101,7 @@
       "opp_sg": 53,
       "own_out": 3,
       "own_sg": 58,
-      "rank": 9
+      "rank": 10
     },
     "ORL": {
       "net": -0.42857142857142855,
@@ -122,30 +122,30 @@
       "rank": 24
     },
     "TOR": {
-      "net": -0.8214285714285714,
-      "games": 28,
+      "net": -0.8620689655172413,
+      "games": 29,
       "opp_out": 9,
-      "opp_sg": 43,
-      "own_out": 32,
-      "own_sg": 56,
+      "opp_sg": 45,
+      "own_out": 34,
+      "own_sg": 58,
       "rank": 28
     },
     "WAS": {
-      "net": 0.3103448275862069,
-      "games": 29,
-      "opp_out": 13,
-      "opp_sg": 41,
+      "net": 0.36666666666666664,
+      "games": 30,
+      "opp_out": 15,
+      "opp_sg": 43,
       "own_out": 4,
-      "own_sg": 58,
-      "rank": 10
+      "own_sg": 60,
+      "rank": 8
     },
     "DAL": {
-      "net": 0.25925925925925924,
-      "games": 27,
-      "opp_out": 14,
-      "opp_sg": 47,
-      "own_out": 7,
-      "own_sg": 27,
+      "net": 0.25,
+      "games": 28,
+      "opp_out": 15,
+      "opp_sg": 48,
+      "own_out": 8,
+      "own_sg": 28,
       "rank": 14
     },
     "DEN": {
@@ -158,13 +158,13 @@
       "rank": 3
     },
     "GSW": {
-      "net": -0.14285714285714285,
-      "games": 28,
-      "opp_out": 8,
-      "opp_sg": 35,
-      "own_out": 12,
-      "own_sg": 28,
-      "rank": 22
+      "net": -0.13793103448275862,
+      "games": 29,
+      "opp_out": 9,
+      "opp_sg": 36,
+      "own_out": 13,
+      "own_sg": 29,
+      "rank": 21
     },
     "HOU": {
       "net": 0.3103448275862069,
@@ -182,7 +182,7 @@
       "opp_sg": 36,
       "own_out": 16,
       "own_sg": 56,
-      "rank": 21
+      "rank": 22
     },
     "LAL": {
       "net": 0.2413793103448276,
@@ -218,15 +218,15 @@
       "opp_sg": 41,
       "own_out": 0,
       "own_sg": 0,
-      "rank": 8
+      "rank": 9
     },
     "OKC": {
-      "net": -1.5,
-      "games": 28,
-      "opp_out": 9,
-      "opp_sg": 40,
-      "own_out": 51,
-      "own_sg": 84,
+      "net": -1.4482758620689655,
+      "games": 29,
+      "opp_out": 11,
+      "opp_sg": 42,
+      "own_out": 53,
+      "own_sg": 87,
       "rank": 30
     },
     "PHX": {
