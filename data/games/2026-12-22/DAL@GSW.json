@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-22_DAL@GSW",
+  "game_id": "401910171",
+  "id_source": "espn",
+  "date": "2026-12-22",
+  "away": {
+    "abbr": "DAL",
+    "score": 128
+  },
+  "home": {
+    "abbr": "GSW",
+    "score": 118
+  },
+  "periods": 4,
+  "final_at": "2026-12-23T06:06:37.196Z",
+  "correction": false
+}
