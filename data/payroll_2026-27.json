@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
   "source": "https://jsierrahoopshype.github.io/salary-season-finder/data/data.json",
-  "ssf_built": "2026-12-21T13:56:16.517399",
+  "ssf_built": "2026-12-23T06:06:04.805292",
   "records": 571,
   "payroll": {
     "ATL": 200210059,
@@ -24,7 +24,7 @@
     "GSW": 226301961,
     "HOU": 204227285,
     "LAC": 194628810,
-    "LAL": 207330882,
+    "LAL": 205785582,
     "MEM": 176545212,
     "MIN": 218813579,
     "NOP": 197621588,
