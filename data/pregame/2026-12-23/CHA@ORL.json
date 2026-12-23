@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-23_CHA@ORL",
+  "game_id": "401910173",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T00:00Z",
+  "saved_at": "2026-12-23T05:05:25.641Z",
+  "away": {
+    "abbr": "CHA",
+    "w": 10,
+    "l": 18,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "ORL",
+    "w": 15,
+    "l": 13,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-23_TOR@MEM",
+  "game_id": "401910180",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T01:00Z",
+  "saved_at": "2026-12-23T05:05:25.641Z",
+  "away": {
+    "abbr": "TOR",
+    "w": 12,
+    "l": 17,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MEM",
+    "w": 20,
+    "l": 11,
+    "record_source": "ESPN"
+  }
+}

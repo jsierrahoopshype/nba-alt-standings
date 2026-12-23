@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-23_DEN@LAL",
+  "game_id": "401910184",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T03:00Z",
+  "saved_at": "2026-12-23T05:05:25.641Z",
+  "away": {
+    "abbr": "DEN",
+    "w": 15,
+    "l": 12,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "LAL",
+    "w": 23,
+    "l": 6,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-23_SAS@BKN",
+  "game_id": "401910176",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T00:30Z",
+  "saved_at": "2026-12-23T05:05:25.641Z",
+  "away": {
+    "abbr": "SAS",
+    "w": 25,
+    "l": 6,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "BKN",
+    "w": 11,
+    "l": 18,
+    "record_source": "ESPN"
+  }
+}

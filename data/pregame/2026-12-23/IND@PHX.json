@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-23_IND@PHX",
+  "game_id": "401910183",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T02:00Z",
+  "saved_at": "2026-12-23T05:05:25.641Z",
+  "away": {
+    "abbr": "IND",
+    "w": 12,
+    "l": 17,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "PHX",
+    "w": 15,
+    "l": 14,
+    "record_source": "ESPN"
+  }
+}

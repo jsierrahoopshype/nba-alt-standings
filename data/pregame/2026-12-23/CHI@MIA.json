@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-23_CHI@MIA",
+  "game_id": "401910177",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T00:30Z",
+  "saved_at": "2026-12-23T05:05:25.641Z",
+  "away": {
+    "abbr": "CHI",
+    "w": 12,
+    "l": 17,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MIA",
+    "w": 20,
+    "l": 9,
+    "record_source": "ESPN"
+  }
+}

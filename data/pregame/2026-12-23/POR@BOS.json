@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-23_POR@BOS",
+  "game_id": "401910175",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T00:30Z",
+  "saved_at": "2026-12-23T05:05:25.641Z",
+  "away": {
+    "abbr": "POR",
+    "w": 17,
+    "l": 12,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "BOS",
+    "w": 21,
+    "l": 8,
+    "record_source": "ESPN"
+  }
+}

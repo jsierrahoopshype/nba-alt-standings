@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-23_DAL@SAC",
+  "game_id": "401910185",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T03:00Z",
+  "saved_at": "2026-12-23T05:05:25.641Z",
+  "away": {
+    "abbr": "DAL",
+    "w": 16,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "SAC",
+    "w": 4,
+    "l": 24,
+    "record_source": "ESPN"
+  }
+}

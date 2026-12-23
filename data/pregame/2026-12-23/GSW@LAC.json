@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-23_GSW@LAC",
+  "game_id": "401910186",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T03:30Z",
+  "saved_at": "2026-12-23T05:05:25.641Z",
+  "away": {
+    "abbr": "GSW",
+    "w": 15,
+    "l": 13,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "LAC",
+    "w": 5,
+    "l": 23,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-23_MIN@MIL",
+  "game_id": "401910181",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "tip": "2026-12-24T01:00Z",
+  "saved_at": "2026-12-23T05:05:25.641Z",
+  "away": {
+    "abbr": "MIN",
+    "w": 20,
+    "l": 10,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MIL",
+    "w": 5,
+    "l": 26,
+    "record_source": "ESPN"
+  }
+}
