@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-23_SAS@BKN",
+  "game_id": "401910176",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "away": {
+    "abbr": "SAS",
+    "score": 94
+  },
+  "home": {
+    "abbr": "BKN",
+    "score": 90
+  },
+  "periods": 4,
+  "final_at": "2026-12-24T03:33:51.383Z",
+  "correction": false
+}

@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-23_TOR@MEM",
+  "game_id": "401910180",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "away": {
+    "abbr": "TOR",
+    "score": 104
+  },
+  "home": {
+    "abbr": "MEM",
+    "score": 141
+  },
+  "periods": 4,
+  "final_at": "2026-12-24T03:33:51.383Z",
+  "correction": false
+}

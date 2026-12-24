@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-23_HOU@PHI",
+  "game_id": "401910179",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "away": {
+    "abbr": "HOU",
+    "score": 124
+  },
+  "home": {
+    "abbr": "PHI",
+    "score": 97
+  },
+  "periods": 4,
+  "final_at": "2026-12-24T03:33:51.383Z",
+  "correction": false
+}

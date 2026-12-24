@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-23_MIN@MIL",
+  "game_id": "401910181",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "away": {
+    "abbr": "MIN",
+    "score": 104
+  },
+  "home": {
+    "abbr": "MIL",
+    "score": 96
+  },
+  "periods": 4,
+  "final_at": "2026-12-24T03:33:51.383Z",
+  "correction": false
+}
