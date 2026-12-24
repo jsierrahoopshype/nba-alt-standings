@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-23_UTA@NYK",
+  "game_id": "401910178",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "away": {
+    "abbr": "UTA",
+    "score": 127
+  },
+  "home": {
+    "abbr": "NYK",
+    "score": 114
+  },
+  "periods": 4,
+  "final_at": "2026-12-24T03:05:18.138Z",
+  "correction": false
+}

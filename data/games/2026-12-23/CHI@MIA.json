@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-23_CHI@MIA",
+  "game_id": "401910177",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "away": {
+    "abbr": "CHI",
+    "score": 143
+  },
+  "home": {
+    "abbr": "MIA",
+    "score": 110
+  },
+  "periods": 4,
+  "final_at": "2026-12-24T03:05:18.138Z",
+  "correction": false
+}
