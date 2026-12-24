@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-23_IND@PHX",
+  "game_id": "401910183",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "away": {
+    "abbr": "IND",
+    "score": 111
+  },
+  "home": {
+    "abbr": "PHX",
+    "score": 82
+  },
+  "periods": 4,
+  "final_at": "2026-12-24T04:34:03.845Z",
+  "correction": false
+}
