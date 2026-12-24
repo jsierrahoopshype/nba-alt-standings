@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-23_DEN@LAL",
+  "game_id": "401910184",
+  "id_source": "espn",
+  "date": "2026-12-23",
+  "away": {
+    "abbr": "DEN",
+    "score": 132
+  },
+  "home": {
+    "abbr": "LAL",
+    "score": 110
+  },
+  "periods": 4,
+  "final_at": "2026-12-24T05:34:07.736Z",
+  "correction": false
+}
