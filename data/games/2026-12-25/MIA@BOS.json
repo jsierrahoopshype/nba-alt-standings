@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-25_MIA@BOS",
+  "game_id": "401909098",
+  "id_source": "espn",
+  "date": "2026-12-25",
+  "away": {
+    "abbr": "MIA",
+    "score": 85
+  },
+  "home": {
+    "abbr": "BOS",
+    "score": 131
+  },
+  "periods": 4,
+  "final_at": "2026-12-25T22:05:25.496Z",
+  "correction": false
+}
