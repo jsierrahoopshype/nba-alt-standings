@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-25_SAS@NYK",
+  "game_id": "401909097",
+  "id_source": "espn",
+  "date": "2026-12-25",
+  "away": {
+    "abbr": "SAS",
+    "score": 93
+  },
+  "home": {
+    "abbr": "NYK",
+    "score": 91
+  },
+  "periods": 4,
+  "final_at": "2026-12-25T20:06:12.508Z",
+  "correction": false
+}
