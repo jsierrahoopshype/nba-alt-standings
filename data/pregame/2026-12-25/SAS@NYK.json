@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-25_SAS@NYK",
+  "game_id": "401909097",
+  "id_source": "espn",
+  "date": "2026-12-25",
+  "tip": "2026-12-25T17:00Z",
+  "saved_at": "2026-12-25T05:05:10.819Z",
+  "away": {
+    "abbr": "SAS",
+    "w": 26,
+    "l": 6,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "NYK",
+    "w": 15,
+    "l": 15,
+    "record_source": "ESPN"
+  }
+}

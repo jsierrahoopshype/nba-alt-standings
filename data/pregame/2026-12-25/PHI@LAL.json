@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-25_PHI@LAL",
+  "game_id": "401909099",
+  "id_source": "espn",
+  "date": "2026-12-25",
+  "tip": "2026-12-25T22:00Z",
+  "saved_at": "2026-12-25T05:05:10.819Z",
+  "away": {
+    "abbr": "PHI",
+    "w": 19,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "LAL",
+    "w": 23,
+    "l": 7,
+    "record_source": "ESPN"
+  }
+}
