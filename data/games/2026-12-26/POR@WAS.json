@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-26_POR@WAS",
+  "game_id": "401910187",
+  "id_source": "espn",
+  "date": "2026-12-26",
+  "away": {
+    "abbr": "POR",
+    "score": 113
+  },
+  "home": {
+    "abbr": "WAS",
+    "score": 123
+  },
+  "periods": 4,
+  "final_at": "2026-12-26T20:34:29.236Z",
+  "correction": false
+}
