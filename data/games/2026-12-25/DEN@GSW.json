@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-25_DEN@GSW",
+  "game_id": "401909101",
+  "id_source": "espn",
+  "date": "2026-12-25",
+  "away": {
+    "abbr": "DEN",
+    "score": 116
+  },
+  "home": {
+    "abbr": "GSW",
+    "score": 108
+  },
+  "periods": 4,
+  "final_at": "2026-12-26T06:05:30.262Z",
+  "correction": false
+}
