@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-25_OKC@MIN",
+  "game_id": "401909100",
+  "id_source": "espn",
+  "date": "2026-12-25",
+  "away": {
+    "abbr": "OKC",
+    "score": 114
+  },
+  "home": {
+    "abbr": "MIN",
+    "score": 107
+  },
+  "periods": 4,
+  "final_at": "2026-12-26T04:05:20.435Z",
+  "correction": false
+}
