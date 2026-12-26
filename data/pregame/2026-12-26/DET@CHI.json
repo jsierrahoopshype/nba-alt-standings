@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-26_DET@CHI",
+  "game_id": "401910192",
+  "id_source": "espn",
+  "date": "2026-12-26",
+  "tip": "2026-12-27T01:00Z",
+  "saved_at": "2026-12-26T05:05:17.985Z",
+  "away": {
+    "abbr": "DET",
+    "w": 17,
+    "l": 13,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CHI",
+    "w": 13,
+    "l": 17,
+    "record_source": "ESPN"
+  }
+}

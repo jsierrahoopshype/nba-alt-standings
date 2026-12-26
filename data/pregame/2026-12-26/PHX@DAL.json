@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-26_PHX@DAL",
+  "game_id": "401910193",
+  "id_source": "espn",
+  "date": "2026-12-26",
+  "tip": "2026-12-27T01:00Z",
+  "saved_at": "2026-12-26T05:05:17.985Z",
+  "away": {
+    "abbr": "PHX",
+    "w": 15,
+    "l": 15,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "DAL",
+    "w": 18,
+    "l": 11,
+    "record_source": "ESPN"
+  }
+}

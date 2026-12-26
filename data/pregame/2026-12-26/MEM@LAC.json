@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-26_MEM@LAC",
+  "game_id": "401910194",
+  "id_source": "espn",
+  "date": "2026-12-26",
+  "tip": "2026-12-27T03:30Z",
+  "saved_at": "2026-12-26T05:05:17.985Z",
+  "away": {
+    "abbr": "MEM",
+    "w": 21,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "LAC",
+    "w": 6,
+    "l": 23,
+    "record_source": "ESPN"
+  }
+}
