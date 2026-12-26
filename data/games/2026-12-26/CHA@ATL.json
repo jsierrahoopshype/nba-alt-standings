@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-26_CHA@ATL",
+  "game_id": "401910188",
+  "id_source": "espn",
+  "date": "2026-12-26",
+  "away": {
+    "abbr": "CHA",
+    "score": 111
+  },
+  "home": {
+    "abbr": "ATL",
+    "score": 107
+  },
+  "periods": 4,
+  "final_at": "2026-12-26T23:05:29.180Z",
+  "correction": false
+}
