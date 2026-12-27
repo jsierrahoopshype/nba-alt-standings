@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
   "source": "https://jsierrahoopshype.github.io/salary-season-finder/data/data.json",
-  "ssf_built": "2026-12-26T06:06:10.996484",
+  "ssf_built": "2026-12-27T06:05:50.122804",
   "records": 571,
   "payroll": {
     "ATL": 200210059,
@@ -33,6 +33,6 @@
     "POR": 195650448,
     "SAC": 200588710,
     "SAS": 201153591,
-    "UTA": 185780117
+    "UTA": 185780116
   }
 }
