@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-26_DET@CHI",
+  "game_id": "401910192",
+  "id_source": "espn",
+  "date": "2026-12-26",
+  "away": {
+    "abbr": "DET",
+    "score": 115
+  },
+  "home": {
+    "abbr": "CHI",
+    "score": 106
+  },
+  "periods": 4,
+  "final_at": "2026-12-27T04:05:18.895Z",
+  "correction": false
+}

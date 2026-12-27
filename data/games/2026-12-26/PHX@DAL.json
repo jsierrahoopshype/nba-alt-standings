@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-26_PHX@DAL",
+  "game_id": "401910193",
+  "id_source": "espn",
+  "date": "2026-12-26",
+  "away": {
+    "abbr": "PHX",
+    "score": 109
+  },
+  "home": {
+    "abbr": "DAL",
+    "score": 117
+  },
+  "periods": 4,
+  "final_at": "2026-12-27T04:05:18.895Z",
+  "correction": false
+}
