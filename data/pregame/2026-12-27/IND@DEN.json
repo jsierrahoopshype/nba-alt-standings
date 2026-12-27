@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-27_IND@DEN",
+  "game_id": "401910203",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "tip": "2026-12-28T01:00Z",
+  "saved_at": "2026-12-27T05:05:08.905Z",
+  "away": {
+    "abbr": "IND",
+    "w": 14,
+    "l": 17,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "DEN",
+    "w": 17,
+    "l": 12,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-27_OKC@HOU",
+  "game_id": "401910195",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "tip": "2026-12-27T20:30Z",
+  "saved_at": "2026-12-27T05:05:08.905Z",
+  "away": {
+    "abbr": "OKC",
+    "w": 17,
+    "l": 14,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "HOU",
+    "w": 22,
+    "l": 8,
+    "record_source": "ESPN"
+  }
+}

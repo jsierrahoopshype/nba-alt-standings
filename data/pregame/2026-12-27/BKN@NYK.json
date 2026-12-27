@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-27_BKN@NYK",
+  "game_id": "401910198",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "tip": "2026-12-27T23:00Z",
+  "saved_at": "2026-12-27T05:05:08.905Z",
+  "away": {
+    "abbr": "BKN",
+    "w": 12,
+    "l": 19,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "NYK",
+    "w": 15,
+    "l": 16,
+    "record_source": "ESPN"
+  }
+}
