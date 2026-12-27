@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-26_IND@UTA",
+  "game_id": "401910189",
+  "id_source": "espn",
+  "date": "2026-12-26",
+  "away": {
+    "abbr": "IND",
+    "score": 118
+  },
+  "home": {
+    "abbr": "UTA",
+    "score": 114
+  },
+  "periods": 4,
+  "final_at": "2026-12-27T00:47:30.174Z",
+  "correction": false
+}
