@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-27_OKC@HOU",
+  "game_id": "401910195",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "away": {
+    "abbr": "OKC",
+    "score": 119
+  },
+  "home": {
+    "abbr": "HOU",
+    "score": 102
+  },
+  "periods": 4,
+  "final_at": "2026-12-27T23:05:24.042Z",
+  "correction": false
+}
