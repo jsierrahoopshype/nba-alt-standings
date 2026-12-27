@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-26_TOR@ORL",
+  "game_id": "401910191",
+  "id_source": "espn",
+  "date": "2026-12-26",
+  "away": {
+    "abbr": "TOR",
+    "score": 84
+  },
+  "home": {
+    "abbr": "ORL",
+    "score": 94
+  },
+  "periods": 4,
+  "final_at": "2026-12-27T02:34:35.884Z",
+  "correction": false
+}

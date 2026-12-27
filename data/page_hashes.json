@@ -2,7 +2,7 @@
   "_readme": "Hash of the standings numbers and lastmod per sitemap URL: /standings follows every team, a team page only its own team. A lastmod moves only when those numbers change, never for the \"Updated\" time alone. Written by scripts/build.mjs.",
   "pages": {
     "https://hoopsmatic.com/standings": {
-      "hash": "e3ce369d9765cc4f",
+      "hash": "e410538fd100db18",
       "lastmod": "2026-12-26"
     },
     "https://hoopsmatic.com/standings/hawks": {
@@ -50,15 +50,15 @@
       "lastmod": "2026-12-26"
     },
     "https://hoopsmatic.com/standings/magic": {
-      "hash": "7a5ef1137d8cd6e5",
-      "lastmod": "2026-12-24"
+      "hash": "44c2da635abc54c6",
+      "lastmod": "2026-12-26"
     },
     "https://hoopsmatic.com/standings/76ers": {
       "hash": "1c9b3bc1b68faebe",
       "lastmod": "2026-12-26"
     },
     "https://hoopsmatic.com/standings/raptors": {
-      "hash": "163140af0eaf5bba",
+      "hash": "828dcc5b2d97b889",
       "lastmod": "2026-12-26"
     },
     "https://hoopsmatic.com/standings/wizards": {
