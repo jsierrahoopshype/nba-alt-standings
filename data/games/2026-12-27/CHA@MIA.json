@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-27_CHA@MIA",
+  "game_id": "401910197",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "away": {
+    "abbr": "CHA",
+    "score": 129
+  },
+  "home": {
+    "abbr": "MIA",
+    "score": 123
+  },
+  "periods": 4,
+  "final_at": "2026-12-28T02:05:53.089Z",
+  "correction": false
+}

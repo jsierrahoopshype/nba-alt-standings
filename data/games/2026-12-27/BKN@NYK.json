@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-27_BKN@NYK",
+  "game_id": "401910198",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "away": {
+    "abbr": "BKN",
+    "score": 106
+  },
+  "home": {
+    "abbr": "NYK",
+    "score": 115
+  },
+  "periods": 4,
+  "final_at": "2026-12-28T02:05:53.089Z",
+  "correction": false
+}
