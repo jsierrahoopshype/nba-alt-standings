@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-27_WAS@CLE",
+  "game_id": "401910196",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "away": {
+    "abbr": "WAS",
+    "score": 104
+  },
+  "home": {
+    "abbr": "CLE",
+    "score": 123
+  },
+  "periods": 4,
+  "final_at": "2026-12-28T01:34:56.980Z",
+  "correction": false
+}

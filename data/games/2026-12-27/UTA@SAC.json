@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-27_UTA@SAC",
+  "game_id": "401910200",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "away": {
+    "abbr": "UTA",
+    "score": 122
+  },
+  "home": {
+    "abbr": "SAC",
+    "score": 117
+  },
+  "periods": 4,
+  "final_at": "2026-12-28T01:34:56.980Z",
+  "correction": false
+}

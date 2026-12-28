@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-27_MIL@ORL",
+  "game_id": "401910199",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "away": {
+    "abbr": "MIL",
+    "score": 92
+  },
+  "home": {
+    "abbr": "ORL",
+    "score": 113
+  },
+  "periods": 4,
+  "final_at": "2026-12-28T01:34:56.980Z",
+  "correction": false
+}
