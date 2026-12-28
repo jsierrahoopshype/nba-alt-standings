@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-27_IND@DEN",
+  "game_id": "401910203",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "away": {
+    "abbr": "IND",
+    "score": 102
+  },
+  "home": {
+    "abbr": "DEN",
+    "score": 125
+  },
+  "periods": 4,
+  "final_at": "2026-12-28T03:37:22.131Z",
+  "correction": false
+}
