@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-27_ATL@SAS",
+  "game_id": "401910202",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "away": {
+    "abbr": "ATL",
+    "score": 96
+  },
+  "home": {
+    "abbr": "SAS",
+    "score": 132
+  },
+  "periods": 4,
+  "final_at": "2026-12-28T02:35:10.533Z",
+  "correction": false
+}

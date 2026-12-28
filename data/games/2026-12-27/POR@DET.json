@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-27_POR@DET",
+  "game_id": "401910201",
+  "id_source": "espn",
+  "date": "2026-12-27",
+  "away": {
+    "abbr": "POR",
+    "score": 97
+  },
+  "home": {
+    "abbr": "DET",
+    "score": 104
+  },
+  "periods": 4,
+  "final_at": "2026-12-28T02:35:10.533Z",
+  "correction": false
+}
