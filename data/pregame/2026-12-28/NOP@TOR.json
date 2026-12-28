@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-28_NOP@TOR",
+  "game_id": "401910207",
+  "id_source": "espn",
+  "date": "2026-12-28",
+  "tip": "2026-12-29T00:30Z",
+  "saved_at": "2026-12-28T05:05:28.604Z",
+  "away": {
+    "abbr": "NOP",
+    "w": 8,
+    "l": 25,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "TOR",
+    "w": 12,
+    "l": 19,
+    "record_source": "ESPN"
+  }
+}
