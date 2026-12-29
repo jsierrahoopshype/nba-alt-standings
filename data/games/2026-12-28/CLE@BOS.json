@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-28_CLE@BOS",
+  "game_id": "401910208",
+  "id_source": "espn",
+  "date": "2026-12-28",
+  "away": {
+    "abbr": "CLE",
+    "score": 120
+  },
+  "home": {
+    "abbr": "BOS",
+    "score": 134
+  },
+  "periods": 4,
+  "final_at": "2026-12-29T03:43:23.725Z",
+  "correction": false
+}
