@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-29_CHI@ATL",
+  "game_id": "401910211",
+  "id_source": "espn",
+  "date": "2026-12-29",
+  "tip": "2026-12-30T00:00Z",
+  "saved_at": "2026-12-29T05:07:01.898Z",
+  "away": {
+    "abbr": "CHI",
+    "w": 13,
+    "l": 18,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "ATL",
+    "w": 18,
+    "l": 13,
+    "record_source": "ESPN"
+  }
+}

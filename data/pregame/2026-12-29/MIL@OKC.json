@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-29_MIL@OKC",
+  "game_id": "401910216",
+  "id_source": "espn",
+  "date": "2026-12-29",
+  "tip": "2026-12-30T01:00Z",
+  "saved_at": "2026-12-29T05:07:01.898Z",
+  "away": {
+    "abbr": "MIL",
+    "w": 5,
+    "l": 28,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "OKC",
+    "w": 18,
+    "l": 14,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-29_PHI@SAC",
+  "game_id": "401910218",
+  "id_source": "espn",
+  "date": "2026-12-29",
+  "tip": "2026-12-30T03:00Z",
+  "saved_at": "2026-12-29T05:07:01.898Z",
+  "away": {
+    "abbr": "PHI",
+    "w": 21,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "SAC",
+    "w": 4,
+    "l": 26,
+    "record_source": "ESPN"
+  }
+}
