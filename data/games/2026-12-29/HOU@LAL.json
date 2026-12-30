@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-29_HOU@LAL",
+  "game_id": "401910219",
+  "id_source": "espn",
+  "date": "2026-12-29",
+  "away": {
+    "abbr": "HOU",
+    "score": 113
+  },
+  "home": {
+    "abbr": "LAL",
+    "score": 131
+  },
+  "periods": 4,
+  "final_at": "2026-12-30T06:41:55.580Z",
+  "correction": false
+}
