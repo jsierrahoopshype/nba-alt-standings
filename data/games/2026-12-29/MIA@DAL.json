@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-29_MIA@DAL",
+  "game_id": "401910214",
+  "id_source": "espn",
+  "date": "2026-12-29",
+  "away": {
+    "abbr": "MIA",
+    "score": 99
+  },
+  "home": {
+    "abbr": "DAL",
+    "score": 115
+  },
+  "periods": 4,
+  "final_at": "2026-12-30T04:05:37.875Z",
+  "correction": false
+}
