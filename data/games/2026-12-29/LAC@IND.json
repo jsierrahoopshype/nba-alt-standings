@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-29_LAC@IND",
+  "game_id": "401910213",
+  "id_source": "espn",
+  "date": "2026-12-29",
+  "away": {
+    "abbr": "LAC",
+    "score": 118
+  },
+  "home": {
+    "abbr": "IND",
+    "score": 120
+  },
+  "periods": 4,
+  "final_at": "2026-12-30T03:05:21.947Z",
+  "correction": false
+}
