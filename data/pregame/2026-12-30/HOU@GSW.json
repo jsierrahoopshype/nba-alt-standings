@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-30_HOU@GSW",
+  "game_id": "401910225",
+  "id_source": "espn",
+  "date": "2026-12-30",
+  "tip": "2026-12-31T03:00Z",
+  "saved_at": "2026-12-30T05:05:08.408Z",
+  "away": {
+    "abbr": "HOU",
+    "w": 22,
+    "l": 9,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "GSW",
+    "w": 16,
+    "l": 17,
+    "record_source": "ESPN"
+  }
+}

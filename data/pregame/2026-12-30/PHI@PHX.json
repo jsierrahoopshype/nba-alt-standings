@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-30_PHI@PHX",
+  "game_id": "401910223",
+  "id_source": "espn",
+  "date": "2026-12-30",
+  "tip": "2026-12-31T02:00Z",
+  "saved_at": "2026-12-30T05:05:08.408Z",
+  "away": {
+    "abbr": "PHI",
+    "w": 21,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "PHX",
+    "w": 16,
+    "l": 16,
+    "record_source": "ESPN"
+  }
+}

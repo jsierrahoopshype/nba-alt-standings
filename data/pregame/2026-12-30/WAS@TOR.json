@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-30_WAS@TOR",
+  "game_id": "401910221",
+  "id_source": "espn",
+  "date": "2026-12-30",
+  "tip": "2026-12-31T00:30Z",
+  "saved_at": "2026-12-30T05:05:08.408Z",
+  "away": {
+    "abbr": "WAS",
+    "w": 12,
+    "l": 21,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "TOR",
+    "w": 13,
+    "l": 19,
+    "record_source": "ESPN"
+  }
+}
