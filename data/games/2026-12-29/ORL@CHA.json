@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-29_ORL@CHA",
+  "game_id": "401910212",
+  "id_source": "espn",
+  "date": "2026-12-29",
+  "away": {
+    "abbr": "ORL",
+    "score": 79
+  },
+  "home": {
+    "abbr": "CHA",
+    "score": 102
+  },
+  "periods": 4,
+  "final_at": "2026-12-30T02:34:46.398Z",
+  "correction": false
+}
