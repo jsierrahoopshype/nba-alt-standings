@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-29_BKN@POR",
+  "game_id": "401910217",
+  "id_source": "espn",
+  "date": "2026-12-29",
+  "away": {
+    "abbr": "BKN",
+    "score": 118
+  },
+  "home": {
+    "abbr": "POR",
+    "score": 132
+  },
+  "periods": 4,
+  "final_at": "2026-12-30T05:33:58.153Z",
+  "correction": false
+}

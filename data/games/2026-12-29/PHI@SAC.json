@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-29_PHI@SAC",
+  "game_id": "401910218",
+  "id_source": "espn",
+  "date": "2026-12-29",
+  "away": {
+    "abbr": "PHI",
+    "score": 128
+  },
+  "home": {
+    "abbr": "SAC",
+    "score": 85
+  },
+  "periods": 4,
+  "final_at": "2026-12-30T05:33:58.153Z",
+  "correction": false
+}
