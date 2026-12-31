@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-31_SAS@CHA",
+  "game_id": "401910226",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "away": {
+    "abbr": "SAS",
+    "score": 115
+  },
+  "home": {
+    "abbr": "CHA",
+    "score": 93
+  },
+  "periods": 4,
+  "final_at": "2026-12-31T20:34:35.194Z",
+  "correction": false
+}
