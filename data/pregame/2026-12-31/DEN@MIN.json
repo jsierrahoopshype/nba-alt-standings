@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-31_DEN@MIN",
+  "game_id": "401910230",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "tip": "2026-12-31T21:00Z",
+  "saved_at": "2026-12-31T05:05:13.889Z",
+  "away": {
+    "abbr": "DEN",
+    "w": 18,
+    "l": 13,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MIN",
+    "w": 22,
+    "l": 12,
+    "record_source": "ESPN"
+  }
+}

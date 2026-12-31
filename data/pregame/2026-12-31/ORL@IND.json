@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-31_ORL@IND",
+  "game_id": "401910229",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "tip": "2026-12-31T20:00Z",
+  "saved_at": "2026-12-31T05:05:13.889Z",
+  "away": {
+    "abbr": "ORL",
+    "w": 17,
+    "l": 15,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "IND",
+    "w": 15,
+    "l": 18,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-31_LAC@CLE",
+  "game_id": "401910228",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "tip": "2026-12-31T20:00Z",
+  "saved_at": "2026-12-31T05:05:13.889Z",
+  "away": {
+    "abbr": "LAC",
+    "w": 6,
+    "l": 26,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CLE",
+    "w": 15,
+    "l": 18,
+    "record_source": "ESPN"
+  }
+}

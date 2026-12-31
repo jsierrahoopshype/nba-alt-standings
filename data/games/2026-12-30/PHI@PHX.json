@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-30_PHI@PHX",
+  "game_id": "401910223",
+  "id_source": "espn",
+  "date": "2026-12-30",
+  "away": {
+    "abbr": "PHI",
+    "score": 117
+  },
+  "home": {
+    "abbr": "PHX",
+    "score": 123
+  },
+  "periods": 4,
+  "final_at": "2026-12-31T05:05:13.889Z",
+  "correction": false
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-31_MIA@OKC",
+  "game_id": "401910233",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "tip": "2027-01-01T01:00Z",
+  "saved_at": "2026-12-31T05:05:13.889Z",
+  "away": {
+    "abbr": "MIA",
+    "w": 20,
+    "l": 13,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "OKC",
+    "w": 19,
+    "l": 14,
+    "record_source": "ESPN"
+  }
+}

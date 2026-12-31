@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-31_NYK@PHX",
+  "game_id": "401910234",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "tip": "2027-01-01T02:00Z",
+  "saved_at": "2026-12-31T05:05:13.889Z",
+  "away": {
+    "abbr": "NYK",
+    "w": 17,
+    "l": 16,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "PHX",
+    "w": 17,
+    "l": 16,
+    "record_source": "ESPN"
+  }
+}

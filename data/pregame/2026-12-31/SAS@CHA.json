@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-31_SAS@CHA",
+  "game_id": "401910226",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "tip": "2026-12-31T18:00Z",
+  "saved_at": "2026-12-31T05:05:13.889Z",
+  "away": {
+    "abbr": "SAS",
+    "w": 29,
+    "l": 6,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CHA",
+    "w": 14,
+    "l": 18,
+    "record_source": "ESPN"
+  }
+}

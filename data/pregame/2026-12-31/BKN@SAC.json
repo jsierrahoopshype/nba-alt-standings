@@ -1,0 +1,20 @@
+{
+  "key": "2026-12-31_BKN@SAC",
+  "game_id": "401910231",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "tip": "2026-12-31T23:00Z",
+  "saved_at": "2026-12-31T05:05:13.889Z",
+  "away": {
+    "abbr": "BKN",
+    "w": 12,
+    "l": 21,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "SAC",
+    "w": 4,
+    "l": 27,
+    "record_source": "ESPN"
+  }
+}
