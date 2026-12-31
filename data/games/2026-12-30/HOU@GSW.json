@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-30_HOU@GSW",
+  "game_id": "401910225",
+  "id_source": "espn",
+  "date": "2026-12-30",
+  "away": {
+    "abbr": "HOU",
+    "score": 105
+  },
+  "home": {
+    "abbr": "GSW",
+    "score": 106
+  },
+  "periods": 4,
+  "final_at": "2026-12-31T05:33:51.212Z",
+  "correction": false
+}
