@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-31_ORL@IND",
+  "game_id": "401910229",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "away": {
+    "abbr": "ORL",
+    "score": 135
+  },
+  "home": {
+    "abbr": "IND",
+    "score": 110
+  },
+  "periods": 4,
+  "final_at": "2026-12-31T22:34:38.426Z",
+  "correction": false
+}

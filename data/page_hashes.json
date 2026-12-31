@@ -2,11 +2,11 @@
   "_readme": "Hash of the standings numbers and lastmod per sitemap URL: /standings follows every team, a team page only its own team. A lastmod moves only when those numbers change, never for the \"Updated\" time alone. Written by scripts/build.mjs.",
   "pages": {
     "https://hoopsmatic.com/standings": {
-      "hash": "d365188f31ab0e97",
+      "hash": "edaaeab438d27850",
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/hawks": {
-      "hash": "e6ba1624e1e0d975",
+      "hash": "4c340d29c64178e7",
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/celtics": {
@@ -26,7 +26,7 @@
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/cavaliers": {
-      "hash": "34f12f11dc91069c",
+      "hash": "233fb4e2404a21ea",
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/pistons": {
@@ -34,7 +34,7 @@
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/pacers": {
-      "hash": "fde18b9f0f83be5d",
+      "hash": "b8f5d5d71fda47b2",
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/heat": {
@@ -42,15 +42,15 @@
       "lastmod": "2026-12-30"
     },
     "https://hoopsmatic.com/standings/bucks": {
-      "hash": "eecf24531ffcd5b8",
-      "lastmod": "2026-12-30"
+      "hash": "a018de8848b746a8",
+      "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/knicks": {
       "hash": "d2c986669c3f547f",
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/magic": {
-      "hash": "0830c7381729cf5c",
+      "hash": "b067347e4d894ebe",
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/76ers": {
@@ -82,7 +82,7 @@
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/clippers": {
-      "hash": "81f1c1b345f900dc",
+      "hash": "fef0877ee0c4cf09",
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/lakers": {
