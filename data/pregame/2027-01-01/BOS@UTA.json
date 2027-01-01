@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-01_BOS@UTA",
+  "game_id": "401910240",
+  "id_source": "espn",
+  "date": "2027-01-01",
+  "tip": "2027-01-02T02:30Z",
+  "saved_at": "2027-01-01T05:04:58.897Z",
+  "away": {
+    "abbr": "BOS",
+    "w": 25,
+    "l": 8,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "UTA",
+    "w": 9,
+    "l": 25,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-01_PHI@MIL",
+  "game_id": "401910238",
+  "id_source": "espn",
+  "date": "2027-01-01",
+  "tip": "2027-01-02T01:00Z",
+  "saved_at": "2027-01-01T05:04:58.897Z",
+  "away": {
+    "abbr": "PHI",
+    "w": 22,
+    "l": 12,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "MIL",
+    "w": 5,
+    "l": 30,
+    "record_source": "ESPN"
+  }
+}

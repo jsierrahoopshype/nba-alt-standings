@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-01_SAS@WAS",
+  "game_id": "401910235",
+  "id_source": "espn",
+  "date": "2027-01-01",
+  "tip": "2027-01-01T22:00Z",
+  "saved_at": "2027-01-01T05:04:58.897Z",
+  "away": {
+    "abbr": "SAS",
+    "w": 30,
+    "l": 6,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "WAS",
+    "w": 12,
+    "l": 22,
+    "record_source": "ESPN"
+  }
+}

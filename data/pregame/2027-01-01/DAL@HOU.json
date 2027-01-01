@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-01_DAL@HOU",
+  "game_id": "401910239",
+  "id_source": "espn",
+  "date": "2027-01-01",
+  "tip": "2027-01-02T01:30Z",
+  "saved_at": "2027-01-01T05:04:58.897Z",
+  "away": {
+    "abbr": "DAL",
+    "w": 20,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "HOU",
+    "w": 22,
+    "l": 11,
+    "record_source": "ESPN"
+  }
+}

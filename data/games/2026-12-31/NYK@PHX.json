@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-31_NYK@PHX",
+  "game_id": "401910234",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "away": {
+    "abbr": "NYK",
+    "score": 102
+  },
+  "home": {
+    "abbr": "PHX",
+    "score": 121
+  },
+  "periods": 4,
+  "final_at": "2027-01-01T05:04:58.897Z",
+  "correction": false
+}
