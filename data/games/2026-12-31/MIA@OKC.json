@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-31_MIA@OKC",
+  "game_id": "401910233",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "away": {
+    "abbr": "MIA",
+    "score": 109
+  },
+  "home": {
+    "abbr": "OKC",
+    "score": 114
+  },
+  "periods": 4,
+  "final_at": "2027-01-01T04:05:35.218Z",
+  "correction": false
+}
