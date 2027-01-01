@@ -2,7 +2,7 @@
   "_readme": "Hash of the standings numbers and lastmod per sitemap URL: /standings follows every team, a team page only its own team. A lastmod moves only when those numbers change, never for the \"Updated\" time alone. Written by scripts/build.mjs.",
   "pages": {
     "https://hoopsmatic.com/standings": {
-      "hash": "edaaeab438d27850",
+      "hash": "d85726d95a3b1011",
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/hawks": {
@@ -70,7 +70,7 @@
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/nuggets": {
-      "hash": "3d4ba2cac6e20073",
+      "hash": "8eb1e00891d0d8cd",
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/warriors": {
@@ -94,7 +94,7 @@
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/timberwolves": {
-      "hash": "127712212b391276",
+      "hash": "72a7a688aa6d794d",
       "lastmod": "2026-12-31"
     },
     "https://hoopsmatic.com/standings/pelicans": {

@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-31_DEN@MIN",
+  "game_id": "401910230",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "away": {
+    "abbr": "DEN",
+    "score": 123
+  },
+  "home": {
+    "abbr": "MIN",
+    "score": 114
+  },
+  "periods": 4,
+  "final_at": "2027-01-01T00:08:50.178Z",
+  "correction": false
+}
