@@ -1,0 +1,17 @@
+{
+  "key": "2026-12-31_BKN@SAC",
+  "game_id": "401910231",
+  "id_source": "espn",
+  "date": "2026-12-31",
+  "away": {
+    "abbr": "BKN",
+    "score": 129
+  },
+  "home": {
+    "abbr": "SAC",
+    "score": 105
+  },
+  "periods": 4,
+  "final_at": "2027-01-01T01:34:49.930Z",
+  "correction": false
+}
