@@ -1,0 +1,17 @@
+{
+  "key": "2027-01-01_ORL@DET",
+  "game_id": "401910236",
+  "id_source": "espn",
+  "date": "2027-01-01",
+  "away": {
+    "abbr": "ORL",
+    "score": 104
+  },
+  "home": {
+    "abbr": "DET",
+    "score": 119
+  },
+  "periods": 4,
+  "final_at": "2027-01-02T03:05:12.827Z",
+  "correction": false
+}

@@ -1,0 +1,17 @@
+{
+  "key": "2027-01-01_LAC@TOR",
+  "game_id": "401910237",
+  "id_source": "espn",
+  "date": "2027-01-01",
+  "away": {
+    "abbr": "LAC",
+    "score": 95
+  },
+  "home": {
+    "abbr": "TOR",
+    "score": 130
+  },
+  "periods": 4,
+  "final_at": "2027-01-02T03:05:12.827Z",
+  "correction": false
+}
