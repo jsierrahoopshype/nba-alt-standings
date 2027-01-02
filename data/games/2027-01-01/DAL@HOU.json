@@ -1,0 +1,17 @@
+{
+  "key": "2027-01-01_DAL@HOU",
+  "game_id": "401910239",
+  "id_source": "espn",
+  "date": "2027-01-01",
+  "away": {
+    "abbr": "DAL",
+    "score": 114
+  },
+  "home": {
+    "abbr": "HOU",
+    "score": 104
+  },
+  "periods": 4,
+  "final_at": "2027-01-02T04:05:24.498Z",
+  "correction": false
+}
