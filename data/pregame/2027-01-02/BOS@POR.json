@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-02_BOS@POR",
+  "game_id": "401910250",
+  "id_source": "espn",
+  "date": "2027-01-02",
+  "tip": "2027-01-03T03:00Z",
+  "saved_at": "2027-01-02T05:04:56.344Z",
+  "away": {
+    "abbr": "BOS",
+    "w": 26,
+    "l": 8,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "POR",
+    "w": 18,
+    "l": 15,
+    "record_source": "ESPN"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-02_CLE@CHA",
+  "game_id": "401910241",
+  "id_source": "espn",
+  "date": "2027-01-02",
+  "tip": "2027-01-02T18:00Z",
+  "saved_at": "2027-01-02T05:04:56.344Z",
+  "away": {
+    "abbr": "CLE",
+    "w": 16,
+    "l": 18,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CHA",
+    "w": 14,
+    "l": 19,
+    "record_source": "ESPN"
+  }
+}

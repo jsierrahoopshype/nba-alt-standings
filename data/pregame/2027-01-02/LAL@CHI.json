@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-02_LAL@CHI",
+  "game_id": "401910246",
+  "id_source": "espn",
+  "date": "2027-01-02",
+  "tip": "2027-01-03T01:00Z",
+  "saved_at": "2027-01-02T05:04:56.344Z",
+  "away": {
+    "abbr": "LAL",
+    "w": 26,
+    "l": 8,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "CHI",
+    "w": 13,
+    "l": 20,
+    "record_source": "ESPN"
+  }
+}

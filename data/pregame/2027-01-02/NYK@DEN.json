@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-02_NYK@DEN",
+  "game_id": "401910242",
+  "id_source": "espn",
+  "date": "2027-01-02",
+  "tip": "2027-01-02T22:00Z",
+  "saved_at": "2027-01-02T05:04:56.344Z",
+  "away": {
+    "abbr": "NYK",
+    "w": 17,
+    "l": 17,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "DEN",
+    "w": 19,
+    "l": 13,
+    "record_source": "ESPN"
+  }
+}

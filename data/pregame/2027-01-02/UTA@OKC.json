@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-02_UTA@OKC",
+  "game_id": "401910247",
+  "id_source": "espn",
+  "date": "2027-01-02",
+  "tip": "2027-01-03T01:00Z",
+  "saved_at": "2027-01-02T05:04:56.344Z",
+  "away": {
+    "abbr": "UTA",
+    "w": 9,
+    "l": 26,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "OKC",
+    "w": 20,
+    "l": 14,
+    "record_source": "ESPN"
+  }
+}

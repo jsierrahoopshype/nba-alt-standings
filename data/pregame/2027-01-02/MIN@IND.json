@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-02_MIN@IND",
+  "game_id": "401910243",
+  "id_source": "espn",
+  "date": "2027-01-02",
+  "tip": "2027-01-03T00:00Z",
+  "saved_at": "2027-01-02T05:04:56.344Z",
+  "away": {
+    "abbr": "MIN",
+    "w": 22,
+    "l": 13,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "IND",
+    "w": 15,
+    "l": 19,
+    "record_source": "ESPN"
+  }
+}

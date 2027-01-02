@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-02_BKN@GSW",
+  "game_id": "401910248",
+  "id_source": "espn",
+  "date": "2027-01-02",
+  "tip": "2027-01-03T01:30Z",
+  "saved_at": "2027-01-02T05:04:56.344Z",
+  "away": {
+    "abbr": "BKN",
+    "w": 13,
+    "l": 21,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "GSW",
+    "w": 17,
+    "l": 17,
+    "record_source": "ESPN"
+  }
+}

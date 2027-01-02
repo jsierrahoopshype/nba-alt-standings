@@ -1,0 +1,20 @@
+{
+  "key": "2027-01-02_DAL@ATL",
+  "game_id": "401910245",
+  "id_source": "espn",
+  "date": "2027-01-02",
+  "tip": "2027-01-03T00:30Z",
+  "saved_at": "2027-01-02T05:04:56.344Z",
+  "away": {
+    "abbr": "DAL",
+    "w": 21,
+    "l": 11,
+    "record_source": "ESPN"
+  },
+  "home": {
+    "abbr": "ATL",
+    "w": 20,
+    "l": 13,
+    "record_source": "ESPN"
+  }
+}
