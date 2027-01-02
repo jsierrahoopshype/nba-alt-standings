@@ -1,0 +1,17 @@
+{
+  "key": "2027-01-01_SAS@WAS",
+  "game_id": "401910235",
+  "id_source": "espn",
+  "date": "2027-01-01",
+  "away": {
+    "abbr": "SAS",
+    "score": 120
+  },
+  "home": {
+    "abbr": "WAS",
+    "score": 101
+  },
+  "periods": 4,
+  "final_at": "2027-01-02T00:43:47.000Z",
+  "correction": false
+}
