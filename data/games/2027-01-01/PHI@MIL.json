@@ -1,0 +1,17 @@
+{
+  "key": "2027-01-01_PHI@MIL",
+  "game_id": "401910238",
+  "id_source": "espn",
+  "date": "2027-01-01",
+  "away": {
+    "abbr": "PHI",
+    "score": 113
+  },
+  "home": {
+    "abbr": "MIL",
+    "score": 101
+  },
+  "periods": 4,
+  "final_at": "2027-01-02T03:34:50.532Z",
+  "correction": false
+}
